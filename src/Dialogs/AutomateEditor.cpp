@@ -352,6 +352,7 @@ void AutomateEditor::loadToolElements()
          "MendHTML" << "MendHTML"  << tr("Mend All XHtml files.") <<
          "OnFailedRunSavedSearchReplaceAll" << "OnFailedRunSavedSearchReplaceAll" << tr("If previous search failed, run the named Saved Search.") <<
          "OnSuccessRunSavedSearchReplaceAll" << "OnSuccessRunSavedSearchReplaceAll" << tr("If previous search had success, run the named Saved Search.") <<
+         "RebaseManifestIDs" << "RebaseManifestIDs" << tr("Rebase all OPF Manifest IDs on current file names.") <<
          "ReformatCSSMultipleLines" << "ReformatCSSMultipleLines" << tr("Reformat All CSS to Multiple Lines format.") <<
          "ReformatCSSSingleLines" << "ReformatCSSSingleLines" << tr("Reformat All CSS to Single Lines format.") <<
          "RemoveNavFromSpine" << "RemoveNavFromSpine" << tr("Remove Nav from OPF Spine.") <<
