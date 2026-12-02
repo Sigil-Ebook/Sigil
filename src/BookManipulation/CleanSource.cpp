@@ -44,6 +44,14 @@ const QString SVG_NAMESPACE_PREFIX = "<\\s*[^>]*(xmlns\\s*:\\s*svg\\s*=\\s*(?:\"
 
 static const QStringList NUMERIC_NBSP = QStringList() << "&#160;" << "&#xa0;" << "&#x00a0;";
 
+static const QString XML_HEADER = "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n";
+static const QString EPUB3_DOCTYPE = "<!DOCTYPE html>\n\n";
+static const QString EPUB2_DOCTYPE = "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.1//EN\"\n  \"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd\">\n\n";
+static const QString XML_HEADER_RE = "^\\s*<\\?xml\\b[^>]*\\?>\\s*";
+static const QString HTML_TAG_RE = "<\\s*html[\\s/]+";
+static const QString DOCTYPE_TAG_RE = "<!DOCTYPE\\s*";
+
+
 
 // Performs general cleaning (and improving)
 // of provided book XHTML source code
@@ -257,6 +265,76 @@ QString CleanSource::PrettifyDOCTYPEHeader(const QString &source)
     }
 
     return newsource;
+}
+
+
+// use regular expressions to add xml header and doctype to xhtml source code
+QString CleanSource::FixPreamble(const QString& source, const QString& version)
+{
+    const QRegularExpression html_tag_search(HTML_TAG_RE, QRegularExpression::CaseInsensitiveOption);
+    const QRegularExpression xml_header_search(XML_HEADER_RE, QRegularExpression::CaseInsensitiveOption);
+    const QRegularExpression doctype_tag_search(DOCTYPE_TAG_RE, QRegularExpression::CaseInsensitiveOption);
+    const QRegularExpression comment_search("<!--.*\?-->", QRegularExpression::DotMatchesEverythingOption);
+
+    // start by masking all comments with spaces
+    QString masked_source = source;
+    QRegularExpressionMatchIterator it = comment_search.globalMatch(source);
+    QList<QRegularExpressionMatch> matches;
+    while (it.hasNext()) {
+        matches.append(it.next());
+    }
+    for (auto i = matches.crbegin(); i != matches.crend(); ++i) {
+        masked_source.replace(i->capturedStart(), i->capturedLength(), QString(i->capturedLength(), QLatin1Char(' ')));
+    }
+
+    // search for start location of first html tag in source to limit spurious results
+    int html_start = -1;
+    QRegularExpressionMatch html_mo = html_tag_search.match(masked_source, 0);
+    if (!html_mo.hasMatch()) return source;
+    html_start = (int)html_mo.capturedStart(0);
+
+    // check for xml header and if present remember end
+    int xmlheader_end = -1;
+    bool has_xml_header = false;
+    QRegularExpressionMatch xml_mo = xml_header_search.match(masked_source, 0);
+    if (xml_mo.hasMatch()) {
+        xmlheader_end = xml_mo.capturedEnd(0);
+        has_xml_header = true;
+    }
+
+    // check for doctype
+    QRegularExpressionMatch dtd_mo = doctype_tag_search.match(masked_source, 0);
+    bool has_doctype = false;
+    if (dtd_mo.hasMatch()) {
+        if (html_start > (int) dtd_mo.capturedStart(0)) {
+            has_doctype = true;
+        }
+    }
+
+    QString DOCTYPE_TAG;
+    if (version.startsWith("3")) {
+        DOCTYPE_TAG = EPUB3_DOCTYPE;
+    } else {
+        DOCTYPE_TAG = EPUB2_DOCTYPE;
+    }
+
+    QString nsource;
+    if (has_xml_header && has_doctype) {
+        nsource = source;
+    }
+    if (has_xml_header && !has_doctype) {
+        // inject doctype immediately after xml_header
+        nsource = source.left(xmlheader_end) + DOCTYPE_TAG + source.mid(xmlheader_end, -1);
+    }
+    if (!has_xml_header && has_doctype) {
+        // prepend the xml header
+        nsource = XML_HEADER + source;
+    }
+    if (!has_xml_header && !has_doctype) {
+        // prepend the xml header and doctype
+        nsource = XML_HEADER + DOCTYPE_TAG + source;
+    }
+    return nsource;
 }
 
 

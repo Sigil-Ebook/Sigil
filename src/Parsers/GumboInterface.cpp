@@ -1154,6 +1154,7 @@ std::string GumboInterface::build_doctype(GumboNode *node)
         results.append("<!DOCTYPE html>\n\n");
         return results; 
     }
+#if 0
     if (node->v.document.has_doctype) {
         std::string name(node->v.document.name);
         std::string pi(node->v.document.public_identifier);
@@ -1167,6 +1168,7 @@ std::string GumboInterface::build_doctype(GumboNode *node)
         }
     }
     return results;
+#endif
 }
 
 

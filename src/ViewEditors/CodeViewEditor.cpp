@@ -85,6 +85,8 @@ static const QString ATTRIB_VALUES_SEARCH   = "\"([^\"]*)";
 
 static const QString OPEN_TAG_STARTS_SELECTION = "^\\s*(<\\s*([a-zA-Z0-9]+)[^>]*>)";
 static const QString STARTING_INDENT_USED = "(^\\s*)[^\\s]";
+static const QString HAS_XML_HEADER = "^\\s*<\\?xml\\b[^>]*\\?>";
+
 
 static const uint MAX_SPELLING_SUGGESTIONS = 10;
 
@@ -2862,6 +2864,9 @@ std::tuple<int, int> CodeViewEditor::ConvertHierarchyToCaretMove(const QList<Ele
 {
     QString source = toPlainText();
     QString version = "any_version";
+    const QRegularExpression xml_header_search(HAS_XML_HEADER, QRegularExpression::CaseInsensitiveOption);
+    bool has_xml_header = source.contains(xml_header_search);
+    qDebug() << "Caret Move has xml header: " << has_xml_header;
     GumboInterface gi = GumboInterface(source, version);
     gi.parse();
     QString webpath = ConvertHierarchyToQWebPath(hierarchy);
@@ -2871,12 +2876,14 @@ std::tuple<int, int> CodeViewEditor::ConvertHierarchyToCaretMove(const QList<Ele
     }
     unsigned int line = 0;
     unsigned int col = 0;
+    unsigned int correction = 0;
+    if (has_xml_header) correction = 1;
     if ((end_node->type == GUMBO_NODE_TEXT) || (end_node->type == GUMBO_NODE_WHITESPACE) || 
         (end_node->type == GUMBO_NODE_CDATA) || (end_node->type == GUMBO_NODE_COMMENT)) {
-        line = end_node->v.text.start_pos.line + 1; // compensate for xml header removed for gumbo
+        line = end_node->v.text.start_pos.line + correction ; // compensate for xml header removed for gumbo
         col = end_node->v.text.start_pos.column;
     } else if ((end_node->type == GUMBO_NODE_ELEMENT) || (end_node->type == GUMBO_NODE_TEMPLATE)) {
-        line = end_node->v.element.start_pos.line + 1; // comprensate for xml header removed for gumbo
+        line = end_node->v.element.start_pos.line + correction; // comprensate for xml header removed for gumbo
         col = end_node->v.element.start_pos.column;
     }
     QTextCursor cursor(document());

@@ -185,7 +185,7 @@ QSharedPointer<Book> ImportEPUB::GetBook(bool extract_metadata)
     bool checkit = true;
 
     QFuture<std::pair<HTMLResource*, bool> > html_future;
-    html_future = QtConcurrent::mapped(hresources, std::bind(InitialLoadAndCheckOneHTMLFile, std::placeholders::_1, checkit));
+    html_future = QtConcurrent::mapped(hresources, std::bind(InitialLoadAndCheckOneHTMLFile, std::placeholders::_1, checkit, autofix));
     for (int i = 0; i < html_future.results().count(); i++) {
         std::pair<HTMLResource*, bool> res = html_future.resultAt(i);
         if (!res.second) {
@@ -1127,7 +1127,9 @@ QString ImportEPUB::PrepareOPFForReading(const QString &source)
 }
 
 
-std::pair<HTMLResource*, bool> ImportEPUB::InitialLoadAndCheckOneHTMLFile(HTMLResource *hresource, bool checkit)
+std::pair<HTMLResource*, bool> ImportEPUB::InitialLoadAndCheckOneHTMLFile(HTMLResource *hresource,
+                                                                          bool checkit,
+                                                                          bool autofix)
 {
     std::pair<HTMLResource*, bool> res;
     res.first = hresource;
@@ -1145,6 +1147,10 @@ std::pair<HTMLResource*, bool> ImportEPUB::InitialLoadAndCheckOneHTMLFile(HTMLRe
         }
     }
     if (checkit) {
+        if (autofix) {
+            QString source = CleanSource::FixPreamble(hresource->GetText(), version);
+            hresource->SetText(source);
+        }
         if (!XhtmlDoc::IsDataWellFormed(hresource->GetText(),version)) {
             res.second = false;
             return res;

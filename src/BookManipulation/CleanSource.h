@@ -55,6 +55,8 @@ public:
 
     static bool ReformatMendAll(QList<HTMLResource *> resources);
 
+    static QString FixPreamble(const QString &source, const QString &version);
+
     /** 
      * neither svg nor math tags need a namespace prefix defined
      * especially as epub3 now includes them into the html5 spec
