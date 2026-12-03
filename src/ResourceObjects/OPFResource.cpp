@@ -32,9 +32,6 @@
 #include <QRegularExpressionMatch>
 #include <QDateTime>
 #include <QDebug>
-#if QT_VERSION >= QT_VERSION_CHECK(6,5,0)
-#include <QTimeZone>
-#endif
 
 #include "BookManipulation/CleanSource.h"
 #include "BookManipulation/XhtmlDoc.h"
@@ -1681,14 +1678,7 @@ void OPFResource::WriteIdentifier(const QString &metaname, const QString &metava
 
 QString OPFResource::AddModificationDateMeta()
 {
-    QString datetime;
-    QDateTime local(QDateTime::currentDateTime());
-#if QT_VERSION >= QT_VERSION_CHECK(6,5,0)
-    local.setTimeZone(QTimeZone::UTC);
-#else
-    local.setTimeSpec(Qt::UTC);
-#endif
-    datetime = local.toString(Qt::ISODate);
+    const QString datetime = QDateTime::currentDateTimeUtc().toString(Qt::ISODate);
 
     QWriteLocker locker(&GetLock());
     QString source = CleanSource::ProcessXML(GetText(),"application/oebps-package+xml");
@@ -1762,13 +1752,7 @@ QString OPFResource::GetOPFDefaultText(const QString &version)
         return TEMPLATE_TEXT.arg(Utility::CreateUUID()).arg(defaultLanguage).arg(tr("[Title here]"));
     }
     // epub 3 set dcterms:modified date time in ISO 8601 format
-    QDateTime local(QDateTime::currentDateTime());
-#if QT_VERSION >= QT_VERSION_CHECK(6,5,0)
-    local.setTimeZone(QTimeZone::UTC);
-#else
-    local.setTimeSpec(Qt::UTC);
-#endif
-    QString datetime = local.toString(Qt::ISODate);
+    const QString datetime = QDateTime::currentDateTimeUtc().toString(Qt::ISODate);
     return TEMPLATE3_TEXT.arg(Utility::CreateUUID()).arg(defaultLanguage).arg(tr("[Main title here]")).arg(datetime);
 }
 
