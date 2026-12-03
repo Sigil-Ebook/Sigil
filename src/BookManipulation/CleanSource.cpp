@@ -47,7 +47,7 @@ static const QStringList NUMERIC_NBSP = QStringList() << "&#160;" << "&#xa0;" <<
 static const QString XML_HEADER = "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n";
 static const QString EPUB3_DOCTYPE = "<!DOCTYPE html>\n\n";
 static const QString EPUB2_DOCTYPE = "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.1//EN\"\n  \"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd\">\n\n";
-static const QString XML_HEADER_RE = "^\\s*<\\?xml\\b[^>]*\\?>\\s*";
+static const QString XML_HEADER_RE = "^\\s*<\\?xml\\s[^>]*\\?>\\s*";
 static const QString HTML_TAG_RE = "<\\s*html[\\s/]+";
 static const QString DOCTYPE_TAG_RE = "<!DOCTYPE\\s*";
 
@@ -321,7 +321,7 @@ QString CleanSource::FixPreamble(const QString& source, const QString& version, 
     QString nsource;
     if (has_xml_header && has_doctype) {
         changes_made = false;
-        nsource = source;
+        return source;
     }
     // all the rest require changes
     changes_made = true;
