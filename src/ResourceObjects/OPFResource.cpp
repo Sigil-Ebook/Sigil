@@ -28,6 +28,8 @@
 #include <QtCore/QDir>
 #include <QtCore/QFileInfo>
 #include <QtCore/QUuid>
+#include <QMultiHash>
+#include <QSet>
 #include <QRegularExpression>
 #include <QRegularExpressionMatch>
 #include <QDateTime>
@@ -902,6 +904,17 @@ void OPFResource::BulkRemoveResources(const QList<Resource *>resources)
     p.parse(source);
     if (p.m_manifest.isEmpty()) return;
 
+    // Keep original row positions until the whole batch has been processed.
+    QSet<int> removed;
+    QMultiHash<QString, int> earlier_positions;
+    if (p.m_hrefpos.size() < p.m_manifest.size()) {
+        // The parser selects the last item when a book repeats a manifest href.
+        for (int i = 0; i < p.m_manifest.size(); ++i) {
+            const QString &href = p.m_manifest.at(i).m_href;
+            if (p.m_hrefpos.value(href) != i) earlier_positions.insert(href, i);
+        }
+    }
+
     foreach(Resource * resource, resources) {
         QString href = Utility::URLEncodePath(GetRelativePathToResource(resource));
         int pos = p.m_hrefpos.value(href, -1);
@@ -930,15 +943,27 @@ void OPFResource::BulkRemoveResources(const QList<Resource *>resources)
             }
         }
         if (pos > -1) {
-            p.m_manifest.removeAt(pos);
-            // rebuild the maps since updating them item by item would be slower
-            p.m_idpos.clear();
-            p.m_hrefpos.clear();
-            for (int i=0; i < p.m_manifest.count(); ++i) {
-                p.m_idpos[p.m_manifest.at(i).m_id] = i;
-                p.m_hrefpos[p.m_manifest.at(i).m_href] = i;
+            removed.insert(pos);
+            if (earlier_positions.contains(href)) {
+                p.m_hrefpos[href] = earlier_positions.take(href);
+            } else {
+                p.m_hrefpos.remove(href);
             }
         }
+    }
+    if (!removed.isEmpty()) {
+        QList<ManifestEntry> remaining;
+        remaining.reserve(p.m_manifest.size() - removed.size());
+        p.m_idpos.clear();
+        p.m_hrefpos.clear();
+        for (int i = 0; i < p.m_manifest.size(); ++i) {
+            if (removed.contains(i)) continue;
+            const ManifestEntry &entry = p.m_manifest.at(i);
+            p.m_idpos[entry.m_id] = remaining.size();
+            p.m_hrefpos[entry.m_href] = remaining.size();
+            remaining.append(entry);
+        }
+        p.m_manifest.swap(remaining);
     }
     UpdateText(p);
 }
