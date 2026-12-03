@@ -214,10 +214,13 @@ void TableOfContents::saveCollapsedState(QTreeView *view, QAbstractItemModel *mo
                                          const QModelIndex &parent, QSet<QString> &collapsedIds) {
     for (int row = 0; row < model->rowCount(parent); ++row) {
         QModelIndex index = model->index(row, 0, parent);
+        QString id = parent.data(Qt::DisplayRole).toString() + " : " +  index.data(Qt::DisplayRole).toString();
+        // qDebug() << "Examining: " << id << " with children: " << model->rowCount(index);
         if (!view->isExpanded(index)) {
-            collapsedIds.insert(index.data(Qt::DisplayRole).toString());
-            saveCollapsedState(view, model, index, collapsedIds);
+            // qDebug() << "    saving as Collapsed: " << id;
+            collapsedIds.insert(id);
         }
+        saveCollapsedState(view, model, index, collapsedIds);
     }
 }
 
@@ -225,11 +228,13 @@ void TableOfContents::restoreCollapsedState(QTreeView *view, QAbstractItemModel 
                                             const QModelIndex &parent, const QSet<QString> &collapsedIds) {
     for (int row = 0; row < model->rowCount(parent); ++row) {
         QModelIndex index = model->index(row, 0, parent);
-        QString id = index.data(Qt::DisplayRole).toString();
+        QString id = parent.data(Qt::DisplayRole).toString() + " : " + index.data(Qt::DisplayRole).toString();
         if (collapsedIds.contains(id)) {
             view->setExpanded(index, false);
+            // qDebug() << "restore Collapsing: " << id;
         } else {
             view->setExpanded(index, true);
+            // qDebug() << "restore Expanding: " << id;
         }
         restoreCollapsedState(view, model, index, collapsedIds);
     }
