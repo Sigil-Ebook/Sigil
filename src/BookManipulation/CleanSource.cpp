@@ -269,7 +269,7 @@ QString CleanSource::PrettifyDOCTYPEHeader(const QString &source)
 
 
 // use regular expressions to add xml header and doctype to xhtml source code
-QString CleanSource::FixPreamble(const QString& source, const QString& version)
+QString CleanSource::FixPreamble(const QString& source, const QString& version, bool& changes_made)
 {
     const QRegularExpression html_tag_search(HTML_TAG_RE, QRegularExpression::CaseInsensitiveOption);
     const QRegularExpression xml_header_search(XML_HEADER_RE, QRegularExpression::CaseInsensitiveOption);
@@ -320,8 +320,11 @@ QString CleanSource::FixPreamble(const QString& source, const QString& version)
 
     QString nsource;
     if (has_xml_header && has_doctype) {
+        changes_made = false;
         nsource = source;
     }
+    // all the rest require changes
+    changes_made = true;
     if (has_xml_header && !has_doctype) {
         // inject doctype immediately after xml_header
         nsource = source.left(xmlheader_end) + DOCTYPE_TAG + source.mid(xmlheader_end, -1);

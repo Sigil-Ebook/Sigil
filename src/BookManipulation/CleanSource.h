@@ -55,7 +55,7 @@ public:
 
     static bool ReformatMendAll(QList<HTMLResource *> resources);
 
-    static QString FixPreamble(const QString &source, const QString &version);
+    static QString FixPreamble(const QString &source, const QString &version, bool& changes_made);
 
     /** 
      * neither svg nor math tags need a namespace prefix defined
