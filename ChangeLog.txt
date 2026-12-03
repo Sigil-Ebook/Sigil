@@ -1,6 +1,6 @@
 pre-2.8.7
    Bug Fixes
-     - force Linux builds of lexborcss to be builts only as static (Thank your sharkcz!)
+     - force Linux builds of lexborcss to be builts only as static (Thank you sharkcz!)
      - greatly speed up Add Cover when working with thousands of files
      - fix css parser bug with comments now getting their own buffer to prevent issues inside selector parsing
      - fix and improve quickparser.py handling of entities (Thank you BeckyEbook!)
@@ -12,6 +12,11 @@ pre-2.8.7
      - fix for sometimes lost index sort ordering during creation
      - prevent valid language codes from causing exceptions when editing Metadata
      - prevent crash from trying to replace non-image files using DropTarget or AddExisting
+     - fix to actually use correct UTC time in the OPF (Thank you rinne1998)
+     - speed up for Nav updates when removing files when no Landmarks are impacted (Thank you rinne1998)
+     - fix the MetaData editor handing of meta alternate script properties that are missing their required xml:lang (Thank you rinne1998)
+     - fix for TOC Window remembering its state across refreshes
+     - auto fix xml header and doctype with no warnings if Mend On Open is enabled.
 
    New Features
      - update to the latest version of the Hunspell es dictionary (version 2.9)
