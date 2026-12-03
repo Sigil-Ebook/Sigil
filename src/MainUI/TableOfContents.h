@@ -124,10 +124,12 @@ private:
     void SetupTreeView();
 
     void saveCollapsedState(QTreeView *view, QAbstractItemModel *model,
-                            const QModelIndex &parent, QSet<QString> &collapsedIds);
+                            const QModelIndex &parent, QSet<QString> &collapsedIds,
+                            QStringList& apath);
 
     void restoreCollapsedState(QTreeView *view, QAbstractItemModel *model,
-                               const QModelIndex &parent, const QSet<QString> &collapsedIds);
+                               const QModelIndex &parent, const QSet<QString> &collapsedIds,
+                               QStringList& apath);
 
 
     ///////////////////////////////
