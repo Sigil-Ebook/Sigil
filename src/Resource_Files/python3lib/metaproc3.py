@@ -183,7 +183,8 @@ class MetadataProcessor(object):
                     if scheme is not None:
                         dattr["scheme"] = scheme
                     if prop == "alternate-script":
-                        dattr["altlang"] = rattr["xml:lang"]
+                        altlang = (rattr.get("xml:lang") or "").strip()
+                        dattr["altlang"] = altlang if altlang else "und"
                     self.rec[pos] = (dname, dcontent, dattr)
                     if rid is not None:
                         self.idlst.remove(rid) 
@@ -315,8 +316,8 @@ def set_new_metadata(data, other, idlst, metatag, opfdata):
             rname = "meta"
             rcontent = refines[prop]
             if prop == "alternate-script":
-                if "altlang" in refines:
-                    rattr["xml:lang"] = refines["altlang"]
+                altlang = (refines.get("altlang") or "").strip()
+                rattr["xml:lang"] = altlang if altlang else "und"
             if prop in ["role", "identifier-type", "title-type","collection-type"]:
                 if "scheme" in refines:
                     rattr["scheme"] = refines["scheme"]
