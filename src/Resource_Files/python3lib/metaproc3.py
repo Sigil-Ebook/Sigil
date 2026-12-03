@@ -121,6 +121,7 @@ class MetadataProcessor(object):
         # first sort out recognized dc and primary meta from refines, and other metadata
         # while building up id2rec map, and removing id from idlst
         numrec = 0
+        untagged_script_targets = set()
         (ver, uid, attr) = self.pkg
         for mentry in self.md:
             (mname, mcontent, mattr) = mentry
@@ -148,6 +149,8 @@ class MetadataProcessor(object):
                 numrec += 1
             elif mname == "meta" and "refines" in mattr:
                 self.refines.append(mentry)
+                if mattr.get("property") == "alternate-script" and "xml:lang" not in mattr:
+                    untagged_script_targets.add(mattr["refines"])
             elif mname == "meta" and "property" in mattr:
                 # primary meta tag
                 # handle recognized meta/property combinations
@@ -179,10 +182,15 @@ class MetadataProcessor(object):
                 if tid in self.id2rec:
                     pos = self.id2rec[tid]
                     (dname, dcontent, dattr) = self.rec[pos]
+                    if (prop == "alternate-script" and prop in dattr
+                            and rattr["refines"] in untagged_script_targets):
+                        # Only one script fits in the editor. Keep the others as OPF refinements.
+                        self.other.append(mentry)
+                        continue
                     dattr[prop] = propval
                     if scheme is not None:
                         dattr["scheme"] = scheme
-                    if prop == "alternate-script":
+                    if prop == "alternate-script" and "xml:lang" in rattr:
                         dattr["altlang"] = rattr["xml:lang"]
                     self.rec[pos] = (dname, dcontent, dattr)
                     if rid is not None:
