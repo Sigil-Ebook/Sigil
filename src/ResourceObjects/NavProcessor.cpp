@@ -556,6 +556,7 @@ void NavProcessor::RemoveAllLandmarksForResource(const Resource * resource)
             positions_to_delete << i;
         }
     }
+    if (positions_to_delete.isEmpty()) return;
     while(positions_to_delete.size() > 0) {
         int pos = positions_to_delete.takeLast();
         landlist.removeAt(pos);
