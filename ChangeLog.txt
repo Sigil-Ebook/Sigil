@@ -14,9 +14,10 @@ pre-2.8.7
      - prevent crash from trying to replace non-image files using DropTarget or AddExisting
      - fix to actually use correct UTC time in the OPF (Thank you rinne1998)
      - speed up for Nav updates when removing files when no Landmarks are impacted (Thank you rinne1998)
-     - fix the MetaData editor handing of meta alternate script properties that are missing their required xml:lang (Thank you rinne1998)
+     - fix the MetaData editor handing of meta alternate script properties
+           that are missing their required xml:lang (Thank you rinne1998)
      - fix for TOC Window remembering its state across refreshes
-     - auto fix xml header and doctype with no warnings if Mend On Open is enabled.
+     - auto fix xml header and doctype with no warnings if Mend On Open is enabled. (with fixes from BeckyEbook)
 
    New Features
      - update to the latest version of the Hunspell es dictionary (version 2.9)
