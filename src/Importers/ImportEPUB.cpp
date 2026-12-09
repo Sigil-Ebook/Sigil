@@ -802,16 +802,14 @@ void ImportEPUB::ReadMetadataLinkElement(QXmlStreamReader *opf_reader)
             else if (relation == "xmp-record") {
                 mtype = "application/xml;xmp";
             }
-            else if (relation.endsWith("certifierReport")) {
-                if (mtype == "application/xhtml+xml") {
-                    // xhtml types must exist in the manifest so do nothing here
-                    // and wait for the manifest to add this file
-                    return;
-                }
-            }
             else if (relation == "record") {
                 if (props == "onix") mtype = "application/xml;onix";
                 if (props == "xmp") mtype = "application/xml;xmp";
+            }
+            if (mtype == "application/xhtml+xml") {
+                // all xhtml types inside the epub must exist in the manifest
+                // so do nothing here and the manifest will add this file
+                return;
             }
             if (QFile::exists(path)) {
                 QString id = Utility::CreateUUID();
