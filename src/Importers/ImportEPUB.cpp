@@ -705,7 +705,7 @@ void ImportEPUB::ReadOPF()
         }
 
         // epub3 look for linked metadata resources that are included inside the epub 
-        // but that are not and must not be included in the manifest
+        // but that are not and must not be included in the manifest unless xhtml files
         else if (opf_reader.name().compare(QLatin1String("link")) == 0) {
             ReadMetadataLinkElement(&opf_reader);
         }
@@ -781,6 +781,13 @@ void ImportEPUB::ReadMetadataLinkElement(QXmlStreamReader *opf_reader)
     if (!href.isEmpty()) {
         QUrl url = QUrl(href);
         if (url.isRelative()) {
+            QDir opf_dir = QFileInfo(m_OPFFilePath).dir();
+            QString path = opf_dir.absolutePath() + "/" + url.path();
+            if (mtype.isEmpty()) {
+                QFileInfo fi(path);
+                QString ext = fi.suffix().toLower();
+                mtype = MediaTypes::instance().GetMediaTypeFromExtension(ext, "");
+            }
             // we have a local unmanifested metadata file to handle
             // attempt to map deprecated record types into proper media-types
             if (relation == "marc21xml-record") {
@@ -795,12 +802,17 @@ void ImportEPUB::ReadMetadataLinkElement(QXmlStreamReader *opf_reader)
             else if (relation == "xmp-record") {
                 mtype = "application/xml;xmp";
             }
+            else if (relation.endsWith("certifierReport")) {
+                if (mtype == "application/xhtml+xml") {
+                    // xhtml types must exist in the manifest so do nothing here
+                    // and wait for the manifest to add this file
+                    return;
+                }
+            }
             else if (relation == "record") {
                 if (props == "onix") mtype = "application/xml;onix";
                 if (props == "xmp") mtype = "application/xml;xmp";
             }
-            QDir opf_dir = QFileInfo(m_OPFFilePath).dir();
-            QString path = opf_dir.absolutePath() + "/" + url.path();
             if (QFile::exists(path)) {
                 QString id = Utility::CreateUUID();
                 m_Files[ id ]  = opf_dir.relativeFilePath(path);
