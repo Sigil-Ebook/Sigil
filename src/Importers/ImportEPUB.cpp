@@ -134,6 +134,7 @@ QSharedPointer<Book> ImportEPUB::GetBook(bool extract_metadata)
     // These mutate the m_Book object
     ReadOPF();
     AddObfuscatedButUndeclaredFonts(encrypted_files);
+    AddLocalMetadataLinkResourceNotInManifest();
     AddNonStandardAppleXML();
 
     m_Book->GetFolderKeeper()->SetGroupFolders(m_ManifestFilePaths, m_ManifestMediaTypes);
@@ -366,6 +367,23 @@ void ImportEPUB::AddObfuscatedButUndeclaredFonts(const QHash<QString, QString> &
     }
 }
 
+void ImportEPUB::AddLocalMetadataLinkResourceNotInManifest()
+{
+   QDir opf_dir = QFileInfo(m_OPFFilePath).dir();
+   // Only add the path if it is not already included from the manifest
+   for(int i=0; i < m_MetadataLinkPaths.count(); i++) {
+       QString apath = m_MetadataLinkPaths.at(i);
+       // must do this unconditionally by epub spec for all hrefs
+       apath = apath.normalized(QString::NormalizationForm_C);
+       QString atype = m_MetadataLinkMTypes.at(i);
+       QMapIterator<QString, QString> valueSearch(m_Files);
+       if (!valueSearch.findNext(apath)) {
+           QString id = Utility::CreateUUID();
+           m_Files[ id ] = apath;
+           m_FileMimetypes[ id ] = atype;
+       }
+   }
+}
 
 // Another workaround for non-standard Apple files
 // At present it only handles com.apple.ibooks.display-options.xml, but any
@@ -788,7 +806,7 @@ void ImportEPUB::ReadMetadataLinkElement(QXmlStreamReader *opf_reader)
                 QString ext = fi.suffix().toLower();
                 mtype = MediaTypes::instance().GetMediaTypeFromExtension(ext, "");
             }
-            // we have a local unmanifested metadata file to handle
+            // we have a local potentially unmanifested metadata file to handle
             // attempt to map deprecated record types into proper media-types
             if (relation == "marc21xml-record") {
                 mtype = "application/marcxml+xml";
@@ -806,15 +824,10 @@ void ImportEPUB::ReadMetadataLinkElement(QXmlStreamReader *opf_reader)
                 if (props == "onix") mtype = "application/xml;onix";
                 if (props == "xmp") mtype = "application/xml;xmp";
             }
-            if (mtype == "application/xhtml+xml") {
-                // all xhtml types inside the epub must exist in the manifest
-                // so do nothing here and the manifest will add this file
-                return;
-            }
+            // store away and only add to epub if it does not already exist in the manifest
             if (QFile::exists(path)) {
-                QString id = Utility::CreateUUID();
-                m_Files[ id ]  = opf_dir.relativeFilePath(path);
-                m_FileMimetypes[ id ] = mtype;
+                m_MetadataLinkPaths <<  opf_dir.relativeFilePath(path);
+                m_MetadataLinkMTypes <<  mtype;
             }
         }
     }

@@ -1,6 +1,6 @@
 /************************************************************************
 **
-**  Copyright (C) 2018-2025 Kevin B. Hendricks, Stratford Ontario Canada
+**  Copyright (C) 2018-2026 Kevin B. Hendricks, Stratford Ontario Canada
 **  Copyright (C) 2012      John Schember <john@nachtimwald.com>
 **  Copyright (C) 2009-2011 Strahinja Markovic  <strahinja.markovic@gmail.com>
 **
@@ -149,6 +149,8 @@ private:
 
     void AddObfuscatedButUndeclaredFonts(const QHash<QString, QString> &encrypted_files);
 
+    void AddLocalMetadataLinkResourceNotInManifest();
+
     /**
      * Another workaround function to handle com.apple.ibooks.display-options.xml
      * and any future non-standard Apple xml. If additional files need to
@@ -252,6 +254,9 @@ private:
      * The value of the opf package version tag
      */
     QString m_PackageVersion;
+
+    QStringList m_MetadataLinkPaths;
+    QStringList m_MetadataLinkMTypes;
 
 };
 
