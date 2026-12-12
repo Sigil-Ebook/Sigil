@@ -1636,91 +1636,96 @@ if a sans-serif font-family specified in your CSS</source>
     </message>
     <message>
         <location filename="../../Dialogs/AutomateEditor.cpp" line="355"/>
+        <source>Rebase all OPF Manifest IDs on current file names.</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="356"/>
         <source>Reformat All CSS to Multiple Lines format.</source>
         <translation>أعد تنسيق كل ألواح الطرز CSS إلى نسق الأسطر المتعددة.</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="356"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="357"/>
         <source>Reformat All CSS to Single Lines format.</source>
         <translation>أعد تنسيق كل ألواح الطرز CSS إلى نسق السطر الواحد.</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="357"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="358"/>
         <source>Remove Nav from OPF Spine.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="358"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="359"/>
         <source>Remove NCX and OPF Guide from Epub3.</source>
         <translation>أزل ملف التنقل NCX ومرشد ملف المحتوى OPF من كتاب Epub3.</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="359"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="360"/>
         <source>Save a Checkpoint of the current epub.</source>
         <translation>احفظ نقطة تحقق من الكتاب الحالي.</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="360"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="361"/>
         <source>Run the named Saved Search with Replace All.</source>
         <translation>شغّل البحث المحفوظ المسمّى مع استبدال الكل.</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="361"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="362"/>
         <source>Save the current epub.</source>
         <translation>احفظ كتاب epub الحالي.</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="362"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="363"/>
         <source>Select all CSS Files in BookBrowser</source>
         <translation>حدد كل ملفات ألواح الطرز CSS في متصفح الكتب</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="363"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="364"/>
         <source>Select all HTML Files in BookBrowser</source>
         <translation>حدد كل ملفات HTML في متصفح الكتب</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="364"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="365"/>
         <source>Select all Image Files in BookBrowser</source>
         <translation>حدد كل ملفات الصور في متصفح الكتب</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="365"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="366"/>
         <source>Reset BookBrowser to its initial selection</source>
         <translation>صفّر متصفح الكتب إلى تحديده الأولي</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="366"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="367"/>
         <source>set a string parameter to be passed to the next plugin.</source>
         <translation>عيّن متغيرات وسيطة للعبارة لتُمرَّر إلى الملحقة التالية.</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="368"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="369"/>
         <source>Split XHtml files on Sigil Section Markers</source>
         <translation>قسّم ملفات XHtml عند مؤشرات مقاطع سيغل</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="369"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="370"/>
         <source>Convert Epub layout to Sigil&apos;s historic Standard form.</source>
         <translation>حوّل مخطط Epub الى شكل سيغل قياسي تقليدي.</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="370"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="371"/>
         <source>Rename files to use standard file extensions for their media type.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="371"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="372"/>
         <source>Update Epub3 OPF Manifest properties.</source>
         <translation>حدّث خصائص بيان ملف المحتوى OPF لـ Epub3.</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="372"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="373"/>
         <source>Validate All Stylesheets with W3C in external browser.</source>
         <translation>تحقق من كل طُرُز الألواح بـ W3C في متصفح خارجي.</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/AutomateEditor.cpp" line="373"/>
+        <location filename="../../Dialogs/AutomateEditor.cpp" line="374"/>
         <source>Perform a basic Well-Formed Check on Epub XHtml files.</source>
         <translation>إعمل تحقق حُسن بناء أساسي لملفات XHtml لـ Epub.</translation>
     </message>
@@ -1827,12 +1832,10 @@ if a sans-serif font-family specified in your CSS</source>
     </message>
     <message>
         <location filename="../../MainUI/BookBrowser.cpp" line="944"/>
-        <source>The multimedia file &quot;%1&quot; already exists in the book.
+        <source>The resource file &quot;%1&quot; already exists in the book.
 
 OK to replace?</source>
-        <translation>ملف الوسائط &quot;%1&quot; موجود مسبقاً في الكتاب.
-
-لا بأس في استبداله؟</translation>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../MainUI/BookBrowser.cpp" line="971"/>
@@ -2833,147 +2836,147 @@ Do you want to save your changes?</source>
 <context>
     <name>CodeViewEditor</name>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="591"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="593"/>
         <source>Cannot insert closing tag at this position.</source>
         <translation>لا يمكن إدراج وسم إغلاق في هذا الموضع.</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="599"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="601"/>
         <source>No open tags found at this position.</source>
         <translation>لم يُعثر على وسوم فتح في هذا الموضع.</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1546"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1548"/>
         <source>Add To Default Dictionary</source>
         <translation>أضف إلى القاموس المبدئي</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1559"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1561"/>
         <source>Add To Dictionary</source>
         <translation>أضف إلى القاموس</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1576"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1578"/>
         <source>Ignore</source>
         <translation>تجاهل</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1638"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1640"/>
         <source>Reformat CSS</source>
         <translation>أعد صياغة لوح الطُرُز</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1640"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1642"/>
         <source>Multiple Lines Per Style</source>
         <translation>سطور متعددة لكل طراز</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1641"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1643"/>
         <source>Single Line Per Style</source>
         <translation>سطر واحد لكل طراز</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1667"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1669"/>
         <source>Rename Selected Class</source>
         <translation>أعِد تسمية الفئة المحددة</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1689"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1691"/>
         <source>Reformat HTML</source>
         <translation>أعد صياغة HTML</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1691"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1693"/>
         <source>Mend and Prettify Code</source>
         <translation>ترميم وتجميل الشفرة</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1692"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1694"/>
         <source>Mend and Prettify Code - All HTML Files</source>
         <translation>ترميم وتجميل الشفرة - كل ملفات HTML</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1693"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1695"/>
         <source>Mend Code</source>
         <translation>ترميم الشفرة</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1694"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1696"/>
         <source>Mend Code - All HTML Files</source>
         <translation>ترميم الشفرة - كل ملفات HTML</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1724"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1726"/>
         <source>Go To Link Or Style</source>
         <translation>الذهاب إلى رابط أو طراز</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1746"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1748"/>
         <source>Toggle Line Wrap Mode</source>
         <translation>استحضر نمط لفّ السطر</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1768"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1770"/>
         <source>View Image</source>
         <translation>عرض الصورة</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1769"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1771"/>
         <source>Open Tab For Image</source>
         <translation>افتح لساناً للصورة</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1795"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1797"/>
         <source>Mark Selected Text</source>
         <translation>تأشير النص المحدد</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1797"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1799"/>
         <source>Unmark Marked Text</source>
         <translation>زل تأشير النص المؤشَّر</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1823"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1825"/>
         <source>Clips</source>
         <translation>مقاطع</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1833"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1835"/>
         <source>Add To Clips</source>
         <translation>إضافة الى المقاطع</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1971"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1973"/>
         <source>You must be in an opening HTML tag to use this feature.</source>
         <translation>يجب أن تكون في وسم HTML افتتاحي لتستعمل هذه الخاصية.</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1981"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="1983"/>
         <source>You must be inside an opening HTML tag to use this feature.</source>
         <translation>يجب أن تكون داخل وسم HTML افتتاحي لتستعمل هذه الخاصية.</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="2045"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="2047"/>
         <source>Selected Text is not a valid class name.</source>
         <translation>النص المحدد ليس اسم فئة صحيح.</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="2052"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="2054"/>
         <source>Rename Class</source>
         <translation>أعِد تسمية الفئة</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="2053"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="2055"/>
         <source>Enter new class name</source>
         <translation>أدخِل اسم فئة جديد</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="2073"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="2075"/>
         <source>Class renamed.</source>
         <translation>أُعيدت تسمية الفئة.</translation>
     </message>
     <message>
-        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="2075"/>
+        <location filename="../../ViewEditors/CodeViewEditor.cpp" line="2077"/>
         <source>Class rename aborted.</source>
         <translation>أُجهِضت إعادة تسمية الفئة.</translation>
     </message>
@@ -5734,22 +5737,22 @@ You can then check or uncheck individual headings in the list above.</source>
 <context>
     <name>ImportEPUB</name>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="156"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="157"/>
         <source>Files exist in epub that are not listed in the manifest, they will be ignored.</source>
         <translation>الملفات الموجودة في الكتاب لكنها غير مُدرَجة في ملف البيان سوف تُهمَل.</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="206"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="211"/>
         <source>This EPUB had HTML files that were not well formed or are missing a DOCTYPE, html, head or body elements.&lt;br/&gt;&lt;br&gt;They were automatically fixed based on your Preference setting to Clean on Open.</source>
         <translation>كان لهذا الكتاب ملفات HTML لم تكن حسنة التنسيق أو أنها تفتقر الى عناصر DOCTYPE أو html أو head أو body.&lt;br/&gt;&lt;br&gt; أُصلحت هذه الملفات تلقائيا استنادا الى ضبط تفضيلاتك لخيار التظيف عند الفتح.</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="212"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="217"/>
         <source>This EPUB has HTML files that are not well formed or are missing a DOCTYPE, html, head or body elements.&lt;br/&gt;&lt;/br&gt;Fix these manually or use Sigil&apos;s Mend tool to automatically fixed these errors or omissions.</source>
         <translation>لهذا الكتاب ملفات HTML ليست حسنة التنسيق أو أنها تفتقر الى عناصر DOCTYPE أو html أو head أو body.&lt;br/&gt;&lt;br&gt; أصلحها يدويا او استخدم أداة سيغل للترميم لتصلح هذه الاخطاء او الاسقاطات تلقائيا.</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="615"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="637"/>
         <source>Epub has missing or improperly specified OPF.</source>
         <translation>للكتاب ملف محتوى OPF مفقود أو محدد بصورة غير مناسبة.</translation>
     </message>
@@ -6537,37 +6540,36 @@ Do you want to save your changes?</source>
 <context>
     <name>Language</name>
     <message>
-        <location filename="../../Misc/Language.cpp" line="95"/>
+        <location filename="../../Misc/Language.cpp" line="96"/>
         <source>Abkhazian</source>
         <translation>الأبخازية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="96"/>
+        <location filename="../../Misc/Language.cpp" line="97"/>
         <source>Afar</source>
         <translation>الافارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="97"/>
+        <location filename="../../Misc/Language.cpp" line="98"/>
         <source>Afrikaans</source>
         <translation>الأفريقانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="98"/>
+        <location filename="../../Misc/Language.cpp" line="99"/>
         <source>Akan</source>
         <translation>الأكانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="99"/>
+        <location filename="../../Misc/Language.cpp" line="100"/>
         <source>Albanian</source>
         <translation>البانيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="100"/>
+        <location filename="../../Misc/Language.cpp" line="101"/>
         <source>Amharic</source>
         <translation>الامهرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="101"/>
         <location filename="../../Misc/Language.cpp" line="102"/>
         <location filename="../../Misc/Language.cpp" line="103"/>
         <location filename="../../Misc/Language.cpp" line="104"/>
@@ -6583,318 +6585,318 @@ Do you want to save your changes?</source>
         <location filename="../../Misc/Language.cpp" line="114"/>
         <location filename="../../Misc/Language.cpp" line="115"/>
         <location filename="../../Misc/Language.cpp" line="116"/>
+        <location filename="../../Misc/Language.cpp" line="117"/>
         <source>Arabic</source>
         <translation>العربية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="102"/>
+        <location filename="../../Misc/Language.cpp" line="103"/>
         <source>Algeria</source>
         <translation>الجزائر</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="103"/>
+        <location filename="../../Misc/Language.cpp" line="104"/>
         <source>Bahrain</source>
         <translation>البحرين</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="104"/>
+        <location filename="../../Misc/Language.cpp" line="105"/>
         <source>Egypt</source>
         <translation>مصر</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="105"/>
+        <location filename="../../Misc/Language.cpp" line="106"/>
         <source>Iraq</source>
         <translation>العراق</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="106"/>
+        <location filename="../../Misc/Language.cpp" line="107"/>
         <source>Jordan</source>
         <translation>الاردن</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="107"/>
+        <location filename="../../Misc/Language.cpp" line="108"/>
         <source>Kuwait</source>
         <translation>الكويت</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="108"/>
+        <location filename="../../Misc/Language.cpp" line="109"/>
         <source>Lebanon</source>
         <translation>لبنان</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="109"/>
+        <location filename="../../Misc/Language.cpp" line="110"/>
         <source>Libya</source>
         <translation>ليبيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="110"/>
+        <location filename="../../Misc/Language.cpp" line="111"/>
         <source>Morocco</source>
         <translation>المغرب</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="111"/>
+        <location filename="../../Misc/Language.cpp" line="112"/>
         <source>Oman</source>
         <translation>عمان</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="112"/>
+        <location filename="../../Misc/Language.cpp" line="113"/>
         <source>Qatar</source>
         <translation>قطر</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="113"/>
+        <location filename="../../Misc/Language.cpp" line="114"/>
         <source>Syria</source>
         <translation>سوريا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="114"/>
+        <location filename="../../Misc/Language.cpp" line="115"/>
         <source>Tunisia</source>
         <translation>تونس</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="115"/>
+        <location filename="../../Misc/Language.cpp" line="116"/>
         <source>United Arab Emirates</source>
         <translation>الامارات</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="116"/>
+        <location filename="../../Misc/Language.cpp" line="117"/>
         <source>Yemen</source>
         <translation>اليمن</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="117"/>
+        <location filename="../../Misc/Language.cpp" line="118"/>
         <source>Aragonese</source>
         <translation>الأراغونية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="118"/>
+        <location filename="../../Misc/Language.cpp" line="119"/>
         <source>Armenian</source>
         <translation>الارمنية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="119"/>
+        <location filename="../../Misc/Language.cpp" line="120"/>
         <source>Assamese</source>
         <translation>الآسامية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="120"/>
+        <location filename="../../Misc/Language.cpp" line="121"/>
         <source>Avaric</source>
         <translation>الأوارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="121"/>
+        <location filename="../../Misc/Language.cpp" line="122"/>
         <source>Avestan</source>
         <translation>الأبستاقية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="122"/>
+        <location filename="../../Misc/Language.cpp" line="123"/>
         <source>Aymara</source>
         <translation>الأيمارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="123"/>
         <location filename="../../Misc/Language.cpp" line="124"/>
+        <location filename="../../Misc/Language.cpp" line="125"/>
         <source>Azerbaijani</source>
         <translation>الأذربيجانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="124"/>
+        <location filename="../../Misc/Language.cpp" line="125"/>
         <source>Azerbaijan</source>
         <translation>أذربيجان</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="125"/>
+        <location filename="../../Misc/Language.cpp" line="126"/>
         <source>Bambara</source>
         <translation>البمبارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="126"/>
+        <location filename="../../Misc/Language.cpp" line="127"/>
         <source>Bashkir</source>
         <translation>الباشقيرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="127"/>
+        <location filename="../../Misc/Language.cpp" line="128"/>
         <source>Basque</source>
         <translation>الباسكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="128"/>
+        <location filename="../../Misc/Language.cpp" line="129"/>
         <source>Belarusian</source>
         <translation>بيلاروسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="129"/>
+        <location filename="../../Misc/Language.cpp" line="130"/>
         <source>Bengali</source>
         <translation>البنغالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="130"/>
+        <location filename="../../Misc/Language.cpp" line="131"/>
         <source>Bihari</source>
         <translation>البيهارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="131"/>
+        <location filename="../../Misc/Language.cpp" line="132"/>
         <source>Bislama</source>
         <translation>البسلامية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="132"/>
+        <location filename="../../Misc/Language.cpp" line="133"/>
         <source>Bosnian</source>
         <translation>البوسنية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="133"/>
+        <location filename="../../Misc/Language.cpp" line="134"/>
         <source>Breton</source>
         <translation>البريتانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="134"/>
+        <location filename="../../Misc/Language.cpp" line="135"/>
         <source>Bulgarian</source>
         <translation>بلغارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="135"/>
+        <location filename="../../Misc/Language.cpp" line="136"/>
         <source>Burmese</source>
         <translation>البرونية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="136"/>
         <location filename="../../Misc/Language.cpp" line="137"/>
+        <location filename="../../Misc/Language.cpp" line="138"/>
         <source>Catalan</source>
         <translation>الكتالانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="137"/>
-        <location filename="../../Misc/Language.cpp" line="322"/>
+        <location filename="../../Misc/Language.cpp" line="138"/>
+        <location filename="../../Misc/Language.cpp" line="323"/>
         <source>Spain</source>
         <translation>اسبانيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="138"/>
+        <location filename="../../Misc/Language.cpp" line="139"/>
         <source>Central Khmer</source>
         <translation>الخمير الوسطى</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="139"/>
+        <location filename="../../Misc/Language.cpp" line="140"/>
         <source>Chamorro</source>
         <translation>التشاموروية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="140"/>
+        <location filename="../../Misc/Language.cpp" line="141"/>
         <source>Chechen</source>
         <translation>الشيشانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="141"/>
         <location filename="../../Misc/Language.cpp" line="142"/>
         <location filename="../../Misc/Language.cpp" line="143"/>
         <location filename="../../Misc/Language.cpp" line="144"/>
         <location filename="../../Misc/Language.cpp" line="145"/>
         <location filename="../../Misc/Language.cpp" line="146"/>
+        <location filename="../../Misc/Language.cpp" line="147"/>
         <source>Chinese</source>
         <translation>الصينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="142"/>
+        <location filename="../../Misc/Language.cpp" line="143"/>
         <source>China</source>
         <translation>الصين</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="143"/>
+        <location filename="../../Misc/Language.cpp" line="144"/>
         <source>Hong Kong</source>
         <translation>هونغ كونغ</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="144"/>
+        <location filename="../../Misc/Language.cpp" line="145"/>
         <source>Macau</source>
         <translation>الماكاوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="145"/>
+        <location filename="../../Misc/Language.cpp" line="146"/>
         <source>Singapore</source>
         <translation>سنغافورة</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="146"/>
+        <location filename="../../Misc/Language.cpp" line="147"/>
         <source>Taiwan</source>
         <translation>تايوان</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="147"/>
+        <location filename="../../Misc/Language.cpp" line="148"/>
         <source>Church Slavic</source>
         <translation>سلافونية كنسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="148"/>
+        <location filename="../../Misc/Language.cpp" line="149"/>
         <source>Chuvash</source>
         <translation>التشوفاشية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="149"/>
+        <location filename="../../Misc/Language.cpp" line="150"/>
         <source>Cornish</source>
         <translation>الكورنية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="150"/>
+        <location filename="../../Misc/Language.cpp" line="151"/>
         <source>Corsican</source>
         <translation>الكورسيكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="151"/>
+        <location filename="../../Misc/Language.cpp" line="152"/>
         <source>Cree</source>
         <translation>الكري</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="152"/>
+        <location filename="../../Misc/Language.cpp" line="153"/>
         <source>Croatian</source>
         <translation>الكرواتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="153"/>
+        <location filename="../../Misc/Language.cpp" line="154"/>
         <source>Czech</source>
         <translation>الجيكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="154"/>
         <location filename="../../Misc/Language.cpp" line="155"/>
+        <location filename="../../Misc/Language.cpp" line="156"/>
         <source>Danish</source>
         <translation>الدنماركية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="155"/>
+        <location filename="../../Misc/Language.cpp" line="156"/>
         <source>Denmark</source>
         <translation>الدنمارك</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="156"/>
+        <location filename="../../Misc/Language.cpp" line="157"/>
         <source>Dhivehi</source>
         <translation>الديفهية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="157"/>
         <location filename="../../Misc/Language.cpp" line="158"/>
         <location filename="../../Misc/Language.cpp" line="159"/>
+        <location filename="../../Misc/Language.cpp" line="160"/>
         <source>Dutch</source>
         <translation>الألمانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="158"/>
-        <location filename="../../Misc/Language.cpp" line="181"/>
+        <location filename="../../Misc/Language.cpp" line="159"/>
+        <location filename="../../Misc/Language.cpp" line="182"/>
         <source>Belgium</source>
         <translation>بلجيكا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="159"/>
+        <location filename="../../Misc/Language.cpp" line="160"/>
         <source>Netherlands</source>
         <translation>هولندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="160"/>
+        <location filename="../../Misc/Language.cpp" line="161"/>
         <source>Dzongkha</source>
         <translation>دزونكا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="161"/>
         <location filename="../../Misc/Language.cpp" line="162"/>
         <location filename="../../Misc/Language.cpp" line="163"/>
         <location filename="../../Misc/Language.cpp" line="164"/>
@@ -6907,733 +6909,733 @@ Do you want to save your changes?</source>
         <location filename="../../Misc/Language.cpp" line="171"/>
         <location filename="../../Misc/Language.cpp" line="172"/>
         <location filename="../../Misc/Language.cpp" line="173"/>
+        <location filename="../../Misc/Language.cpp" line="174"/>
         <source>English</source>
         <translation>الانجليزية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="162"/>
+        <location filename="../../Misc/Language.cpp" line="163"/>
         <source>Australia</source>
         <translation>استراليا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="163"/>
+        <location filename="../../Misc/Language.cpp" line="164"/>
         <source>Belize</source>
         <translation>بَليز</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="164"/>
-        <location filename="../../Misc/Language.cpp" line="182"/>
+        <location filename="../../Misc/Language.cpp" line="165"/>
+        <location filename="../../Misc/Language.cpp" line="183"/>
         <source>Canada</source>
         <translation>كندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="165"/>
+        <location filename="../../Misc/Language.cpp" line="166"/>
         <source>Caribbean</source>
         <translation>الكاريبي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="166"/>
+        <location filename="../../Misc/Language.cpp" line="167"/>
         <source>Great Britain</source>
         <translation>بريطانيا العظمى</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="167"/>
+        <location filename="../../Misc/Language.cpp" line="168"/>
         <source>India</source>
         <translation>الهند</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="168"/>
-        <location filename="../../Misc/Language.cpp" line="188"/>
+        <location filename="../../Misc/Language.cpp" line="169"/>
+        <location filename="../../Misc/Language.cpp" line="189"/>
         <source>Ireland</source>
         <translation>ايرلندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="169"/>
+        <location filename="../../Misc/Language.cpp" line="170"/>
         <source>Jamaica</source>
         <translation>جامايكا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="170"/>
+        <location filename="../../Misc/Language.cpp" line="171"/>
         <source>Philippines</source>
         <translation>الفلبين</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="171"/>
+        <location filename="../../Misc/Language.cpp" line="172"/>
         <source>Trinidad</source>
         <translation>ترينيداد</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="172"/>
+        <location filename="../../Misc/Language.cpp" line="173"/>
         <source>South Africa</source>
         <translation>جنوب افريقيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="173"/>
+        <location filename="../../Misc/Language.cpp" line="174"/>
         <source>United States</source>
         <translation>الولايات المتحدة الامريكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="174"/>
+        <location filename="../../Misc/Language.cpp" line="175"/>
         <source>Esperanto</source>
         <translation>اسبرانتو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="175"/>
+        <location filename="../../Misc/Language.cpp" line="176"/>
         <source>Estonian</source>
         <translation>الأستونية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="176"/>
+        <location filename="../../Misc/Language.cpp" line="177"/>
         <source>Ewe</source>
         <translation>الأيوَي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="177"/>
+        <location filename="../../Misc/Language.cpp" line="178"/>
         <source>Faroese</source>
         <translation>الفاروية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="178"/>
+        <location filename="../../Misc/Language.cpp" line="179"/>
         <source>Fijian</source>
         <translation>الفيجية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="179"/>
+        <location filename="../../Misc/Language.cpp" line="180"/>
         <source>Finnish</source>
         <translation>الفنلندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="180"/>
         <location filename="../../Misc/Language.cpp" line="181"/>
         <location filename="../../Misc/Language.cpp" line="182"/>
         <location filename="../../Misc/Language.cpp" line="183"/>
         <location filename="../../Misc/Language.cpp" line="184"/>
         <location filename="../../Misc/Language.cpp" line="185"/>
+        <location filename="../../Misc/Language.cpp" line="186"/>
         <source>French</source>
         <translation>الفرنسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="183"/>
+        <location filename="../../Misc/Language.cpp" line="184"/>
         <source>France</source>
         <translation>فرنسا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="184"/>
-        <location filename="../../Misc/Language.cpp" line="196"/>
+        <location filename="../../Misc/Language.cpp" line="185"/>
+        <location filename="../../Misc/Language.cpp" line="197"/>
         <source>Luxembourg</source>
         <translation>لوكسمبورغ</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="185"/>
-        <location filename="../../Misc/Language.cpp" line="197"/>
-        <location filename="../../Misc/Language.cpp" line="222"/>
+        <location filename="../../Misc/Language.cpp" line="186"/>
+        <location filename="../../Misc/Language.cpp" line="198"/>
+        <location filename="../../Misc/Language.cpp" line="223"/>
         <source>Switzerland</source>
         <translation>سويسرا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="186"/>
+        <location filename="../../Misc/Language.cpp" line="187"/>
         <source>Fulah</source>
         <translation>الفولانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="187"/>
         <location filename="../../Misc/Language.cpp" line="188"/>
+        <location filename="../../Misc/Language.cpp" line="189"/>
         <source>Gaelic</source>
         <translation>الغيلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="187"/>
+        <location filename="../../Misc/Language.cpp" line="188"/>
         <source>Scotland</source>
         <translation>اسكتلندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="189"/>
+        <location filename="../../Misc/Language.cpp" line="190"/>
         <source>Galician</source>
         <translation>الجاليقية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="190"/>
+        <location filename="../../Misc/Language.cpp" line="191"/>
         <source>Ganda</source>
         <translation>كندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="191"/>
+        <location filename="../../Misc/Language.cpp" line="192"/>
         <source>Georgian</source>
         <translation>الجورجية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="192"/>
         <location filename="../../Misc/Language.cpp" line="193"/>
         <location filename="../../Misc/Language.cpp" line="194"/>
         <location filename="../../Misc/Language.cpp" line="195"/>
         <location filename="../../Misc/Language.cpp" line="196"/>
         <location filename="../../Misc/Language.cpp" line="197"/>
+        <location filename="../../Misc/Language.cpp" line="198"/>
         <source>German</source>
         <translation>الألمانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="193"/>
+        <location filename="../../Misc/Language.cpp" line="194"/>
         <source>Austria</source>
         <translation>النمسا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="194"/>
+        <location filename="../../Misc/Language.cpp" line="195"/>
         <source>Germany</source>
         <translation>ألمانيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="195"/>
+        <location filename="../../Misc/Language.cpp" line="196"/>
         <source>Liechtenstein</source>
         <translation>ليختنشتاين</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="198"/>
+        <location filename="../../Misc/Language.cpp" line="199"/>
         <source>Greek, Modern</source>
         <translation>اليونانية، حديثة</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="199"/>
+        <location filename="../../Misc/Language.cpp" line="200"/>
         <source>Greek</source>
         <translation>اليونانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="200"/>
+        <location filename="../../Misc/Language.cpp" line="201"/>
         <source>Guarani</source>
         <translation>الغوارانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="201"/>
+        <location filename="../../Misc/Language.cpp" line="202"/>
         <source>Gujarati</source>
         <translation>غوجوراتي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="202"/>
+        <location filename="../../Misc/Language.cpp" line="203"/>
         <source>Haitian</source>
         <translation>هاييتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="203"/>
+        <location filename="../../Misc/Language.cpp" line="204"/>
         <source>Hausa</source>
         <translation>الهَوْسا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="204"/>
+        <location filename="../../Misc/Language.cpp" line="205"/>
         <source>Hebrew</source>
         <translation>العبرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="205"/>
+        <location filename="../../Misc/Language.cpp" line="206"/>
         <source>Herero</source>
         <translation>الهيريرو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="206"/>
+        <location filename="../../Misc/Language.cpp" line="207"/>
         <source>Hindi</source>
         <translation>الهندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="207"/>
+        <location filename="../../Misc/Language.cpp" line="208"/>
         <source>Hiri Motu</source>
         <translation>الهيري موتو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="208"/>
         <location filename="../../Misc/Language.cpp" line="209"/>
+        <location filename="../../Misc/Language.cpp" line="210"/>
         <source>Hungarian</source>
         <translation>الهنغارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="209"/>
+        <location filename="../../Misc/Language.cpp" line="210"/>
         <source>Hungary</source>
         <translation>هنغارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="210"/>
+        <location filename="../../Misc/Language.cpp" line="211"/>
         <source>Icelandic</source>
         <translation>الايسلندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="211"/>
+        <location filename="../../Misc/Language.cpp" line="212"/>
         <source>Ido</source>
         <translation>الإيدو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="212"/>
+        <location filename="../../Misc/Language.cpp" line="213"/>
         <source>Igbo</source>
         <translation>الإجبوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="213"/>
+        <location filename="../../Misc/Language.cpp" line="214"/>
         <source>Indonesian</source>
         <translation>الاندونيسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="214"/>
+        <location filename="../../Misc/Language.cpp" line="215"/>
         <source>Indonesian - Indonesia</source>
         <translation>الأندونيسية - أندونيسيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="215"/>
+        <location filename="../../Misc/Language.cpp" line="216"/>
         <source>Interlingua</source>
         <translation>إنترلنغوا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="216"/>
+        <location filename="../../Misc/Language.cpp" line="217"/>
         <source>Interlingue</source>
         <translation>إنترلنغوَ</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="217"/>
+        <location filename="../../Misc/Language.cpp" line="218"/>
         <source>Inuktitut</source>
         <translation>الإنكتيتوتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="218"/>
+        <location filename="../../Misc/Language.cpp" line="219"/>
         <source>Inupiaq</source>
         <translation>إنوبياك</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="219"/>
+        <location filename="../../Misc/Language.cpp" line="220"/>
         <source>Irish</source>
         <translation>الايرلندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="220"/>
         <location filename="../../Misc/Language.cpp" line="221"/>
         <location filename="../../Misc/Language.cpp" line="222"/>
+        <location filename="../../Misc/Language.cpp" line="223"/>
         <source>Italian</source>
         <translation>الإيطالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="221"/>
+        <location filename="../../Misc/Language.cpp" line="222"/>
         <source>Italy</source>
         <translation>إيطاليا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="223"/>
+        <location filename="../../Misc/Language.cpp" line="224"/>
         <source>Japanese</source>
         <translation>اليابانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="224"/>
+        <location filename="../../Misc/Language.cpp" line="225"/>
         <source>Javanese</source>
         <translation>الجافانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="225"/>
+        <location filename="../../Misc/Language.cpp" line="226"/>
         <source>Kalaallisut</source>
         <translation>الغرينلاندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="226"/>
+        <location filename="../../Misc/Language.cpp" line="227"/>
         <source>Kannada</source>
         <translation>كنادا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="227"/>
+        <location filename="../../Misc/Language.cpp" line="228"/>
         <source>Kanuri</source>
         <translation>الكانوري</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="228"/>
+        <location filename="../../Misc/Language.cpp" line="229"/>
         <source>Kashmiri</source>
         <translation>الكشميرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="229"/>
+        <location filename="../../Misc/Language.cpp" line="230"/>
         <source>Kazakh</source>
         <translation>الكازاخية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="230"/>
+        <location filename="../../Misc/Language.cpp" line="231"/>
         <source>Kikuyu</source>
         <translation>الكيكويو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="231"/>
+        <location filename="../../Misc/Language.cpp" line="232"/>
         <source>Kinyarwanda</source>
         <translation>الكنيارونداوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="232"/>
+        <location filename="../../Misc/Language.cpp" line="233"/>
         <source>Kirghiz</source>
         <translation>الكرغيزية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="233"/>
+        <location filename="../../Misc/Language.cpp" line="234"/>
         <source>Komi</source>
         <translation>الكومي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="234"/>
+        <location filename="../../Misc/Language.cpp" line="235"/>
         <source>Kongo</source>
         <translation>الكونغو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="235"/>
+        <location filename="../../Misc/Language.cpp" line="236"/>
         <source>Korean</source>
         <translation>الكورية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="236"/>
+        <location filename="../../Misc/Language.cpp" line="237"/>
         <source>Kuanyama</source>
         <translation>الكيونياما</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="237"/>
+        <location filename="../../Misc/Language.cpp" line="238"/>
         <source>Kurdish</source>
         <translation>الكردية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="238"/>
+        <location filename="../../Misc/Language.cpp" line="239"/>
         <source>Lao</source>
         <translation>اللاوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="239"/>
+        <location filename="../../Misc/Language.cpp" line="240"/>
         <source>Latin</source>
         <translation>اللاتينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="240"/>
         <location filename="../../Misc/Language.cpp" line="241"/>
+        <location filename="../../Misc/Language.cpp" line="242"/>
         <source>Latvian</source>
         <translation>اللاتيفية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="241"/>
+        <location filename="../../Misc/Language.cpp" line="242"/>
         <source>Latvia</source>
         <translation>لاتيفيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="242"/>
+        <location filename="../../Misc/Language.cpp" line="243"/>
         <source>Limburgan</source>
         <translation>الليمبورغية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="243"/>
+        <location filename="../../Misc/Language.cpp" line="244"/>
         <source>Lingala</source>
         <translation>اللينجالا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="244"/>
+        <location filename="../../Misc/Language.cpp" line="245"/>
         <source>Lithuanian</source>
         <translation>الليتوانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="245"/>
+        <location filename="../../Misc/Language.cpp" line="246"/>
         <source>Luba-Katanga</source>
         <translation>لوبا-كاتانغا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="246"/>
+        <location filename="../../Misc/Language.cpp" line="247"/>
         <source>Luxembourgish</source>
         <translation>اللوكسمبورغية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="247"/>
+        <location filename="../../Misc/Language.cpp" line="248"/>
         <source>Macedonian</source>
         <translation>المقدونية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="248"/>
+        <location filename="../../Misc/Language.cpp" line="249"/>
         <source>Malagasy</source>
         <translation>الملغاسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="249"/>
+        <location filename="../../Misc/Language.cpp" line="250"/>
         <source>Malayalam</source>
         <translation>الملايلامية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="250"/>
         <location filename="../../Misc/Language.cpp" line="251"/>
         <location filename="../../Misc/Language.cpp" line="252"/>
+        <location filename="../../Misc/Language.cpp" line="253"/>
         <source>Malay</source>
         <translation>الماليزية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="251"/>
+        <location filename="../../Misc/Language.cpp" line="252"/>
         <source>Brunei</source>
         <translation>البرونية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="252"/>
+        <location filename="../../Misc/Language.cpp" line="253"/>
         <source>Malaysia</source>
         <translation>ماليزيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="253"/>
+        <location filename="../../Misc/Language.cpp" line="254"/>
         <source>Maltese</source>
         <translation>المالطية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="254"/>
+        <location filename="../../Misc/Language.cpp" line="255"/>
         <source>Manx</source>
         <translation>المانكسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="255"/>
+        <location filename="../../Misc/Language.cpp" line="256"/>
         <source>Maori</source>
         <translation>الماورية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="256"/>
+        <location filename="../../Misc/Language.cpp" line="257"/>
         <source>Marathi</source>
         <translation>الماراتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="257"/>
+        <location filename="../../Misc/Language.cpp" line="258"/>
         <source>Marshallese</source>
         <translation>المارشلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="258"/>
+        <location filename="../../Misc/Language.cpp" line="259"/>
         <source>Mongolian</source>
         <translation>المنغولية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="259"/>
+        <location filename="../../Misc/Language.cpp" line="260"/>
         <source>Nauru</source>
         <translation>النورو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="260"/>
+        <location filename="../../Misc/Language.cpp" line="261"/>
         <source>Navajo</source>
         <translation>النافاجو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="261"/>
         <location filename="../../Misc/Language.cpp" line="262"/>
+        <location filename="../../Misc/Language.cpp" line="263"/>
         <source>Ndebele</source>
         <translation>النديبيلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="261"/>
+        <location filename="../../Misc/Language.cpp" line="262"/>
         <source>North</source>
         <translation>الشمال</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="262"/>
+        <location filename="../../Misc/Language.cpp" line="263"/>
         <source>South</source>
         <translation>الجنوب</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="263"/>
+        <location filename="../../Misc/Language.cpp" line="264"/>
         <source>Ndonga</source>
         <translation>الندونجا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="264"/>
+        <location filename="../../Misc/Language.cpp" line="265"/>
         <source>Nepali</source>
         <translation>النيبالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="265"/>
+        <location filename="../../Misc/Language.cpp" line="266"/>
         <source>Northern, Sami</source>
         <translation>الشمالية، سامي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="266"/>
         <location filename="../../Misc/Language.cpp" line="267"/>
         <location filename="../../Misc/Language.cpp" line="268"/>
+        <location filename="../../Misc/Language.cpp" line="269"/>
         <source>Norwegian</source>
         <translation>النرويجية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="267"/>
+        <location filename="../../Misc/Language.cpp" line="268"/>
         <source>Bokmal</source>
         <translation>البوكمالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="268"/>
+        <location filename="../../Misc/Language.cpp" line="269"/>
         <source>Nynorsk</source>
         <translation>النينورسكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="269"/>
+        <location filename="../../Misc/Language.cpp" line="270"/>
         <source>Nyanja</source>
         <translation>النيانجا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="270"/>
+        <location filename="../../Misc/Language.cpp" line="271"/>
         <source>Occitan</source>
         <translation>الأوكسيتانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="271"/>
+        <location filename="../../Misc/Language.cpp" line="272"/>
         <source>Ojibwa</source>
         <translation>الأوجبوا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="272"/>
+        <location filename="../../Misc/Language.cpp" line="273"/>
         <source>Oriya</source>
         <translation>الأورياوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="273"/>
+        <location filename="../../Misc/Language.cpp" line="274"/>
         <source>Oromo</source>
         <translation>الأورومية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="274"/>
+        <location filename="../../Misc/Language.cpp" line="275"/>
         <source>Ossetian</source>
         <translation>الأوسيتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="275"/>
+        <location filename="../../Misc/Language.cpp" line="276"/>
         <source>Pali</source>
         <translation>البالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="276"/>
+        <location filename="../../Misc/Language.cpp" line="277"/>
         <source>Panjabi</source>
         <translation>البنجابية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="277"/>
+        <location filename="../../Misc/Language.cpp" line="278"/>
         <source>Persian</source>
         <translation>الفارسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="278"/>
+        <location filename="../../Misc/Language.cpp" line="279"/>
         <source>Polish</source>
         <translation>البولندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="279"/>
         <location filename="../../Misc/Language.cpp" line="280"/>
         <location filename="../../Misc/Language.cpp" line="281"/>
+        <location filename="../../Misc/Language.cpp" line="282"/>
         <source>Portuguese</source>
         <translation>البرتغالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="280"/>
+        <location filename="../../Misc/Language.cpp" line="281"/>
         <source>Brazil</source>
         <translation>البرازيل</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="281"/>
+        <location filename="../../Misc/Language.cpp" line="282"/>
         <source>Portugal</source>
         <translation>البرتغال</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="282"/>
+        <location filename="../../Misc/Language.cpp" line="283"/>
         <source>Pushto</source>
         <translation>بشتو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="283"/>
+        <location filename="../../Misc/Language.cpp" line="284"/>
         <source>Quechua</source>
         <translation>الكويتشوا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="284"/>
         <location filename="../../Misc/Language.cpp" line="285"/>
         <location filename="../../Misc/Language.cpp" line="286"/>
+        <location filename="../../Misc/Language.cpp" line="287"/>
         <source>Romanian</source>
         <translation>الرومانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="285"/>
-        <location filename="../../Misc/Language.cpp" line="290"/>
+        <location filename="../../Misc/Language.cpp" line="286"/>
+        <location filename="../../Misc/Language.cpp" line="291"/>
         <source>Moldova</source>
         <translation>مولدوفا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="286"/>
+        <location filename="../../Misc/Language.cpp" line="287"/>
         <source>Romania</source>
         <translation>رومانيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="287"/>
+        <location filename="../../Misc/Language.cpp" line="288"/>
         <source>Romansh</source>
         <translation>الرومانشية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="288"/>
+        <location filename="../../Misc/Language.cpp" line="289"/>
         <source>Rundi</source>
         <translation>الرُندي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="289"/>
         <location filename="../../Misc/Language.cpp" line="290"/>
+        <location filename="../../Misc/Language.cpp" line="291"/>
         <source>Russian</source>
         <translation>الروسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="291"/>
+        <location filename="../../Misc/Language.cpp" line="292"/>
         <source>Samoan</source>
         <translation>الساموائية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="292"/>
+        <location filename="../../Misc/Language.cpp" line="293"/>
         <source>Sango</source>
         <translation>السانجو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="293"/>
+        <location filename="../../Misc/Language.cpp" line="294"/>
         <source>Sanskrit</source>
         <translation>السانسكريتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="294"/>
+        <location filename="../../Misc/Language.cpp" line="295"/>
         <source>Sardinian</source>
         <translation>السردينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="295"/>
         <location filename="../../Misc/Language.cpp" line="296"/>
+        <location filename="../../Misc/Language.cpp" line="297"/>
         <source>Serbian</source>
         <translation>الصربية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="296"/>
+        <location filename="../../Misc/Language.cpp" line="297"/>
         <source>Serbia</source>
         <translation>الصرب</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="297"/>
+        <location filename="../../Misc/Language.cpp" line="298"/>
         <source>Shona</source>
         <translation>الشونا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="298"/>
+        <location filename="../../Misc/Language.cpp" line="299"/>
         <source>Sichuan Yi</source>
         <translation>الشيشوان يي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="299"/>
+        <location filename="../../Misc/Language.cpp" line="300"/>
         <source>Sindhi</source>
         <translation>السندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="300"/>
+        <location filename="../../Misc/Language.cpp" line="301"/>
         <source>Sinhala</source>
         <translation>السينهالا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="301"/>
+        <location filename="../../Misc/Language.cpp" line="302"/>
         <source>Slovak</source>
         <translation>سلوفاكيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="302"/>
+        <location filename="../../Misc/Language.cpp" line="303"/>
         <source>Slovenian</source>
         <translation>السلوفينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="303"/>
+        <location filename="../../Misc/Language.cpp" line="304"/>
         <source>Somali</source>
         <translation>الصومالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="304"/>
+        <location filename="../../Misc/Language.cpp" line="305"/>
         <source>Sotho, Southern</source>
         <translation>السوتو، الجنوبية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="305"/>
         <location filename="../../Misc/Language.cpp" line="306"/>
         <location filename="../../Misc/Language.cpp" line="307"/>
         <location filename="../../Misc/Language.cpp" line="308"/>
@@ -7653,1823 +7655,1830 @@ Do you want to save your changes?</source>
         <location filename="../../Misc/Language.cpp" line="322"/>
         <location filename="../../Misc/Language.cpp" line="323"/>
         <location filename="../../Misc/Language.cpp" line="324"/>
+        <location filename="../../Misc/Language.cpp" line="325"/>
         <source>Spanish</source>
         <translation>الاسبانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="306"/>
+        <location filename="../../Misc/Language.cpp" line="307"/>
         <source>Argentina</source>
         <translation>الأرجنتين</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="307"/>
+        <location filename="../../Misc/Language.cpp" line="308"/>
         <source>Bolivia</source>
         <translation>بوليفيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="308"/>
+        <location filename="../../Misc/Language.cpp" line="309"/>
         <source>Chile</source>
         <translation>شيلي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="309"/>
+        <location filename="../../Misc/Language.cpp" line="310"/>
         <source>Colombia</source>
         <translation>كولومبيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="310"/>
+        <location filename="../../Misc/Language.cpp" line="311"/>
         <source>Costa Rica</source>
         <translation>كوستاريكا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="311"/>
+        <location filename="../../Misc/Language.cpp" line="312"/>
         <source>Dominican Republic</source>
         <translation>جمهورية الدومينيكان</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="312"/>
+        <location filename="../../Misc/Language.cpp" line="313"/>
         <source>Ecuador</source>
         <translation>الإكوادور</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="313"/>
+        <location filename="../../Misc/Language.cpp" line="314"/>
         <source>El Salvador</source>
         <translation>أل سلفادور</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="314"/>
+        <location filename="../../Misc/Language.cpp" line="315"/>
         <source>Guatemala</source>
         <translation>غواتيمالا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="315"/>
+        <location filename="../../Misc/Language.cpp" line="316"/>
         <source>Honduras</source>
         <translation>هندوراس</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="316"/>
+        <location filename="../../Misc/Language.cpp" line="317"/>
         <source>Mexico</source>
         <translation>المكسيك</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="317"/>
+        <location filename="../../Misc/Language.cpp" line="318"/>
         <source>Nicaragua</source>
         <translation>نيكاراغوا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="318"/>
+        <location filename="../../Misc/Language.cpp" line="319"/>
         <source>Panama</source>
         <translation>بَنَما</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="319"/>
+        <location filename="../../Misc/Language.cpp" line="320"/>
         <source>Paraguay</source>
         <translation>باراغواي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="320"/>
+        <location filename="../../Misc/Language.cpp" line="321"/>
         <source>Peru</source>
         <translation>بيرو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="321"/>
+        <location filename="../../Misc/Language.cpp" line="322"/>
         <source>Puerto Rico</source>
         <translation>بورتو ريكو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="323"/>
+        <location filename="../../Misc/Language.cpp" line="324"/>
         <source>Uruguay</source>
         <translation>أوراغواي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="324"/>
+        <location filename="../../Misc/Language.cpp" line="325"/>
         <source>Venezuela</source>
         <translation>فنزويلا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="325"/>
+        <location filename="../../Misc/Language.cpp" line="326"/>
         <source>Sundanese</source>
         <translation>السوندانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="326"/>
+        <location filename="../../Misc/Language.cpp" line="327"/>
         <source>Swahili</source>
         <translation>السواحيلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="327"/>
+        <location filename="../../Misc/Language.cpp" line="328"/>
         <source>Swati</source>
         <translation>السواتي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="328"/>
         <location filename="../../Misc/Language.cpp" line="329"/>
         <location filename="../../Misc/Language.cpp" line="330"/>
+        <location filename="../../Misc/Language.cpp" line="331"/>
         <source>Swedish</source>
         <translation>السويدية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="329"/>
+        <location filename="../../Misc/Language.cpp" line="330"/>
         <source>Finland</source>
         <translation>فنلندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="330"/>
+        <location filename="../../Misc/Language.cpp" line="331"/>
         <source>Sweden</source>
         <translation>السويد</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="331"/>
+        <location filename="../../Misc/Language.cpp" line="332"/>
         <source>Tagalog</source>
         <translation>التغالوغية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="332"/>
+        <location filename="../../Misc/Language.cpp" line="333"/>
         <source>Tahitian</source>
         <translation>التاهيتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="333"/>
+        <location filename="../../Misc/Language.cpp" line="334"/>
         <source>Tajik</source>
         <translation>الطاجيكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="334"/>
+        <location filename="../../Misc/Language.cpp" line="335"/>
         <source>Tamil</source>
         <translation>التاميلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="335"/>
+        <location filename="../../Misc/Language.cpp" line="336"/>
         <source>Tatar</source>
         <translation>التترية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="336"/>
+        <location filename="../../Misc/Language.cpp" line="337"/>
         <source>Telugu</source>
         <translation>التيلوغوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="337"/>
+        <location filename="../../Misc/Language.cpp" line="338"/>
         <source>Thai</source>
         <translation>التايوانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="338"/>
+        <location filename="../../Misc/Language.cpp" line="339"/>
         <source>Tibetan</source>
         <translation>التبتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="339"/>
+        <location filename="../../Misc/Language.cpp" line="340"/>
         <source>Tigrinya</source>
         <translation>التغرينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="340"/>
+        <location filename="../../Misc/Language.cpp" line="341"/>
         <source>Tonga</source>
         <translation>التونغي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="341"/>
+        <location filename="../../Misc/Language.cpp" line="342"/>
         <source>Tsonga</source>
         <translation>التسونجية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="342"/>
+        <location filename="../../Misc/Language.cpp" line="343"/>
         <source>Tswana</source>
         <translation>التسوانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="343"/>
         <location filename="../../Misc/Language.cpp" line="344"/>
+        <location filename="../../Misc/Language.cpp" line="345"/>
         <source>Turkish</source>
         <translation>التركية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="344"/>
+        <location filename="../../Misc/Language.cpp" line="345"/>
         <source>Turkey</source>
         <translation>تركيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="345"/>
+        <location filename="../../Misc/Language.cpp" line="346"/>
         <source>Turkmen</source>
         <translation>التركمانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="346"/>
+        <location filename="../../Misc/Language.cpp" line="347"/>
         <source>Twi</source>
         <translation>التوي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="347"/>
+        <location filename="../../Misc/Language.cpp" line="348"/>
         <source>Uighur</source>
         <translation>اليوغورية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="348"/>
         <location filename="../../Misc/Language.cpp" line="349"/>
+        <location filename="../../Misc/Language.cpp" line="350"/>
         <source>Ukrainian</source>
         <translation>الأوكرانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="349"/>
+        <location filename="../../Misc/Language.cpp" line="350"/>
         <source>Ukraine</source>
         <translation>أوكرانيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="350"/>
+        <location filename="../../Misc/Language.cpp" line="351"/>
         <source>Urdu</source>
         <translation>الاوردية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="351"/>
         <location filename="../../Misc/Language.cpp" line="352"/>
+        <location filename="../../Misc/Language.cpp" line="353"/>
         <source>Uzbek</source>
         <translation>الأوزبكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="352"/>
+        <location filename="../../Misc/Language.cpp" line="353"/>
         <source>Uzbekistan</source>
         <translation>أوزباكستان</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="353"/>
+        <location filename="../../Misc/Language.cpp" line="354"/>
         <source>Venda</source>
         <translation>فندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="354"/>
+        <location filename="../../Misc/Language.cpp" line="355"/>
         <source>Vietnamese</source>
         <translation>الفيتنامية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="355"/>
+        <location filename="../../Misc/Language.cpp" line="356"/>
         <source>Volapuk</source>
         <translation>الفولابوكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="356"/>
+        <location filename="../../Misc/Language.cpp" line="357"/>
         <source>Walloon</source>
         <translation>الوالونية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="357"/>
+        <location filename="../../Misc/Language.cpp" line="358"/>
         <source>Welsh</source>
         <translation>الويلزية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="358"/>
+        <location filename="../../Misc/Language.cpp" line="359"/>
         <source>Western Frisian</source>
         <translation>الفريسية الغربية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="359"/>
+        <location filename="../../Misc/Language.cpp" line="360"/>
         <source>Wolof</source>
         <translation>الولوفية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="360"/>
+        <location filename="../../Misc/Language.cpp" line="361"/>
         <source>Xhosa</source>
         <translation>الخوسا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="361"/>
+        <location filename="../../Misc/Language.cpp" line="362"/>
         <source>Yiddish</source>
         <translation>اليديشية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="362"/>
+        <location filename="../../Misc/Language.cpp" line="363"/>
         <source>Yoruba</source>
         <translation>اليوروباوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="363"/>
+        <location filename="../../Misc/Language.cpp" line="364"/>
         <source>Zhuang</source>
         <translation>الزهيونج</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="364"/>
+        <location filename="../../Misc/Language.cpp" line="365"/>
         <source>Zulu</source>
         <translation>الزولو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="365"/>
+        <location filename="../../Misc/Language.cpp" line="366"/>
         <source>Achinese</source>
         <translation>الأتشيهية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="366"/>
+        <location filename="../../Misc/Language.cpp" line="367"/>
         <source>Acoli</source>
         <translation>الأكولية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="367"/>
+        <location filename="../../Misc/Language.cpp" line="368"/>
         <source>Adangme</source>
         <translation>الأدانغمية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="368"/>
+        <location filename="../../Misc/Language.cpp" line="369"/>
         <source>Adygei, Adyghe</source>
         <translation>الأديغية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="369"/>
+        <location filename="../../Misc/Language.cpp" line="370"/>
         <source>Afrihili</source>
         <translation>أفرهيلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="370"/>
+        <location filename="../../Misc/Language.cpp" line="371"/>
         <source>Afro-Asiatic languages</source>
         <translation>لغات أفريقية-آسيوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="371"/>
+        <location filename="../../Misc/Language.cpp" line="372"/>
         <source>Ainu</source>
         <translation>الأينو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="372"/>
+        <location filename="../../Misc/Language.cpp" line="373"/>
         <source>Akkadian</source>
         <translation>الأكدية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="373"/>
+        <location filename="../../Misc/Language.cpp" line="374"/>
         <source>Aleut</source>
         <translation>الأليوتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="374"/>
+        <location filename="../../Misc/Language.cpp" line="375"/>
         <source>Algonquian languages</source>
         <translation>اللغات الألغونكوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="375"/>
+        <location filename="../../Misc/Language.cpp" line="376"/>
         <source>Altaic languages</source>
         <translation>اللغات الألتائية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="376"/>
+        <location filename="../../Misc/Language.cpp" line="377"/>
         <source>Angika</source>
         <translation>الأنجيكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="377"/>
+        <location filename="../../Misc/Language.cpp" line="378"/>
         <source>Apache languages</source>
         <translation>لغات الأباتشي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="378"/>
+        <location filename="../../Misc/Language.cpp" line="379"/>
         <source>Arapaho</source>
         <translation>الأراباهو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="379"/>
+        <location filename="../../Misc/Language.cpp" line="380"/>
         <source>Arawak</source>
         <translation>الأراواكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="380"/>
+        <location filename="../../Misc/Language.cpp" line="381"/>
         <source>Aromanian, Arumanian, Macedo-Romanian</source>
         <translation>الأرُومونية، الأرَومونية، الرومانية-المقدونية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="381"/>
+        <location filename="../../Misc/Language.cpp" line="382"/>
         <source>Artificial languages</source>
         <translation>اللغات الصناعية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="382"/>
+        <location filename="../../Misc/Language.cpp" line="383"/>
         <source>Asturian, Asturleonese, Bable, Leonese</source>
         <translation>الأستورية، الأستورليوية، البابْلية، الليونية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="383"/>
+        <location filename="../../Misc/Language.cpp" line="384"/>
         <source>Athapascan languages</source>
         <translation>اللغات الأثاباسكانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="384"/>
+        <location filename="../../Misc/Language.cpp" line="385"/>
         <source>Australian languages</source>
         <translation>اللغات الاسترالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="385"/>
+        <location filename="../../Misc/Language.cpp" line="386"/>
         <source>Austronesian languages</source>
         <translation>اللغات الأسترونيزية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="386"/>
+        <location filename="../../Misc/Language.cpp" line="387"/>
         <source>Awadhi</source>
         <translation>الهندوآرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="387"/>
+        <location filename="../../Misc/Language.cpp" line="388"/>
         <source>Balinese</source>
         <translation>البالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="388"/>
+        <location filename="../../Misc/Language.cpp" line="389"/>
         <source>Baltic languages</source>
         <translation>اللغات البلطيقية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="389"/>
+        <location filename="../../Misc/Language.cpp" line="390"/>
         <source>Baluchi</source>
         <translation>البالوشية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="390"/>
+        <location filename="../../Misc/Language.cpp" line="391"/>
         <source>Bamileke languages</source>
         <translation>اللغات الباميليكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="391"/>
+        <location filename="../../Misc/Language.cpp" line="392"/>
         <source>Banda languages</source>
         <translation>لغات الباندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="392"/>
+        <location filename="../../Misc/Language.cpp" line="393"/>
         <source>Bantu languages</source>
         <translation>لغات البانتو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="393"/>
+        <location filename="../../Misc/Language.cpp" line="394"/>
         <source>Basa</source>
         <translation>الباسا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="394"/>
+        <location filename="../../Misc/Language.cpp" line="395"/>
         <source>Batak languages</source>
         <translation>لغات الباتاك</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="395"/>
+        <location filename="../../Misc/Language.cpp" line="396"/>
         <source>Bedawiyet, Beja</source>
         <translation>البداوية، البجا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="396"/>
+        <location filename="../../Misc/Language.cpp" line="397"/>
         <source>Bemba</source>
         <translation>البمْبا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="397"/>
+        <location filename="../../Misc/Language.cpp" line="398"/>
         <source>Berber languages</source>
         <translation>لغات البربر</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="398"/>
+        <location filename="../../Misc/Language.cpp" line="399"/>
         <source>Bhojpuri</source>
         <translation>البوجبورية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="399"/>
+        <location filename="../../Misc/Language.cpp" line="400"/>
         <source>Bikol</source>
         <translation>البيكول</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="400"/>
+        <location filename="../../Misc/Language.cpp" line="401"/>
         <source>Bilin, Blin</source>
         <translation>بيلين، بلين</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="401"/>
+        <location filename="../../Misc/Language.cpp" line="402"/>
         <source>Bini, Edo</source>
         <translation>البيني، أدو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="402"/>
+        <location filename="../../Misc/Language.cpp" line="403"/>
         <source>Bliss, Blissymbols, Blissymbolics</source>
         <translation>البليس، رموز بليس، رمزيات بليس</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="403"/>
+        <location filename="../../Misc/Language.cpp" line="404"/>
         <source>Braj</source>
         <translation>البرجية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="404"/>
+        <location filename="../../Misc/Language.cpp" line="405"/>
         <source>Buginese</source>
         <translation>البوقسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="405"/>
+        <location filename="../../Misc/Language.cpp" line="406"/>
         <source>Buriat</source>
         <translation>البوريات</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="406"/>
+        <location filename="../../Misc/Language.cpp" line="407"/>
         <source>Caddo</source>
         <translation>الكادو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="407"/>
+        <location filename="../../Misc/Language.cpp" line="408"/>
         <source>Caucasian languages</source>
         <translation>اللغات القوقازية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="408"/>
+        <location filename="../../Misc/Language.cpp" line="409"/>
         <source>Cebuano</source>
         <translation>السيبوانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="409"/>
+        <location filename="../../Misc/Language.cpp" line="410"/>
         <source>Celtic languages</source>
         <translation>لغات السلتيك</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="410"/>
+        <location filename="../../Misc/Language.cpp" line="411"/>
         <source>Central American Indian languages</source>
         <translation>اللغات الهندية الامريكية الوسطى</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="411"/>
+        <location filename="../../Misc/Language.cpp" line="412"/>
         <source>Chagatai</source>
         <translation>الجغتائية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="412"/>
+        <location filename="../../Misc/Language.cpp" line="413"/>
         <source>Chamic languages</source>
         <translation>الجامكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="413"/>
+        <location filename="../../Misc/Language.cpp" line="414"/>
         <source>Cherokee</source>
         <translation>الشيروكى</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="414"/>
+        <location filename="../../Misc/Language.cpp" line="415"/>
         <source>Cheyenne</source>
         <translation>الشايانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="415"/>
+        <location filename="../../Misc/Language.cpp" line="416"/>
         <source>Chibcha</source>
         <translation>الجبجا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="416"/>
+        <location filename="../../Misc/Language.cpp" line="417"/>
         <source>Chinook jargon</source>
         <translation>الشينوك جارجون</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="417"/>
+        <location filename="../../Misc/Language.cpp" line="418"/>
         <source>Chipewyan, Dene Suline</source>
         <translation>الشيباواين، دني سولاين</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="418"/>
+        <location filename="../../Misc/Language.cpp" line="419"/>
         <source>Choctaw</source>
         <translation>تشوكتاو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="419"/>
+        <location filename="../../Misc/Language.cpp" line="420"/>
         <source>Chuukese</source>
         <translation>التشوكيز</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="420"/>
+        <location filename="../../Misc/Language.cpp" line="421"/>
         <source>Classical Nepal Bhasa/Newari, Old Newari</source>
         <translation>البهاسية النيبالية التقليدية\النيوارية، النيوارية القديمة</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="421"/>
+        <location filename="../../Misc/Language.cpp" line="422"/>
         <source>Classical Syriac</source>
         <translation>السريانية الكلاسيكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="422"/>
+        <location filename="../../Misc/Language.cpp" line="423"/>
         <source>Coptic</source>
         <translation>القبطية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="423"/>
+        <location filename="../../Misc/Language.cpp" line="424"/>
         <source>Creek</source>
         <translation>الكريكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="424"/>
+        <location filename="../../Misc/Language.cpp" line="425"/>
         <source>Creoles and pidgins</source>
         <translation>المولدة والهجينة</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="425"/>
+        <location filename="../../Misc/Language.cpp" line="426"/>
         <source>Creoles and pidgins- English based</source>
         <translation>المولدة والهجينة- تستند إلى الانجليزية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="426"/>
+        <location filename="../../Misc/Language.cpp" line="427"/>
         <source>Creoles and pidgins- French-based</source>
         <translation>المولدة والهجينة- تستند إلى الفرنسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="427"/>
+        <location filename="../../Misc/Language.cpp" line="428"/>
         <source>Creoles and pidgins- Portuguese-based</source>
         <translation>المولدة والهجينة- تستند إلى البرتغالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="428"/>
+        <location filename="../../Misc/Language.cpp" line="429"/>
         <source>Crimean Tatar/Turkish</source>
         <translation>القرمية التتارية\التركية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="429"/>
+        <location filename="../../Misc/Language.cpp" line="430"/>
         <source>Cushitic languages</source>
         <translation>اللغات الكوشية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="430"/>
+        <location filename="../../Misc/Language.cpp" line="431"/>
         <source>Dakota</source>
         <translation>داكوتا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="431"/>
+        <location filename="../../Misc/Language.cpp" line="432"/>
         <source>Dargwa</source>
         <translation>الدرغينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="432"/>
+        <location filename="../../Misc/Language.cpp" line="433"/>
         <source>Delaware</source>
         <translation>ديلاوير</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="433"/>
+        <location filename="../../Misc/Language.cpp" line="434"/>
         <source>Dimili, Dimli, Zaza, Zazaki, Kirdki, Kirmanjki</source>
         <translation>ديميلي، ديملي، زارا، زازاكي، كيردكي، كيرمانجكي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="434"/>
+        <location filename="../../Misc/Language.cpp" line="435"/>
         <source>Dinka</source>
         <translation>الدينكا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="435"/>
+        <location filename="../../Misc/Language.cpp" line="436"/>
         <source>Dogri</source>
         <translation>الدوغرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="436"/>
+        <location filename="../../Misc/Language.cpp" line="437"/>
         <source>Dogrib</source>
         <translation>الدوغربية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="437"/>
+        <location filename="../../Misc/Language.cpp" line="438"/>
         <source>Dravidian languages</source>
         <translation>اللغات الدرافيدية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="438"/>
+        <location filename="../../Misc/Language.cpp" line="439"/>
         <source>Duala</source>
         <translation>الدوالا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="439"/>
+        <location filename="../../Misc/Language.cpp" line="440"/>
         <source>Dutch- Middle (ca.1050-1350)</source>
         <translation>الألمانية- وسطى (تقريبا.1050-1350)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="440"/>
+        <location filename="../../Misc/Language.cpp" line="441"/>
         <source>Dyula</source>
         <translation>الديولية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="441"/>
+        <location filename="../../Misc/Language.cpp" line="442"/>
         <source>Eastern Frisian</source>
         <translation>الفريسية الشرقية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="442"/>
+        <location filename="../../Misc/Language.cpp" line="443"/>
         <source>Efik</source>
         <translation>الأفيكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="443"/>
+        <location filename="../../Misc/Language.cpp" line="444"/>
         <source>Egyptian (Ancient)</source>
         <translation>المصرية (القديمة)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="444"/>
+        <location filename="../../Misc/Language.cpp" line="445"/>
         <source>Ekajuk</source>
         <translation>الإكاجُك</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="445"/>
+        <location filename="../../Misc/Language.cpp" line="446"/>
         <source>Elamite</source>
         <translation>العيلامية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="446"/>
+        <location filename="../../Misc/Language.cpp" line="447"/>
         <source>English- Middle (1100-1500)</source>
         <translation>الانكليزية- وسطى (1100-1500)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="447"/>
+        <location filename="../../Misc/Language.cpp" line="448"/>
         <source>English- Old (ca.450-1100)</source>
         <translation>الانكليزية- قديمة (تقريبا.450-1100)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="448"/>
+        <location filename="../../Misc/Language.cpp" line="449"/>
         <source>Erzya</source>
         <translation>الإرزيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="449"/>
+        <location filename="../../Misc/Language.cpp" line="450"/>
         <source>Ewondo</source>
         <translation>الأووندو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="450"/>
+        <location filename="../../Misc/Language.cpp" line="451"/>
         <source>Fang</source>
         <translation>الفونغية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="451"/>
+        <location filename="../../Misc/Language.cpp" line="452"/>
         <source>Fanti</source>
         <translation>الفانتي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="452"/>
+        <location filename="../../Misc/Language.cpp" line="453"/>
         <source>Filipino, Pilipino</source>
         <translation>الفلبينية، البلبينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="453"/>
+        <location filename="../../Misc/Language.cpp" line="454"/>
         <source>Finno-Ugrian languages</source>
         <translation>لغات فنلندية أوغرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="454"/>
+        <location filename="../../Misc/Language.cpp" line="455"/>
         <source>Fon</source>
         <translation>الفون</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="455"/>
+        <location filename="../../Misc/Language.cpp" line="456"/>
         <source>French- Middle (ca.1400-1600)</source>
         <translation>الفرنسية- وسطى (تقريبا 1400‏-1600)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="456"/>
+        <location filename="../../Misc/Language.cpp" line="457"/>
         <source>French- Old (842-ca.1400)</source>
         <translation>فرنسية-قديمة (842-ما يقارب 1400)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="457"/>
+        <location filename="../../Misc/Language.cpp" line="458"/>
         <source>Friulian</source>
         <translation>الفرايليانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="458"/>
+        <location filename="../../Misc/Language.cpp" line="459"/>
         <source>Ga</source>
         <translation>الغا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="459"/>
+        <location filename="../../Misc/Language.cpp" line="460"/>
         <source>Galibi Carib</source>
         <translation>الكاريبي الغاليبية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="460"/>
+        <location filename="../../Misc/Language.cpp" line="461"/>
         <source>Gayo</source>
         <translation>الغايو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="461"/>
+        <location filename="../../Misc/Language.cpp" line="462"/>
         <source>Gbaya</source>
         <translation>الغْبايا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="462"/>
+        <location filename="../../Misc/Language.cpp" line="463"/>
         <source>Geez</source>
         <translation>الجعزية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="463"/>
+        <location filename="../../Misc/Language.cpp" line="464"/>
         <source>German- Middle High (ca.1050-1500)</source>
         <translation>الألمانية- الوسطى العليا (تقريبا.1050-1500)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="464"/>
+        <location filename="../../Misc/Language.cpp" line="465"/>
         <source>German- Old High (ca.750-1050)</source>
         <translation>الألمانية- القديمة العليا (تقريبا.750-1050)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="465"/>
+        <location filename="../../Misc/Language.cpp" line="466"/>
         <source>Germanic languages</source>
         <translation>اللغات الألمانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="466"/>
+        <location filename="../../Misc/Language.cpp" line="467"/>
         <source>Gilbertese</source>
         <translation>الكيريباتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="467"/>
+        <location filename="../../Misc/Language.cpp" line="468"/>
         <source>Gilaki</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="468"/>
+        <location filename="../../Misc/Language.cpp" line="469"/>
         <source>Gondi</source>
         <translation>الغوندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="469"/>
+        <location filename="../../Misc/Language.cpp" line="470"/>
         <source>Gorontalo</source>
         <translation>الغورونتالوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="470"/>
+        <location filename="../../Misc/Language.cpp" line="471"/>
         <source>Gothic</source>
         <translation>القوطية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="471"/>
+        <location filename="../../Misc/Language.cpp" line="472"/>
         <source>Grebo</source>
         <translation>الغريبو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="472"/>
+        <location filename="../../Misc/Language.cpp" line="473"/>
         <source>Greek- Ancient (to 1453)</source>
         <translation>اليونانية- قديم (الى 1453)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="473"/>
+        <location filename="../../Misc/Language.cpp" line="474"/>
         <source>Gwich&apos;in</source>
         <translation>الغويشنية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="474"/>
+        <location filename="../../Misc/Language.cpp" line="475"/>
         <source>Haida</source>
         <translation>الهايدَوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="475"/>
+        <location filename="../../Misc/Language.cpp" line="476"/>
         <source>Hawaiian</source>
         <translation>الهاواوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="476"/>
+        <location filename="../../Misc/Language.cpp" line="477"/>
         <source>Hiligaynon</source>
         <translation>الهيليغاينوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="477"/>
+        <location filename="../../Misc/Language.cpp" line="478"/>
         <source>Himachali, Western Pahari languages</source>
         <translation>الهيماشالوية، لغات غرب باهاري</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="478"/>
+        <location filename="../../Misc/Language.cpp" line="479"/>
         <source>Hittite</source>
         <translation>الحيثية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="479"/>
+        <location filename="../../Misc/Language.cpp" line="480"/>
         <source>Hmong, Mong</source>
         <translation>المَنغ</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="480"/>
+        <location filename="../../Misc/Language.cpp" line="481"/>
         <source>Hupa</source>
         <translation>الهوبا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="481"/>
+        <location filename="../../Misc/Language.cpp" line="482"/>
         <source>Iban</source>
         <translation>الإبانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="482"/>
+        <location filename="../../Misc/Language.cpp" line="483"/>
         <source>Ijo languages</source>
         <translation>الإيجو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="483"/>
+        <location filename="../../Misc/Language.cpp" line="484"/>
         <source>Iloko</source>
         <translation>الإيلوكانوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="484"/>
+        <location filename="../../Misc/Language.cpp" line="485"/>
         <source>Inari Sami</source>
         <translation>سامي إنارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="485"/>
+        <location filename="../../Misc/Language.cpp" line="486"/>
         <source>Indic languages</source>
         <translation>لغات هندية آرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="486"/>
+        <location filename="../../Misc/Language.cpp" line="487"/>
         <source>Indo-European languages</source>
         <translation>اللغات الهندو-أوربية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="487"/>
+        <location filename="../../Misc/Language.cpp" line="488"/>
         <source>Ingush</source>
         <translation>الإنغوشية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="488"/>
+        <location filename="../../Misc/Language.cpp" line="489"/>
         <source>Iranian languages</source>
         <translation>اللغات الايرانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="489"/>
+        <location filename="../../Misc/Language.cpp" line="490"/>
         <source>Irish- Middle (900-1200)</source>
         <translation>الايرلندية - وسطى (900-1200)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="490"/>
+        <location filename="../../Misc/Language.cpp" line="491"/>
         <source>Irish- Old (to 900)</source>
         <translation>الايرلندية -قديمة (الى 900)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="491"/>
+        <location filename="../../Misc/Language.cpp" line="492"/>
         <source>Iroquoian languages</source>
         <translation>اللغات الإيركووية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="492"/>
+        <location filename="../../Misc/Language.cpp" line="493"/>
         <source>Jingpho, Kachin</source>
         <translation>الجنغبووية، الكاجنية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="493"/>
+        <location filename="../../Misc/Language.cpp" line="494"/>
         <source>Judeo-Arabic</source>
         <translation>عربية-يهودية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="494"/>
+        <location filename="../../Misc/Language.cpp" line="495"/>
         <source>Judeo-Persian</source>
         <translation>فارسية-يهودية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="495"/>
+        <location filename="../../Misc/Language.cpp" line="496"/>
         <source>Kabardian</source>
         <translation>القبردينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="496"/>
+        <location filename="../../Misc/Language.cpp" line="497"/>
         <source>Kabyle</source>
         <translation>القبيلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="497"/>
+        <location filename="../../Misc/Language.cpp" line="498"/>
         <source>Kalmyk, Oirat</source>
         <translation>الكالميكية، أويرات</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="498"/>
+        <location filename="../../Misc/Language.cpp" line="499"/>
         <source>Kamba</source>
         <translation>الكامبا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="499"/>
+        <location filename="../../Misc/Language.cpp" line="500"/>
         <source>Kapampangan, Pampanga</source>
         <translation>كابامبانجان، بامبانجا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="500"/>
+        <location filename="../../Misc/Language.cpp" line="501"/>
         <source>Kara-Kalpak</source>
         <translation>القرقلباغية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="501"/>
+        <location filename="../../Misc/Language.cpp" line="502"/>
         <source>Karachay-Balkar</source>
         <translation>القراشاي بلقار</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="502"/>
+        <location filename="../../Misc/Language.cpp" line="503"/>
         <source>Karelian</source>
         <translation>الكاريلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="503"/>
+        <location filename="../../Misc/Language.cpp" line="504"/>
         <source>Karen languages</source>
         <translation>لغات الكَرَن</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="504"/>
+        <location filename="../../Misc/Language.cpp" line="505"/>
         <source>Kashubian</source>
         <translation>الكاشوبية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="505"/>
+        <location filename="../../Misc/Language.cpp" line="506"/>
         <source>Kawi</source>
         <translation>الكاوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="506"/>
+        <location filename="../../Misc/Language.cpp" line="507"/>
         <source>Khasi</source>
         <translation>الخاسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="507"/>
+        <location filename="../../Misc/Language.cpp" line="508"/>
         <source>Khoisan languages</source>
         <translation>لغات الخويسان</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="508"/>
+        <location filename="../../Misc/Language.cpp" line="509"/>
         <source>Khotanese, Sakan</source>
         <translation>الخوتانية، ساكا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="509"/>
+        <location filename="../../Misc/Language.cpp" line="510"/>
         <source>Kimbundu</source>
         <translation>Kimbundu</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="510"/>
+        <location filename="../../Misc/Language.cpp" line="511"/>
         <source>Klingon, tlhIngan-Hol</source>
         <translation>الكلينغونية، تلينغان-خول</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="511"/>
+        <location filename="../../Misc/Language.cpp" line="512"/>
         <source>Konkani</source>
         <translation>الكونكانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="512"/>
+        <location filename="../../Misc/Language.cpp" line="513"/>
         <source>Kosraean</source>
         <translation>الكوشياينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="513"/>
+        <location filename="../../Misc/Language.cpp" line="514"/>
         <source>Kpelle</source>
         <translation>الكَبَلا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="514"/>
+        <location filename="../../Misc/Language.cpp" line="515"/>
         <source>Kru languages</source>
         <translation>لغات كرو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="515"/>
+        <location filename="../../Misc/Language.cpp" line="516"/>
         <source>Kumyk</source>
         <translation>القوموقية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="516"/>
+        <location filename="../../Misc/Language.cpp" line="517"/>
         <source>Kurukh</source>
         <translation>الكردية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="517"/>
+        <location filename="../../Misc/Language.cpp" line="518"/>
         <source>Kutenai</source>
         <translation>الكوتَنَيية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="518"/>
+        <location filename="../../Misc/Language.cpp" line="519"/>
         <source>Ladino</source>
         <translation>اللادينووية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="519"/>
+        <location filename="../../Misc/Language.cpp" line="520"/>
         <source>Lahnda</source>
         <translation>اللاهندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="520"/>
+        <location filename="../../Misc/Language.cpp" line="521"/>
         <source>Lamba</source>
         <translation>اللامبا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="521"/>
+        <location filename="../../Misc/Language.cpp" line="522"/>
         <source>Land Dayak languages</source>
         <translation>لغات لاند داياك</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="522"/>
+        <location filename="../../Misc/Language.cpp" line="523"/>
         <source>Lezghian</source>
         <translation>الليزغينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="523"/>
+        <location filename="../../Misc/Language.cpp" line="524"/>
         <source>Lojban</source>
         <translation>لوجبان</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="524"/>
+        <location filename="../../Misc/Language.cpp" line="525"/>
         <source>German-Low, Low Saxon</source>
         <translation>الألمانية-الدنيا، ساكسونية دنيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="525"/>
+        <location filename="../../Misc/Language.cpp" line="526"/>
         <source>Lower Sorbian</source>
         <translation>الصوربية الدنيا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="526"/>
+        <location filename="../../Misc/Language.cpp" line="527"/>
         <source>Lozi</source>
         <translation>اللَوُزي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="527"/>
+        <location filename="../../Misc/Language.cpp" line="528"/>
         <source>Luba-Lulua</source>
         <translation>تشيلوبا-لوبا لولوا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="528"/>
+        <location filename="../../Misc/Language.cpp" line="529"/>
         <source>Luiseno</source>
         <translation>لويزينو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="529"/>
+        <location filename="../../Misc/Language.cpp" line="530"/>
         <source>Lule Sami</source>
         <translation>سامي لولية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="530"/>
+        <location filename="../../Misc/Language.cpp" line="531"/>
         <source>Lunda</source>
         <translation>اللوندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="531"/>
+        <location filename="../../Misc/Language.cpp" line="532"/>
         <source>Luo (Kenya and Tanzania)</source>
         <translation>اللوو (كينيا وتنزانيا)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="532"/>
+        <location filename="../../Misc/Language.cpp" line="533"/>
         <source>Lushai</source>
         <translation>اللوشاي ميزو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="533"/>
+        <location filename="../../Misc/Language.cpp" line="534"/>
         <source>Madurese</source>
         <translation>المادورية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="534"/>
+        <location filename="../../Misc/Language.cpp" line="535"/>
         <source>Magahi</source>
         <translation>الماجادهي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="535"/>
+        <location filename="../../Misc/Language.cpp" line="536"/>
         <source>Maithili</source>
         <translation>الميثيلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="536"/>
+        <location filename="../../Misc/Language.cpp" line="537"/>
         <source>Makasar</source>
         <translation>الماكاسارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="537"/>
+        <location filename="../../Misc/Language.cpp" line="538"/>
         <source>Manchu</source>
         <translation>المانشو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="538"/>
+        <location filename="../../Misc/Language.cpp" line="539"/>
         <source>Mandar</source>
         <translation>المندر</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="539"/>
+        <location filename="../../Misc/Language.cpp" line="540"/>
         <source>Mandingo</source>
         <translation>المندنكا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="540"/>
+        <location filename="../../Misc/Language.cpp" line="541"/>
         <source>Manipuri</source>
         <translation>المانيبورية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="541"/>
+        <location filename="../../Misc/Language.cpp" line="542"/>
         <source>Manobo languages</source>
         <translation>لغات المانوبو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="542"/>
+        <location filename="../../Misc/Language.cpp" line="543"/>
         <source>Mapuche/Mapudungun</source>
         <translation>المابوتشي\المابودنغن</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="543"/>
+        <location filename="../../Misc/Language.cpp" line="544"/>
         <source>Mari</source>
         <translation>المارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="544"/>
+        <location filename="../../Misc/Language.cpp" line="545"/>
         <source>Marwari</source>
         <translation>الماروارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="545"/>
+        <location filename="../../Misc/Language.cpp" line="546"/>
         <source>Masai</source>
         <translation>الماساي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="546"/>
+        <location filename="../../Misc/Language.cpp" line="547"/>
         <source>Mayan languages</source>
         <translation>لغات المايا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="547"/>
+        <location filename="../../Misc/Language.cpp" line="548"/>
         <source>Mazandarani</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="548"/>
+        <location filename="../../Misc/Language.cpp" line="549"/>
         <source>Mende</source>
         <translation>المندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="549"/>
+        <location filename="../../Misc/Language.cpp" line="550"/>
         <source>Mi&apos;kmaq, Micmac</source>
         <translation>الميغما، الميغماك</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="550"/>
+        <location filename="../../Misc/Language.cpp" line="551"/>
         <source>Minangkabau</source>
         <translation>المينانغكاباوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="551"/>
+        <location filename="../../Misc/Language.cpp" line="552"/>
         <source>Mirandese</source>
         <translation>الميراندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="552"/>
+        <location filename="../../Misc/Language.cpp" line="553"/>
         <source>Mohawk</source>
         <translation>الموهوكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="553"/>
+        <location filename="../../Misc/Language.cpp" line="554"/>
         <source>Moksha</source>
         <translation>الموكشاوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="554"/>
+        <location filename="../../Misc/Language.cpp" line="555"/>
         <source>Mon-Khmer languages</source>
         <translation>اللغات غير الخميرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="555"/>
+        <location filename="../../Misc/Language.cpp" line="556"/>
         <source>Mongo</source>
         <translation>المونغووية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="556"/>
+        <location filename="../../Misc/Language.cpp" line="557"/>
         <source>Mossi</source>
         <translation>المَوسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="557"/>
+        <location filename="../../Misc/Language.cpp" line="558"/>
         <source>Multiple languages</source>
         <translation>لغات متعددة</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="558"/>
+        <location filename="../../Misc/Language.cpp" line="559"/>
         <source>Munda languages</source>
         <translation>اللغات الموندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="559"/>
+        <location filename="../../Misc/Language.cpp" line="560"/>
         <source>N&apos;Ko</source>
         <translation>الإنكو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="560"/>
+        <location filename="../../Misc/Language.cpp" line="561"/>
         <source>Nahuatl languages</source>
         <translation>اللغات الناواتلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="561"/>
+        <location filename="../../Misc/Language.cpp" line="562"/>
         <source>Neapolitan</source>
         <translation>النابولية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="562"/>
+        <location filename="../../Misc/Language.cpp" line="563"/>
         <source>Nepal Bhasa/Newari</source>
         <translation>نيبال بهاسا\النيوارية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="563"/>
+        <location filename="../../Misc/Language.cpp" line="564"/>
         <source>Nias</source>
         <translation>نياس</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="564"/>
+        <location filename="../../Misc/Language.cpp" line="565"/>
         <source>Niger-Kordofanian languages</source>
         <translation>اللغات النايجر-كوردوفانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="565"/>
+        <location filename="../../Misc/Language.cpp" line="566"/>
         <source>Nilo-Saharan languages</source>
         <translation>لغات نيلية صحراوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="566"/>
+        <location filename="../../Misc/Language.cpp" line="567"/>
         <source>Niuean</source>
         <translation>النييوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="567"/>
+        <location filename="../../Misc/Language.cpp" line="568"/>
         <source>No linguistic content/Not applicable</source>
         <translation>بلا محتوى لغوي\لا ينطبق</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="568"/>
+        <location filename="../../Misc/Language.cpp" line="569"/>
         <source>Nogai</source>
         <translation>نوغاي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="569"/>
+        <location filename="../../Misc/Language.cpp" line="570"/>
         <source>Norse- Old</source>
         <translation>النرويجية- قديمة</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="570"/>
+        <location filename="../../Misc/Language.cpp" line="571"/>
         <source>North American Indian languages</source>
         <translation>اللغات الهندية الامريكية الشمالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="571"/>
+        <location filename="../../Misc/Language.cpp" line="572"/>
         <source>Northern Frisian</source>
         <translation>الفريسية الشمالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="572"/>
+        <location filename="../../Misc/Language.cpp" line="573"/>
         <source>Northern Sotho, Sepedi, Pedi</source>
         <translation>سوثو شمالية، سبدية، بديية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="573"/>
+        <location filename="../../Misc/Language.cpp" line="574"/>
         <source>Nubian languages</source>
         <translation>لغات نوبية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="574"/>
+        <location filename="../../Misc/Language.cpp" line="575"/>
         <source>Nyamwezi</source>
         <translation>النياموزية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="575"/>
+        <location filename="../../Misc/Language.cpp" line="576"/>
         <source>Nyankole</source>
         <translation>نيانكولا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="576"/>
+        <location filename="../../Misc/Language.cpp" line="577"/>
         <source>Nyoro</source>
         <translation>النيوروية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="577"/>
+        <location filename="../../Misc/Language.cpp" line="578"/>
         <source>Nzima</source>
         <translation>النزيما</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="578"/>
+        <location filename="../../Misc/Language.cpp" line="579"/>
         <source>Occitan/Provencal- Old (to 1500)</source>
         <translation>القسطانية\البروفنسية- قديمة (إلى 1500)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="579"/>
+        <location filename="../../Misc/Language.cpp" line="580"/>
         <source>Official/Imperial Aramaic (700-300 BCE)</source>
         <translation>الآرامية الرسمية\المَلَكية (‏700‏-‏300 ق.ح.ع)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="580"/>
+        <location filename="../../Misc/Language.cpp" line="581"/>
         <source>Osage</source>
         <translation>الأوسَيجية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="581"/>
+        <location filename="../../Misc/Language.cpp" line="582"/>
         <source>Otomian languages</source>
         <translation>اللغات الأوتومية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="582"/>
+        <location filename="../../Misc/Language.cpp" line="583"/>
         <source>Pahlavi</source>
         <translation>البهلوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="583"/>
+        <location filename="../../Misc/Language.cpp" line="584"/>
         <source>Palauan</source>
         <translation>البالاوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="584"/>
+        <location filename="../../Misc/Language.cpp" line="585"/>
         <source>Pangasinan</source>
         <translation>البانغاسينية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="585"/>
+        <location filename="../../Misc/Language.cpp" line="586"/>
         <source>Papiamento</source>
         <translation>البابيامنتو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="586"/>
+        <location filename="../../Misc/Language.cpp" line="587"/>
         <source>Papuan languages</source>
         <translation>لغات البابوا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="587"/>
+        <location filename="../../Misc/Language.cpp" line="588"/>
         <source>Paraguayan Guaraní</source>
         <translation>الغوارانية الباراغوانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="588"/>
+        <location filename="../../Misc/Language.cpp" line="589"/>
         <source>Persian- Old (ca.600-400 B.C.)</source>
         <translation>الفارسية- قديمة (تقريبا ‏600‏-400 ق.م)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="589"/>
+        <location filename="../../Misc/Language.cpp" line="590"/>
         <source>Philippine languages</source>
         <translation>لغات الفلبين</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="590"/>
+        <location filename="../../Misc/Language.cpp" line="591"/>
         <source>Phoenician</source>
         <translation>الفينيقية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="591"/>
+        <location filename="../../Misc/Language.cpp" line="592"/>
         <source>Pohnpeian</source>
         <translation>البونبية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="592"/>
+        <location filename="../../Misc/Language.cpp" line="593"/>
         <source>Prakrit languages</source>
         <translation>اللغات البراكريتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="593"/>
+        <location filename="../../Misc/Language.cpp" line="594"/>
         <source>Rajasthani</source>
         <translation>الراجاستانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="594"/>
+        <location filename="../../Misc/Language.cpp" line="595"/>
         <source>Rapanui</source>
         <translation>الرابانوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="595"/>
+        <location filename="../../Misc/Language.cpp" line="596"/>
         <source>Rarotongan, Cook Islands Maori</source>
         <translation>الراروتونغان، جزر كوك الماوري</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="596"/>
+        <location filename="../../Misc/Language.cpp" line="597"/>
         <source>Reserved for local use</source>
         <translation>محجوز للاستخدام المحلي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="597"/>
+        <location filename="../../Misc/Language.cpp" line="598"/>
         <source>Romance languages</source>
         <translation>اللغات الرومانسية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="598"/>
+        <location filename="../../Misc/Language.cpp" line="599"/>
         <source>Romany</source>
         <translation>الرومَنية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="599"/>
+        <location filename="../../Misc/Language.cpp" line="600"/>
         <source>Salishan languages</source>
         <translation>لغات ساليشان</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="600"/>
+        <location filename="../../Misc/Language.cpp" line="601"/>
         <source>Samaritan Aramaic</source>
         <translation>الآرامية السامرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="601"/>
+        <location filename="../../Misc/Language.cpp" line="602"/>
         <source>Sami languages</source>
         <translation>لغات سامي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="602"/>
+        <location filename="../../Misc/Language.cpp" line="603"/>
         <source>Sandawe</source>
         <translation>السانداوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="603"/>
+        <location filename="../../Misc/Language.cpp" line="604"/>
         <source>Santali</source>
         <translation>السنتالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="604"/>
+        <location filename="../../Misc/Language.cpp" line="605"/>
         <source>Sasak</source>
         <translation>الساساكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="605"/>
+        <location filename="../../Misc/Language.cpp" line="606"/>
         <source>Scots</source>
         <translation>الاسكتلندية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="606"/>
+        <location filename="../../Misc/Language.cpp" line="607"/>
         <source>Selkup</source>
         <translation>السيلكوبية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="607"/>
+        <location filename="../../Misc/Language.cpp" line="608"/>
         <source>Semitic languages</source>
         <translation>اللغات السامية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="608"/>
+        <location filename="../../Misc/Language.cpp" line="609"/>
         <source>Serer</source>
         <translation>السيريرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="609"/>
+        <location filename="../../Misc/Language.cpp" line="610"/>
         <source>Shan</source>
         <translation>الشان</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="610"/>
+        <location filename="../../Misc/Language.cpp" line="611"/>
         <source>Sicilian</source>
         <translation>الصقلية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="611"/>
+        <location filename="../../Misc/Language.cpp" line="612"/>
         <source>Sidamo</source>
         <translation>السيداما</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="612"/>
+        <location filename="../../Misc/Language.cpp" line="613"/>
         <source>Sign Languages</source>
         <translation>لغات الإشارة</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="613"/>
+        <location filename="../../Misc/Language.cpp" line="614"/>
         <source>Siksika</source>
         <translation>السيكسيكا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="614"/>
+        <location filename="../../Misc/Language.cpp" line="615"/>
         <source>Sino-Tibetan languages</source>
         <translation>اللغات الصينية التبتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="615"/>
+        <location filename="../../Misc/Language.cpp" line="616"/>
         <source>Siouan languages</source>
         <translation>اللغات السيووية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="616"/>
+        <location filename="../../Misc/Language.cpp" line="617"/>
         <source>Skolt Sami</source>
         <translation>سامي سكولتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="617"/>
+        <location filename="../../Misc/Language.cpp" line="618"/>
         <source>Slave (Athapascan)</source>
         <translation>لغة العبيد (أثاباسكانية)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="618"/>
+        <location filename="../../Misc/Language.cpp" line="619"/>
         <source>Slavic languages</source>
         <translation>اللغات السلافية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="619"/>
+        <location filename="../../Misc/Language.cpp" line="620"/>
         <source>Sogdian</source>
         <translation>الصغدية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="620"/>
+        <location filename="../../Misc/Language.cpp" line="621"/>
         <source>Songhai languages</source>
         <translation>اللغات الصنغايية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="621"/>
+        <location filename="../../Misc/Language.cpp" line="622"/>
         <source>Soninke</source>
         <translation>السوننكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="622"/>
+        <location filename="../../Misc/Language.cpp" line="623"/>
         <source>Sorbian languages</source>
         <translation>اللغات الصوربية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="623"/>
+        <location filename="../../Misc/Language.cpp" line="624"/>
         <source>South American Indian languages</source>
         <translation>اللغات الهندية الامريكية الجنوبية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="624"/>
+        <location filename="../../Misc/Language.cpp" line="625"/>
         <source>Southern Altai</source>
         <translation>ألتاي الجنوبية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="625"/>
+        <location filename="../../Misc/Language.cpp" line="626"/>
         <source>Southern Sami</source>
         <translation>سامي شمالية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="626"/>
+        <location filename="../../Misc/Language.cpp" line="627"/>
         <source>Sranan Tongo</source>
         <translation>اللغة السرانانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="627"/>
+        <location filename="../../Misc/Language.cpp" line="628"/>
         <source>Sukuma</source>
         <translation>السوكوما</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="628"/>
+        <location filename="../../Misc/Language.cpp" line="629"/>
         <source>Sumerian</source>
         <translation>السومرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="629"/>
+        <location filename="../../Misc/Language.cpp" line="630"/>
         <source>Susu</source>
         <translation>السوسو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="630"/>
+        <location filename="../../Misc/Language.cpp" line="631"/>
         <source>Alsatian, Swiss German, Alemannic</source>
         <translation>الألزاسية، الألمانية السويسرية، الأليمانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="631"/>
+        <location filename="../../Misc/Language.cpp" line="632"/>
         <source>Syriac</source>
         <translation>السريانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="632"/>
+        <location filename="../../Misc/Language.cpp" line="633"/>
         <source>Tai languages</source>
         <translation>لغات التاي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="633"/>
+        <location filename="../../Misc/Language.cpp" line="634"/>
         <source>Tamashek</source>
         <translation>التماشقية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="634"/>
+        <location filename="../../Misc/Language.cpp" line="635"/>
         <source>Tereno</source>
         <translation>التَرَنو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="635"/>
+        <location filename="../../Misc/Language.cpp" line="636"/>
         <source>Tetum</source>
         <translation>التيتومية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="636"/>
+        <location filename="../../Misc/Language.cpp" line="637"/>
         <source>Tigre</source>
         <translation>التجرية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="637"/>
+        <location filename="../../Misc/Language.cpp" line="638"/>
         <source>Timne</source>
         <translation>التَمنه</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="638"/>
+        <location filename="../../Misc/Language.cpp" line="639"/>
         <source>Tiv</source>
         <translation>التِيف</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="639"/>
+        <location filename="../../Misc/Language.cpp" line="640"/>
         <source>Tlingit</source>
         <translation>التلِنغِت</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="640"/>
+        <location filename="../../Misc/Language.cpp" line="641"/>
         <source>Tok Pisin</source>
         <translation>توك بيسين</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="641"/>
+        <location filename="../../Misc/Language.cpp" line="642"/>
         <source>Tokelau</source>
         <translation>توكَلاو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="642"/>
+        <location filename="../../Misc/Language.cpp" line="643"/>
         <source>Tonga (Nyasa)</source>
         <translation>التونغية (نياسا)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="643"/>
+        <location filename="../../Misc/Language.cpp" line="644"/>
         <source>Tsimshian</source>
         <translation>السمشيانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="644"/>
+        <location filename="../../Misc/Language.cpp" line="645"/>
         <source>Tumbuka</source>
         <translation>التومبوكا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="645"/>
+        <location filename="../../Misc/Language.cpp" line="646"/>
         <source>Tupi languages</source>
         <translation>التوبي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="646"/>
+        <location filename="../../Misc/Language.cpp" line="647"/>
         <source>Turkish- Ottoman (1500-1928)</source>
         <translation>التركية- عثمانية (‏1500‏-1928)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="647"/>
+        <location filename="../../Misc/Language.cpp" line="648"/>
         <source>Tuvalu</source>
         <translation>التوفالوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="648"/>
+        <location filename="../../Misc/Language.cpp" line="649"/>
         <source>Tuvinian</source>
         <translation>التوفانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="649"/>
+        <location filename="../../Misc/Language.cpp" line="650"/>
         <source>Udmurt</source>
         <translation>الأدمورتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="650"/>
+        <location filename="../../Misc/Language.cpp" line="651"/>
         <source>Ugaritic</source>
         <translation>الأجاريتيكية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="651"/>
+        <location filename="../../Misc/Language.cpp" line="652"/>
         <source>Umbundu</source>
         <translation>Umbundu</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="652"/>
+        <location filename="../../Misc/Language.cpp" line="653"/>
         <source>Uncoded languages</source>
         <translation>لغات غير مرمّزة</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="653"/>
+        <location filename="../../Misc/Language.cpp" line="654"/>
         <source>Undetermined</source>
         <translation>غير محدد</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="654"/>
+        <location filename="../../Misc/Language.cpp" line="655"/>
         <source>Upper Sorbian</source>
         <translation>الصوربية العليا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="655"/>
+        <location filename="../../Misc/Language.cpp" line="656"/>
         <source>Vai</source>
         <translation>الفاي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="656"/>
+        <location filename="../../Misc/Language.cpp" line="657"/>
         <source>Votic</source>
         <translation>الفوتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="657"/>
+        <location filename="../../Misc/Language.cpp" line="658"/>
         <source>Wakashan languages</source>
         <translation>لغات واكاشانية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="658"/>
+        <location filename="../../Misc/Language.cpp" line="659"/>
         <source>Waray</source>
         <translation>الواراي</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="659"/>
+        <location filename="../../Misc/Language.cpp" line="660"/>
         <source>Washo</source>
         <translation>الواشو</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="660"/>
+        <location filename="../../Misc/Language.cpp" line="661"/>
         <source>Wolaitta, Wolaytta</source>
         <translation>الولاييتا، الولايتا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="661"/>
+        <location filename="../../Misc/Language.cpp" line="662"/>
         <source>Yakut</source>
         <translation>الياقوتية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="662"/>
+        <location filename="../../Misc/Language.cpp" line="663"/>
         <source>Yao</source>
         <translation>الياوية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="663"/>
+        <location filename="../../Misc/Language.cpp" line="664"/>
         <source>Yapese</source>
         <translation>اليابية</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="664"/>
+        <location filename="../../Misc/Language.cpp" line="665"/>
         <source>Yupik languages</source>
         <translation>لغات اليوبيك</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="665"/>
+        <location filename="../../Misc/Language.cpp" line="666"/>
         <source>Zande languages</source>
         <translation>لغات الزاندا</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="666"/>
+        <location filename="../../Misc/Language.cpp" line="667"/>
         <source>Zapotec</source>
         <translation>الزابوتك</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="667"/>
+        <location filename="../../Misc/Language.cpp" line="668"/>
         <source>Zenaga</source>
         <translation>الأزناك (زناغا)</translation>
     </message>
     <message>
-        <location filename="../../Misc/Language.cpp" line="668"/>
+        <location filename="../../Misc/Language.cpp" line="669"/>
         <source>Zuni</source>
         <translation>الزوني</translation>
+    </message>
+    <message>
+        <location filename="../../Misc/Language.cpp" line="697"/>
+        <source>Unable to read extra_languages.xml. 
+Line: %1 Column %2 - %3)</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -9857,7 +9866,7 @@ Stylesheets that are listed first take precedence over later stylesheets.</sourc
     </message>
     <message>
         <location filename="../../Form_Files/main.ui" line="469"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="1828"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1830"/>
         <source>File</source>
         <translation>ملف</translation>
     </message>
@@ -9883,7 +9892,7 @@ Stylesheets that are listed first take precedence over later stylesheets.</sourc
     </message>
     <message>
         <location filename="../../Form_Files/main.ui" line="541"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="646"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="648"/>
         <source>Edit</source>
         <translation>تحرير</translation>
     </message>
@@ -12526,378 +12535,378 @@ Stylesheets that are listed first take precedence over later stylesheets.</sourc
         <translation>الاستحواذ لنافذة المقاطع</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="333"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="334"/>
         <source>Error: Automation Already in Use</source>
         <translation>خطأ: التشغيل التلقائي قيد الاستعمال سلفًا</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="339"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="340"/>
         <source>Missing Automation List</source>
         <translation>قائمة التشغيل التلقائي مفقودة</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="379"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="380"/>
         <source>running</source>
         <translation>يشتغل</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="442"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="444"/>
         <source>skipped since not an epub3</source>
         <translation>جرى تجاوزه ما دام ليس epub3</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="467"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="486"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="510"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="469"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="488"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="512"/>
         <source>Missing or unknown Saved Search name</source>
         <translation>اسم البحث المحفوظ مفقود أو مجهول</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="490"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="492"/>
         <source>Conditional search did not run.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="514"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="516"/>
         <source>Conditional Search did not run.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="518"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="520"/>
         <source>Missing or unknown plugin or tool</source>
         <translation>مُلحَقة او أداة مفقودة أو مجهولة</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="523"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="525"/>
         <source>failed</source>
         <translation>أخفق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="531"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="533"/>
         <source>Validation tool</source>
         <translation>أداة التحقق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="532"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="534"/>
         <source>found errors</source>
         <translation>وجدت أخطاءا</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="535"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="537"/>
         <source>Validation tool found errors - Abort or Ignore?</source>
         <translation>وجدت أداة التحقق أخطاءا - إجهاض أم تجاهل؟</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="544"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="546"/>
         <source>Aborted due to Validation Errors</source>
         <translation>أُجهض نظراً لأخطاء التحقق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="547"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="549"/>
         <source>Ignored Validation Errors</source>
         <translation>أُهملت أخطاء التحقق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="550"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="552"/>
         <source>Validation Tool Reported No Problems Found</source>
         <translation>أبلغت أداة التحقق أنْ لم يُعثر على مشاكل</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="557"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="559"/>
         <source>Automation List Failed</source>
         <translation>أخفقت قائمة التشغيل التلقائي</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="559"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="561"/>
         <source>Automation List Completed</source>
         <translation>اكتملت قائمة التشغيل التلقائي</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="561"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="563"/>
         <source>Automate Log</source>
         <translation>سجلّ التشغيل التلقائي</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="634"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="636"/>
         <source>Input</source>
         <translation>الإدخال</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="640"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="642"/>
         <source>Output</source>
         <translation>المُخرَجات</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="652"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="654"/>
         <source>Validation</source>
         <translation>التحقق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="757"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="759"/>
         <source>Run</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="777"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="790"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="799"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="807"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="884"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="901"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="910"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="991"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="1792"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="2105"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="2347"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="2512"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3097"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3193"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3249"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3259"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3283"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3297"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3403"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3419"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3424"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3437"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3456"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3470"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3485"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3489"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3505"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3518"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3523"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3535"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3545"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3550"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3752"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3759"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3775"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3834"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3866"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="4065"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="5273"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="5314"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="5320"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="5326"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="5555"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="5575"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="5631"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="5895"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="6101"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="779"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="792"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="801"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="809"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="886"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="903"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="912"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="993"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1794"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2107"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2349"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2514"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3099"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3195"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3251"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3261"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3285"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3299"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3405"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3421"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3426"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3439"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3458"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3472"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3487"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3491"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3507"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3520"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3525"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3537"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3547"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3552"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3754"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3761"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3777"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3836"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3868"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4067"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5275"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5316"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5322"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5328"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5557"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5577"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5633"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5897"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6103"/>
         <source>Sigil</source>
         <translation>سيغل</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="778"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="780"/>
         <source>Are you sure you want to restructure this epub?
 This action cannot be reversed.</source>
         <translation>أأنت متأكد أنك تريد إعادة هيكلة هذا الكتاب؟
 لا يمكن التراجع عن هذا الإجراء.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="791"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="800"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="808"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="793"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="802"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="810"/>
         <source>Restructure cancelled: %1, XML not well formed.</source>
         <translation>أُلغيت إعادة الهيكلة: %1، ملف XML ليس حسن التنسيق.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="882"/>
         <location filename="../../MainUI/MainWindow.cpp" line="884"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="5629"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="886"/>
         <location filename="../../MainUI/MainWindow.cpp" line="5631"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="6099"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5633"/>
         <location filename="../../MainUI/MainWindow.cpp" line="6101"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6103"/>
         <source>%1[*] - epub%2 - %3</source>
         <translation>%1[*] - epub%2 - %3</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="882"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="5629"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="6099"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="884"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5631"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6101"/>
         <source>Sigil [std]</source>
         <translation>سيغل [std]</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="886"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="888"/>
         <source>Restructure completed.</source>
         <translation>اكتملت إعادة الهيكلة.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="902"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="904"/>
         <source>Bulk rename cancelled: %1, XML not well formed.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="911"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="913"/>
         <source>Bulk rename cancelled: %1, OPF not well formed.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="980"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="982"/>
         <source>Bulk rename completed.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="992"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="994"/>
         <source>Rebase cancelled: %1, XML not well formed.</source>
         <translation>أُلغيت إعادة الإعتماد: %1، ليس XML حسن التنسيق.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1000"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1002"/>
         <source>Rebase completed.</source>
         <translation>اكتملت إعادة الإعتماد.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1110"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1112"/>
         <source>Checkpoint generation failed.</source>
         <translation>فشل توليد نقطة التحقق.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1116"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1118"/>
         <source>Checkpoint saved.</source>
         <translation>حُفظت نقطة التحقق.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1153"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1155"/>
         <source>Checkout Failed. No checkpoints found</source>
         <translation>فشل التحقق. لم يُعثَر على نقاط تحقق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1170"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1172"/>
         <source>Checkout Failed. No checkpoint selected</source>
         <translation>أخفقت مماثلة التنزيل. لم تحدد نقاط تحقق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1194"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1196"/>
         <source>Epub Generate from Tag Failed.</source>
         <translation>فشل توليد الكتاب من الوسم.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1199"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1201"/>
         <source>Epub Generation succeeded</source>
         <translation>نجح توليد الكتاب</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1213"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1215"/>
         <source>Repository Checkout</source>
         <translation>التحقق من المستودَع</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1214"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1216"/>
         <source>Your current book will be replaced losing any unsaved changes ... Are you sure you want to proceed?</source>
         <translation>سيُستبدل كتابك الحالي فاقدا أية تغييرات غير محفوظة ... أأنت متأكد أنك تريد المواصلة؟</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1238"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="1267"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1240"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1269"/>
         <source>Diff Failed. No checkpoints found</source>
         <translation>فشلت مقارنة الإختلافات. لم يُعثَر على نقاط تحقق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1283"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1285"/>
         <source>Diff Failed. No checkpoint selected for comparison</source>
         <translation>أخفقت مقارنة الإختلافات. لم تحدد نقطة تحقق للمقارنة</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1314"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1316"/>
         <source>Results of Comparison</source>
         <translation>نتيجة المقارنة</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1314"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1316"/>
         <source>No differences were found.</source>
         <translation>لم يُعثَر على اختلافات.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1335"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="1350"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1337"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1352"/>
         <source>Description Edit Failed. No checkpoints found</source>
         <translation>أخفق تحرير الاختلافات. لم يُعثر على نقاط تحقق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1367"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1369"/>
         <source>Description Edit Failed. No checkpoint selected to edit</source>
         <translation>أخفق تحرير الوصف. لم تحدد نقطة تحقق لتحريرها</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1384"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1386"/>
         <source>Edit checkpoint Description</source>
         <translation>حرر وصف نقطة التحقق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1385"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1387"/>
         <source>New Checkpoint Description:</source>
         <translation>وصف نقطة التحقق الجديد:</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1396"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1398"/>
         <source>Description Edit Failed for unknown reason</source>
         <translation>أخفق تحرير الوصف لسبب غير معروف</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1402"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1404"/>
         <source>Description edit cancelled or empty</source>
         <translation>أُلغي تحرير الوصف أو أنه فارغ</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1405"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1407"/>
         <source>Description successfully updated</source>
         <translation>حُدّث الوصف بنجاح</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1429"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1431"/>
         <source>Repository Log</source>
         <translation>سجلّ المستودَع</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1460"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1462"/>
         <source>No External Xhtml Editor has been specified:  See Preferences</source>
         <translation>لم يعيَّن محرر Xhtml خارجي: راجع التفضيلات</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1467"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1469"/>
         <source>Specified External Xhtml Editor path does not exist</source>
         <translation>المسار المحدد لمحرر Xhtml الخارجي غير موجود</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1477"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1479"/>
         <source>PageEdit XHtml Editor works only on Html/OPF Resources</source>
         <translation>يعمل محرر XHtml في محرر الصفحات على موارد Html\OPF فقط</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1483"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1485"/>
         <source>External XHtml Editor works only on Html Resources</source>
         <translation>يعمل محرر XHtml الخارجي على موارد Html فقط</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1525"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1527"/>
         <source>Executing PageEdit Xhtml Editor</source>
         <translation>يشغّل محرر XHtml لمحرر الصفحات</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1538"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1540"/>
         <source>Executing External Xhtml Editor</source>
         <translation>يشغّل محرر XHtml الخارجي</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1542"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1544"/>
         <source>Failed to Launch External Xhtml Editor</source>
         <translation>فشل بدأ محرر Xhtml الخارجي</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1710"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1712"/>
         <source>Navigation cancelled as location no longer exists.</source>
         <translation>أُلغي التنقل حيث أنّ الموضع لم يعد موجودا.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1727"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1729"/>
         <source>Location bookmarked.</source>
         <translation>عُلّم الموضع.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1792"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1794"/>
         <source>Are you sure you want to open this external link?
 
 %1</source>
@@ -12906,486 +12915,486 @@ This action cannot be reversed.</source>
 %1</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1828"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1830"/>
         <source>was updated</source>
         <translation>قد حُدّث(ت)</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1834"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1836"/>
         <source>Warning</source>
         <translation>تحذير</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1834"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1836"/>
         <source>The file was NOT well formed and may be corrupted.</source>
         <translation>الملف &quot;لم&quot; يكن منسقًا جيداً وقد يكون تالفًا.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1878"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1880"/>
         <source>Warning: </source>
         <translation>تحذير: </translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="1975"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="1977"/>
         <source>Sigil is closing...</source>
         <translation>سيغل يغلق...</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2041"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2043"/>
         <source>New file created.</source>
         <translation>أُنشئ ملف جديد.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2064"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2066"/>
         <source>Open File</source>
         <translation>فتح ملف</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2104"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2106"/>
         <source>This file no longer exists. Click OK to remove it from the menu.
 %1</source>
         <translation>لم يعد هذا الملف موجوداً. انقر على موافق لإزالته من القائمة.
 %1</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2187"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2189"/>
         <source>Save File</source>
         <translation>حفظ ملف</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2243"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2245"/>
         <source>Save a Copy</source>
         <translation>حفظ نسخة</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2282"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2284"/>
         <source>Epub layout discarded.</source>
         <translation>تُرك مخطط الكتاب.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2289"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2291"/>
         <source>New epub created.</source>
         <translation>أُنشئ كتاب جديد.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2324"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2326"/>
         <source>Go To Line</source>
         <translation>الذهاب الى السطر</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2324"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2326"/>
         <source>Line #</source>
         <translation>رقم السطر</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2347"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2349"/>
         <source>Image does not exist: </source>
         <translation>الصورة غير موجودة: </translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2427"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2429"/>
         <source>or</source>
         <translation>أو</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2435"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2437"/>
         <source>No CSS styles named</source>
         <translation>لم تُسمَّ طُرُز ألواح CSS</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2435"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2437"/>
         <source>found, or stylesheet not linked.</source>
         <translation>موجود(ة)، أو لم يُربَط لوح طراز.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2508"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2510"/>
         <source>&lt;html&gt;&lt;p&gt;The href &lt;b&gt;%1&lt;/b&gt; found in &lt;b&gt;%2&lt;/b&gt; does not exist (and there may be more). Splitting or merging under these conditions can result in broken links.&lt;/p&gt;&lt;p&gt;Do you still wish to continue?&lt;/p&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;p&gt;سمة الرابط href &lt;b&gt;%1&lt;/b&gt; الموجودة في &lt;b&gt;%2&lt;/b&gt; غير موجودة (وقد يوجد المزيد). يمكن أن يؤدي التقسيم أو الدمج تحت هذه الظروف إلى روابط تالفة.&lt;/p&gt;&lt;p&gt;أما زلت ترغب في المواصلة؟&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2531"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2533"/>
         <source>Dropped files added.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2545"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2547"/>
         <source>Add Cover</source>
         <translation>أضف غلافاً</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2594"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2596"/>
         <source>An existing Cover file has been found.</source>
         <translation>عُثر على ملف غلاف موجود.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2657"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2659"/>
         <source>Unexpected error. Only image files can be used for the cover.</source>
         <translation>خطأ غير متوقع. يمكن استخدام ملفات الصور فقط للغلاف.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2676"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2678"/>
         <source>Cover added.</source>
         <translation>أضيف الغلاف.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2692"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2694"/>
         <source>OPF Manifest Mimetypes Updated.</source>
         <translation>حُدّثت أنواع امتدادات ملفات ملف المحتوى OPF</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2701"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="2718"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="2738"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="2761"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="2796"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2703"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2720"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2740"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2763"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2798"/>
         <source>Not Available for epub2.</source>
         <translation>غير متاح لـ epub2.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2709"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2711"/>
         <source>OPF Manifest Properties Updated.</source>
         <translation>حُدّثت خصائص ملف بيان OPF.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2724"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2726"/>
         <source>Nav removed from OPF Spine.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2745"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2747"/>
         <source>Nav added to OPF Spine with linear=&quot;no&quot;</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2747"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2749"/>
         <source>Nav added to OPF Spine.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2786"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2788"/>
         <source>NCX and Guide removed.</source>
         <translation>أزيل التنقل NCX والمرشد.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2813"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="2846"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2815"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2848"/>
         <source>NCX and Guide generation failed.</source>
         <translation>فشل توليد ملف التنقل NCX والمرشد.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2889"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2891"/>
         <source>NCX and Guide generated.</source>
         <translation>وُلّد ملف التنقل NCX والمرشد.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="2986"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="2988"/>
         <source>An existing Index file has been found.</source>
         <translation>عُثر على ملف فهرس موجود.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3078"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3080"/>
         <source>Styles deleted.</source>
         <translation>حُذفت الطُرُز.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3086"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3088"/>
         <source>Reports Being Generated.</source>
         <translation>يجري توليد التقارير.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3097"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3099"/>
         <source>Reports cancelled due to XML not well formed.</source>
         <translation>أُلغيت التقارير لأن XML ليس حسن التنسيق.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3193"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3195"/>
         <source>Delete Unused Media Files cancelled due to XML not well formed.</source>
         <translation>أُلغي حذف ملفات الوسائط غير المستعملة لأن XML ليس حسن التنسيق.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3243"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3245"/>
         <source>Unused media files deleted.</source>
         <translation>حُذفت ملفات الوسائط غير المستعملة.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3246"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3249"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3248"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3251"/>
         <source>There are no unused image, video or audio files to delete.</source>
         <translation>لا توجد ملفات صور أو فيديو أو صوت غير مستعمَلة لحذفها.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3259"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3261"/>
         <source>Delete Unused Styles cancelled due to XML not well formed.</source>
         <translation>أُلغي حذف الطُرُز غير المستعملة لأن XML ليس حسن التنسيق.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3281"/>
         <location filename="../../MainUI/MainWindow.cpp" line="3283"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3285"/>
         <source>There are no unused stylesheet selectors to delete.</source>
         <translation>لا منتقيات ألواح طرُز غير مستخدمة لحذفها.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3297"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3299"/>
         <source>You cannot insert a file at this position.</source>
         <translation>لا يمكنك إدراج ملف في هذا الموضع.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3304"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3306"/>
         <source>Insert File</source>
         <translation>إدراج ملف</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3357"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3359"/>
         <source>The file &quot;%1&quot; does not exist.</source>
         <translation>الملف &quot;%1&quot; غير موجود.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3403"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3424"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3405"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3426"/>
         <source>You cannot insert an id at this position.</source>
         <translation>لا يمكنك إدراج معرّف في هذا الموضع.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3419"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3421"/>
         <source>ID is invalid - must start with a letter, followed by letter number _ : - or .</source>
         <translation>المعرِّف غير صحيح - يجب أن يبدأ بحرف، متبوعاً بحرف أو رقم أو _ أو : أو - أو .</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3437"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3439"/>
         <source>You can only insert an aria clips in xhtml files.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3456"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3458"/>
         <source>Inserting an aria clip failed.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3470"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3489"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3472"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3491"/>
         <source>You cannot insert an aria role at this position.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3485"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3487"/>
         <source>The selected role cannot be used on this tag.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3505"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3523"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3507"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3525"/>
         <source>You cannot insert a link at this position.</source>
         <translation>لا يمكنك إدراج رابط في هذا الموضع.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3518"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3520"/>
         <source>Link is invalid - cannot contain &apos;&lt;&apos; or &apos;&gt;&apos;</source>
         <translation>الرابط غير صحيح - لا يمكن أن يحتوي &apos;&lt;&apos; أو &apos;&gt;&apos;</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3535"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3537"/>
         <source>You cannot mark an index at this position or without selecting text.</source>
         <translation>لا يمكنك أن تؤشر فهرسا في هذا الموضع أو بدون تحديد نص.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3545"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3547"/>
         <source>Entry is invalid - cannot contain &apos;&lt;&apos; or &apos;&gt;&apos;</source>
         <translation>المُدخَل غير صحيح -لا يمكن أن يحوي &apos;&lt;&apos;  أو &apos;&gt;&apos;</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3550"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3552"/>
         <source>You cannot mark an index at this position.</source>
         <translation>لا يمكنك أن تؤشر فهرسا في هذا الموضع.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3661"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3673"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="3692"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3663"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3675"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3694"/>
         <source>Select the destination to paste into first.</source>
         <translation>أولاً حدد الوجهة التي ستلصق فيها.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3681"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3683"/>
         <source>Pasted clip entry %1.</source>
         <translation>لُصق مُدخَل مقطع %1.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3752"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3754"/>
         <source>One resource selected and there is no previous resource to merge into.</source>
         <translation>حُدّد مورد واحد وما من مورد سابق للدمج فيه.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3760"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3762"/>
         <source>Are you sure you want to merge the selected files?
 This action cannot be reversed.</source>
         <translation>أأنت متأكد أنك تريد دمج الملفات المحددة؟
 لا يمكن التراجع عن عن هذا الإجراء.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3775"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3777"/>
         <source>Merge cancelled: XHTML files involved in merge are not well formed.</source>
         <translation>أُلغي الدمج: ملفات XHTML المعنية بالدمج ليست حسنة التنسيق.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3834"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3836"/>
         <source>Cannot merge file %1</source>
         <translation>يتعذّر دمج الملف %1</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3848"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3850"/>
         <source>Merge completed. You may need to regenerate or edit your Table Of Contents.</source>
         <translation>انتهى الدمج. قد تحتاج الى إعادة توليد أو تعديل جدول المحتويات.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3866"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3868"/>
         <source>Link Stylesheets cancelled: %1, XML not well formed.</source>
         <translation>أُلغي ربط ألواح الطُرُز: %1، ليس XML حسن التنسيق.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="3996"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="3998"/>
         <source>Word updated.</source>
         <translation>حُدّثت الكلمة.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4065"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4067"/>
         <source>Link Javascripts cancelled: %1, XML not well formed.</source>
         <translation>أُلغي ربط جافاسكربت: %1، ملف XML غير منسق بصورة جيدة.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4175"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4177"/>
         <source>File(s) deleted.</source>
         <translation>حُذف الملف(ات).</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4186"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4188"/>
         <source>Edit Table of Contents cancelled.</source>
         <translation>أُلغي تحرير جدول المحتويات.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4191"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4193"/>
         <source>Table Of Contents edited.</source>
         <translation>عُدّل جدول المحتويات.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4209"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4211"/>
         <source>Generate TOC cancelled.</source>
         <translation>ألغي توليد جدول المحتويات.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4234"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4236"/>
         <source>Table Of Contents generated.</source>
         <translation>وُلّد جدول المحتويات.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4236"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4238"/>
         <source>No Table Of Contents changes were necessary.</source>
         <translation>لا تغييرات ضرورية على جدول المحتويات.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4314"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4316"/>
         <source>An existing HTML Table of Contents file has been found.</source>
         <translation>عُثر على ملف جدول محتويات HTML موجود.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4399"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4401"/>
         <source>Text selection marked.</source>
         <translation>أُشِّر تحديد النص.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4401"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="4419"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4403"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4421"/>
         <source>Text selection unmarked.</source>
         <translation>أُزيل تأشير تحديد النص.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4468"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4470"/>
         <source>Metadata Editor cancelled.</source>
         <translation>أُلغي محرر البيانات الفوقية.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4471"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4473"/>
         <source>Metadata edited.</source>
         <translation>حُرّرت البيانات الفوقية.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4591"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4593"/>
         <source>RunPlugin</source>
         <translation>تشغيل الإضافة</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4604"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4606"/>
         <source>RunAutomate</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4630"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4632"/>
         <source>This EPUB does not contain any CSS stylesheets to validate.</source>
         <translation>لا يحوي هذا الكتاب أية ألواح طُرُز CSS للتحقق منها.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="4661"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="4663"/>
         <source>This EPUB does not contain any CSS stylesheets to reformat.</source>
         <translation>لا يحوي هذا الكتاب أية ألواح طُرُز CSS لإعادة تنسيقها.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5186"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5188"/>
         <source>%1%2 - Line: %3, Col: %4</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5273"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5275"/>
         <source>File cannot be split at this position.</source>
         <translation>يتعذر تقسيم الملف عند هذا الموضع.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5296"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5298"/>
         <source>Split completed.</source>
         <translation>اكتمل التقسيم.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5314"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5316"/>
         <source>Cannot split since at least one file is not an HTML file.</source>
         <translation>لا يمكن التقسيم طالما يوجد على الأقل ملف واحد ليس HTML.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5320"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5322"/>
         <source>Cannot split: %1 XML is not well formed</source>
         <translation>يتعذر التقسيم: XML لـ %1 ليس حسن التنسيق</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5326"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5328"/>
         <source>Cannot split since at least one file may not be an HTML file.</source>
         <translation>لا يمكن التقسيم طالما أنّ ملفا واحدا على الأقل قد لا يكون HTML.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5359"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5361"/>
         <source>Split completed. You may need to update the Table of Contents.</source>
         <translation>انتهى التقسيم. قد تحتاج الى تحديث جدول المحتويات.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5361"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5363"/>
         <source>No split file markers found. Use Insert-&gt;Split Marker.</source>
         <translation>لم يعثر على مؤشرات تقسيم ملف. استخدم إدراج-&gt;مؤشر تقسيم.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5556"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5558"/>
         <source>The document has been modified.
 Do you want to save your changes?</source>
         <translation>جرى تعديل على المستند.
 أتريد حفظ التغييرات؟</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5577"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5579"/>
         <source>Should Sigil overwrite this file?</source>
         <translation>أينبغي على سيغل الكتابة على هذا الملف؟</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5771"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5773"/>
         <source>No importer for file type: %1</source>
         <translation>لم يعثر على مستورد لنوع الملف: %1</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5778"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5780"/>
         <source>The following file was not loaded due to invalid content or not well formed XML:
 
 %1 (line %2: %3)
@@ -13398,44 +13407,44 @@ Try setting the Clean Source preference to Mend XHTML Source Code on Open and re
 جرّب ضبط تفضيل تنظيف المصدر إلى ترميم شفرة مصدر XHTML عند الفتح وأعد تحميل الملف.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5783"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5785"/>
         <source>Loading file...</source>
         <translation>يحمّل الملف...</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5797"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5799"/>
         <source>File loaded.</source>
         <translation>حُمّل الملف.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5823"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5825"/>
         <source>The creator of this file has encrypted it with DRM. Sigil cannot open such files.</source>
         <translation>مُنشيء هذا الملف قد شفّره بـ DRM. لا يمكن لسيغل فتح هكذا ملفات.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5831"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5833"/>
         <source>Cannot load EPUB: %1</source>
         <translation>يتعذّر تحميل الكتاب: %1</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5836"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5838"/>
         <source>Cannot load file %1: %2</source>
         <translation>لا يمكن تحميل الملف %1: %2</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5863"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5865"/>
         <source>Saving EPUB...</source>
         <translation>يحفظ الكتاب...</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5872"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5874"/>
         <source>Sigil cannot save files of type &quot;%1&quot;.
 Please choose a different format.</source>
         <translation>لا يمكن لسيغل فتح ملفات من نوع &quot;%1&quot;.
 لطفاً اختر نسقًا مختلفًا.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5896"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5898"/>
         <source>This EPUB has HTML files that are not well formed and your current Clean Source preferences are set to mend on Save.
 
 Do you want to automatically mend the files before saving? Or cancel the Save?</source>
@@ -13444,94 +13453,94 @@ Do you want to automatically mend the files before saving? Or cancel the Save?</
 أتريد ترميم الملفات تلقائيا قبل الحفظ؟ أم تريد إلغاء الحفظ؟</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5901"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5903"/>
         <source>Saving EPUB... cancelled</source>
         <translation>حفظ الكتاب... أُلغي</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5927"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5929"/>
         <source>EPUB saved, but not all HTML files are well formed.</source>
         <translation>حُفظ الكتاب لكن ليس كل ملفات HTML حسنة التنسيق.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5929"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5931"/>
         <source>EPUB saved.</source>
         <translation>حُفظ الكتاب.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="5935"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="5937"/>
         <source>Cannot save file %1: %2</source>
         <translation>لا يمكن حفظ الملف %1: %2</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="6068"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6070"/>
         <source>EPUB files (*.epub)</source>
         <translation>ملفات EPUB (‎*.epub‏)</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="6069"/>
-        <location filename="../../MainUI/MainWindow.cpp" line="6070"/>
         <location filename="../../MainUI/MainWindow.cpp" line="6071"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6072"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6073"/>
         <source>HTML files (*.htm *.html *.xhtml)</source>
         <translation>ملفات HTML انترنت (‎*.htm *.html *.xhtml‏)</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="6072"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6074"/>
         <source>Text files (*.txt)</source>
         <translation>ملفات نص (‎*.txt‏)</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="6073"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6075"/>
         <source>All files (*.*)</source>
         <translation>كل الملفات (*.*)</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="6081"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6083"/>
         <source>EPUB file (*.epub)</source>
         <translation>ملف EPUB (‎*.epub‏)</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="6185"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6187"/>
         <source>Preserve existing heading attributes is now:</source>
         <translation>الإبقاء على سِمات الترويس الموجود هو الآن:</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="6186"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6188"/>
         <source>ON</source>
         <translation>مشتغل</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="6186"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6188"/>
         <source>OFF</source>
         <translation>معطّل</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="6211"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="6213"/>
         <source>&amp;%1 %2</source>
         <translation>&amp;%1 %2</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="7201"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="7203"/>
         <source>Focus changed to CodeView window.</source>
         <translation>تغير الاستحواذ إلى نافذة معاينة الشفرة.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="7210"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="7212"/>
         <source>Focus changed to BookBrowser window.</source>
         <translation>تغير الاستحواذ إلى نافذة متصفح الكتب.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="7219"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="7221"/>
         <source>Focus changed to Preview window.</source>
         <translation>تغير الاستحواذ إلى نافذة المعاينة.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="7228"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="7230"/>
         <source>Focus changed to Table Of Contents window.</source>
         <translation>تغير الاستحواذ إلى نافذة جدول المحتويات.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/MainWindow.cpp" line="7237"/>
+        <location filename="../../MainUI/MainWindow.cpp" line="7239"/>
         <source>Focus changed to Clips window.</source>
         <translation>تغير الاستحواذ إلى نافذة المقاطع.</translation>
     </message>
@@ -15763,597 +15772,591 @@ Do you want to automatically mend the files before saving? Or cancel the Save?</
     </message>
     <message>
         <location filename="../../Misc/MarcRelators.cpp" line="305"/>
-        <location filename="../../Misc/MarcRelators.cpp" line="306"/>
         <source>Recording engineer</source>
         <translation>مهندس التسجيل</translation>
     </message>
     <message>
         <location filename="../../Misc/MarcRelators.cpp" line="305"/>
-        <source>Use for a person or organization who supervises the technical aspects of a sound or video recording session.</source>
-        <translation>استخدمه للشخص أو المنظمة التي تشرف على النواحي الفنية من جلسة تسجيل صوتية أو فيديوية.</translation>
-    </message>
-    <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="306"/>
         <source>A person contributing to a resource by supervising the technical aspects of a sound or video recording session.</source>
         <translation>الشخص الذي يسهم في مورد ما بالاشراف على النواحي الفنية من جلسة تسجيل صوتية أو فيديوية.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="307"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="306"/>
         <source>Redactor</source>
         <translation>المنقِّح</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="307"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="306"/>
         <source>Use for a person or organization who writes or develops the framework for an item without being intellectually responsible for its content.</source>
         <translation>استخدمه للشخص أو المنظمة التي تكتب أو تطور إطار العمل لبندٍ ما دون أن تكون مسؤولة فكريًا عن محتواه.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="308"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="307"/>
         <source>Renderer</source>
         <translation>المصيِّر</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="308"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="307"/>
         <source>Use for a person or organization who prepares drawings of architectural designs (i.e., renderings) in accurate, representational perspective to show what the project will look like when completed.</source>
         <translation>استخدمه للشخص أو المؤسسة التي تهيء رسومات تصاميم معمارية (أي التصييرات) بمنظور تمثيلي دقيق لإظهر ما سيبدو عليه المشروع عند الإكتمال.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="309"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="308"/>
         <source>Reporter</source>
         <translation>المراسل</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="309"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="308"/>
         <source>Use for a person or organization who writes or presents reports of news or current events on air or in print.</source>
         <translation>استخدمه للشخص أو المؤسسة التي تكتب أو تقدم تقارير أنباء أو أحداث جارية على الهواء أو طباعيا.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="310"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="309"/>
         <source>Repository</source>
         <translation>المستودَع</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="310"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="309"/>
         <source>Use for an agency that hosts data or material culture objects and provides services to promote long term, consistent and shared use of those data or objects.</source>
         <translation>استخدمه للوكالة التي تحشد بيانات أو مقتنيات مواد حضارية وتوفر خدمات للترويج للاستخدام طويل الأمد والمتواصل والمشارَك لهذه البيانات أو المقتنيات.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="311"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="310"/>
         <source>Research team head</source>
         <translation>رئيس فريق البحث</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="311"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="310"/>
         <source>Use for a person who directed or managed a research project.</source>
         <translation>استخدمه للشخص الذي وجّه أو أدار مشروع بحث.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="312"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="311"/>
         <source>Research team member</source>
         <translation>عضو فريق بحث</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="312"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="311"/>
         <source>Use for a person who participated in a research project but whose role did not involve direction or management of it.</source>
         <translation>استخدمه للشخص الذي شارك في مشروع بحث لكن دوره لم يتضمن توجيهه أو إدارته.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="313"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="312"/>
         <source>Researcher</source>
         <translation>باحث</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="313"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="312"/>
         <source>Use for a person or organization responsible for performing research. </source>
         <translation>استخدمه للشخص أو المنظمة المسؤولة عن تنفيذ بحث. </translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="314"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="313"/>
         <source>Respondent</source>
         <translation>المجيب</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="314"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="313"/>
         <source>Use for the party who makes an answer to the courts pursuant to an application for redress, usually in an equity proceeding.</source>
         <translation>استخدمه للجهة التي تجيب المحاكم تبعًا لطلب للتعويض، وعادة ما يكون ذلك في إجراء للعدالة.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="315"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="314"/>
         <source>Respondent-appellant</source>
         <translation>المجيب-المستأنِف</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="315"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="314"/>
         <source>Use for a respondent who takes an appeal from one court or jurisdiction to another to reverse the judgment, usually in an equity proceeding.</source>
         <translation>استخدمه للمجيب الذي يأخذ الاستئناف من محكمة أو سلطة قضائية إلى أخرى لعكس الحكم، وعادة ما يكون ذلك في إجراء للعدالة.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="316"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="315"/>
         <source>Respondent-appellee</source>
         <translation>المجيب-المستأنَف ضده</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="316"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="315"/>
         <source>Use for a respondent against whom an appeal is taken from one court or jurisdiction to another to reverse the judgment, usually in an equity proceeding.</source>
         <translation>استخدمه للمجيب الذي تؤخَذ ضده الشكوى من محكمة او سلطة قضائية إلى أخرى لعكس الحكم، وعادة ما يكون ذلك في إجراء للعدالة.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="317"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="316"/>
         <source>Responsible party</source>
         <translation>الجهة المسؤولة</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="317"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="316"/>
         <source>Use for a person or organization legally responsible for the content of the published material.</source>
         <translation>استخدمه للشخص أو المنظمة المسؤولة قانونًا عن محتوى المادة المنشورة.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="318"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="317"/>
         <source>Restager</source>
         <translation>معيد العَرض</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="318"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="317"/>
         <source>Use for a person or organization, other than the original choreographer or director, responsible for restaging a choreographic or dramatic work and who contributes minimal new content.</source>
         <translation>استخدمه للشخص أو المنظمة، خلاف مدرب الرقص أو المخرج الأصليين، المسؤولة عن إعادة عَرض عمل راقص أو تمثيلي والتي تُسهم بمحتوى جديد ضئيل.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="319"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="318"/>
         <source>Restorationist</source>
         <translation>المستعيد</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="319"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="318"/>
         <source>A person, family, or organization responsible for the set of technical, editorial, and intellectual procedures aimed at compensating for the degradation of an item by bringing it back to a state as close as possible to its original condition.</source>
         <translation>الشخص أو العائلة أو المنظمة المسؤولة عن تهيئة الإجراءات الفنية والتحريرية والفكرية الهادفة إلى التعويض عن التردي في بندٍ ما باسترجاعه إلى حالة أقرب ما يمكن إلى وضعه الأصلي.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="320"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="319"/>
         <source>Reviewer</source>
         <translation>المُراجِع</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="320"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="319"/>
         <source>Use for a person or organization responsible for the review of a book, motion picture, performance, etc.</source>
         <translation>استخدمه للشخص أو المنظمة المسؤولة عن مراجعة كتاب أو فلم أو أداء ما وغير ذلك.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="321"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="320"/>
         <source>Rubricator</source>
         <translation>الموشّي</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="321"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="320"/>
         <source>Use for a person or organization responsible for parts of a work, often headings or opening parts of a manuscript, that appear in a distinctive color, usually red.</source>
         <translation>استخدمه للشخص أو المنظمة المسؤولة عن أجزاء من عمل ما، في الغالب عناوين مخطوطة أو أجزائها الإفتتاحية، والتي تظهر بلون مميز يكون في المعتاد أحمر.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="322"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="321"/>
         <source>Scenarist</source>
         <translation>كاتب الحوار</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="322"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="321"/>
         <source>Use for a person or organization who is the author of a motion picture screenplay.</source>
         <translation>استخدمه للشخص أو المنظمة التي هي المؤلف للنص السينمائي لفيلم.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="323"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="322"/>
         <source>Scientific advisor</source>
         <translation>المشير العلمي</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="323"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="322"/>
         <source>Use for a person or organization who brings scientific, pedagogical, or historical competence to the conception and realization on a work, particularly in the case of audio-visual items.</source>
         <translation>استخدمه للشخص أو المنظمة التي تُضفي جدارة علمية أو تعليمية أو تأريخية على مفهوم وصياغة عملٍ ما، وبالخصوص في حالة البنود السمعية البصرية.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="324"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="323"/>
         <source>Scribe</source>
         <translation>النَّسّاخ</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="324"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="323"/>
         <source>Use for a person who is an amanuensis and for a writer of manuscripts proper. For a person who makes pen-facsimiles, use Facsimilist [fac].</source>
         <translation>استخدمه للشخص الذي هو الناقل أو الكاتب للمخطوطات بالتحديد. فيما يخص الشخص الذي يصنع  نُسخًا طبق الأصل، استخدم الناسخ طبق الأصل [fac].</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="325"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="324"/>
         <source>Sculptor</source>
         <translation>النحات</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="325"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="324"/>
         <source>Use for a person or organization who models or carves figures that are three-dimensional representations.</source>
         <translation>استخدمه للشخص أو المنظمة التي تصوغ أو تنحت أشكالاً تكون تمثيلات ثلاثية الأبعاد.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="326"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="325"/>
         <source>Second party</source>
         <translation>الطرف الثاني</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="326"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="325"/>
         <source>Use for a person or organization who is identified as the party of the second part. In the case of transfer of right, this is the assignee, transferee, licensee, grantee, etc. Multiple parties can be named jointly as the second party.</source>
         <translation>استخدمه للشخص أو المنظمة التي تُحدَّد على أنها طرف الجزء الثاني. في حالة نقل المِلكية، فهذا هو المتنازَل له أو المحوَّل إليه المِلكية أو المرخَّص له أو الموهوب له وما شابههم. يمكن تسمية أطراف متعددة تشاركيًا طرفًا ثانيًا.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="327"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="326"/>
         <source>Secretary</source>
         <translation>أمين السر</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="327"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="326"/>
         <source>Use for a person or organization who is a recorder, redactor, or other person responsible for expressing the views of a organization.</source>
         <translation>استخدِم للشخص أو المنظمة التي تكون مسجِّلة أو منقِّحة أو شخصًا آخر مسؤولاً عن التعبير عن آراء منظمة ما.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="328"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="327"/>
         <source>Seller</source>
         <translation>البائع</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="328"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="327"/>
         <source>A former owner of an item who sold that item to another owner.</source>
         <translation>المالك السابق لبندٍ ما والذي باع ذلك البند إلى مالك آخر.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="329"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="328"/>
         <source>Set designer</source>
         <translation>مصمم التركيب</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="329"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="328"/>
         <source>Use for a person or organization who translates the rough sketches of the art director into actual architectural structures for a theatrical presentation, entertainment, motion picture, etc. Set designers draw the detailed guides and specifications for building the set.</source>
         <translation>استخدمه للشخص أو المنظمة التي تترجم التخطيطات الأولية لمخرج الفنون إلى تركيبات معمارية حقيقية لعَرض مسرحي أو ترفيه أو صور متحركة أو غيرها. مصممو التراكيب يرسمون المرشدات والمواصفات التفصيلية لبناء التركيب.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="330"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="329"/>
         <source>Setting</source>
         <translation>المحيط</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="330"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="329"/>
         <source>An entity in which the activity or plot of a work takes place, e.g. a geographic place, a time period, a building, an event.</source>
         <translation>الكيان الذي يحص فيه نشاط حبكة العمل، مثلا المكان الجغرافي والفترة الزمنية والبناية والحدث.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="331"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="330"/>
         <source>Signer</source>
         <translation>الموقِّع</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="331"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="330"/>
         <source>Use for a person whose signature appears without a presentation or other statement indicative of provenance. When there is a presentation statement, use Inscriber [ins].</source>
         <translation>استخدمه للشخص الذي يظهر توقيعه بلا عَرض أو بيان آخر يحدد المَنشأ. عند وجود بيان عَرض، استخدم ’كاتب الإهداء‘ [ins].</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="332"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="331"/>
         <source>Singer</source>
         <translation>المغنّي</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="332"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="331"/>
         <source>Use for a person or organization who uses his/her/their voice with or without instrumental accompaniment to produce music. A performance may or may not include actual words.</source>
         <translation>استخدمه للشخص أو المنظمة التي تستخدم صوتها\صوته\أصواتهم مع أو بلا صحبة أدوات لإنتاج الموسيقى. قد يتضمن الأداء أو لا يتضمن كلمات فعلية.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="333"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="332"/>
         <source>Sound designer</source>
         <translation>مصمم الصوت</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="333"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="332"/>
         <source>Use for a person who produces and reproduces the sound score (both live and recorded), the installation of microphones, the setting of sound levels, and the coordination of sources of sound for a production.</source>
         <translation>استخدمه للشخص أو المنظمة التي تُنتج وتعيد إنتاج التوليف الموسيقي (الحيّ والمسجّل كلاهما) وتنصيبات لاقطات الصوت وإعداد مستويات الصوت وتنسيق مصادر الصوت لإنتاجٍ ما.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="334"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="333"/>
         <source>Speaker</source>
         <translation>المتحدث</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="334"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="333"/>
         <source>Use for a person who participates in a program (often broadcast) and makes a formalized contribution or presentation generally prepared in advance.</source>
         <translation>استخدمه للشخص الذي يشارك في برنامج (غالبًا ما يكون بثًا) ويعمل مشاركة مَصوغة أو تقديما مهيأً سلفًا على وجه العموم.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="335"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="334"/>
         <source>Sponsor</source>
         <translation>الراعي</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="335"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="334"/>
         <source>Use for a person or organization that issued a contract or under the auspices of which a work has been written, printed, published, etc.</source>
         <translation>استخدمه للشخص أو المنظمة التي أصدرت عقداً أو التي كُتب أو طُبع أو نُشر عمل تحت رعايتها.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="336"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="335"/>
         <source>Stage director</source>
         <translation>مخرِج المسرح</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="336"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="335"/>
         <source>A person or organization contributing to a stage resource through the overall management and supervision of a performance.</source>
         <translation>الشخص أو المنظمة المساهمة في موردٍ مسرحي من خلال الإدارة والإشراف العامّين لأداءٍ ما.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="337"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="336"/>
         <source>Stage manager</source>
         <translation>مدير المسرح</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="337"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="336"/>
         <source>Use for a person who is in charge of everything that occurs on a performance stage, and who acts as chief of all crews and assistant to a director during rehearsals.</source>
         <translation>استخدمه للشخص الذي يتولى كل شيء يحصل في مسرح أداءٍ ما، والذي يعمل عمل رئيس لكل فرق العمل ومساعداً للموجّه خلال التدريبات.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="338"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="337"/>
         <source>Standards body</source>
         <translation>هيأة المعايير</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="338"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="337"/>
         <source>Use for an organization responsible for the development or enforcement of a standard.</source>
         <translation>استخدمه للمنظمة المسؤولة عن تطوير وتعزيز معيارٍ ما.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="339"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="338"/>
         <source>Stereotyper</source>
         <translation>المصفِّح</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="339"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="338"/>
         <source>Use for a person or organization who creates a new plate for printing by molding or copying another printing surface.</source>
         <translation>استخدمه للشخص أو المنظمة التي تُنشئ صفيحة جديدة بقولبة أو نسخ سطح صفيحة أخرى.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="340"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="339"/>
         <source>Storyteller</source>
         <translation>القاصّ</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="340"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="339"/>
         <source>Use for a person relaying a story with creative and/or theatrical interpretation.</source>
         <translation>استخدمه للشخص الناقل لقصةٍ ما مع تفسير إبداعي و\أو مسرحي.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="341"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="340"/>
         <source>Supporting host</source>
         <translation>المستضيف الداعم</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="341"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="340"/>
         <source>Use for a person or organization that supports (by allocating facilities, staff, or other resources) a project, program, meeting, event, data objects, material culture objects, or other entities capable of support. </source>
         <translation>استخدمه للشخص أو المنظمة التي تدعم (بتخصيص مرافق أو فرق موظفين أو موارد أخرى) مشروعًا أو برنامجًا أو اجتماعًا أو حدثًا أو مواد بيانات أو أشياء حضارية مادية أو كيانات أخرى قابلة للدعم. </translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="342"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="341"/>
         <source>Surveyor</source>
         <translation>المسّاح</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="342"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="341"/>
         <source>Use for a person or organization who does measurements of tracts of land, etc. to determine location, forms, and boundaries.</source>
         <translation>استخدمه للشخص أو المنظمة التي تقوم بالقياسات لأصقاع من الأرض وغيرها لتحديد الموضع والتشكّلات والحدود.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="343"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="342"/>
         <source>Teacher</source>
         <translation>المعلِّم</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="343"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="342"/>
         <source>Use for a person who, in the context of a resource, gives instruction in an intellectual subject or demonstrates while teaching physical skills. </source>
         <translation>استخدمه للشخص الذي، في سياق موردٍ ما، يعطي تعليمًا في موضوع فكري أو يوضح أثناء تعليم مهارات جسدية. </translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="344"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="343"/>
         <source>Technical director</source>
         <translation>المخرج التقني</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="344"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="343"/>
         <source>Use for a person who is ultimately in charge of scenery, props, lights and sound for a production.</source>
         <translation>استخدمه للشخص الذي يكون في المحصِّلة مكلَّفًا بالمشاهد والتكميلات والأضواء والصوت لإنتاجٍ ما.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="345"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="344"/>
         <source>Television director</source>
         <translation>المخرج التلفازي</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="345"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="344"/>
         <source>A director responsible for the general management and supervision of a television program.</source>
         <translation>المخرج المسؤول عن الإدارة والإشراف العام لبرنامج تلفازي.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="346"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="345"/>
         <source>Television producer</source>
         <translation>المنتِج التلفازي</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="346"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="345"/>
         <source>A producer responsible for most of the business aspects of a television program.</source>
         <translation>المنتِج المسؤول عن معظم النواحي التجارية لبرنامج تلفازي.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="347"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="346"/>
         <source>Thesis advisor</source>
         <translation>مشرف الأطروحة</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="347"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="346"/>
         <source>Use for a person under whose supervision a degree candidate develops and presents a thesis, mémoire, or text of a dissertation. </source>
         <translation>استتخدمه للشخص الذي تحت إشرافه يُنشيء ويقدّم المرشح لدرجة أكاديمية أطروحة أو مذكرات أو نصًا لرسالة أكاديمية. </translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="348"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="347"/>
         <source>Transcriber</source>
         <translation>النسّاخ</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="348"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="347"/>
         <source>Use for a person who prepares a handwritten or typewritten copy from original material, including from dictated or orally recorded material. For makers of pen-facsimiles, use Facsimilist [fac].</source>
         <translation>استخدمه للشخص الذي يهيء نسخة خطية أو مطبوعة من مادة أصلية، ومن ضمن ذلك ما هو من مادة مُملاة أو مسجلة شفويًا. بالنسبة لصانعي النسخ طبق الأصل، استخدم الناسخ طبق الأصل [fac].</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="349"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="348"/>
         <source>Translator</source>
         <translation>المترجم</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="349"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="348"/>
         <source>Use for a person or organization who renders a text from one language into another, or from an older form of a language into the modern form.</source>
         <translation>استخدمه للشخص أو المنظمة التي تصيّر نصًا من لغة إلى أخرى، أو من شكل قديم للغة إلى شكل حديث.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="350"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="349"/>
         <source>Type designer</source>
         <translation>مصمم الحروف الطباعية</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="350"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="349"/>
         <source>Use for a person or organization who designed the type face used in a particular item. </source>
         <translation>استخدمه للشخص أو المنظمة التي صممت ضرب حروف الطباعة المستخدمة في بندٍ ما. </translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="351"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="350"/>
         <source>Typographer</source>
         <translation>المنضِّد</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="351"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="350"/>
         <source>Use for a person or organization primarily responsible for choice and arrangement of type used in an item. If the typographer is also responsible for other aspects of the graphic design of a book (e.g., Book designer [bkd]), codes for both functions may be needed.</source>
         <translation>استخدمه للشخص أو المنظمة المسؤولة بصورة رئيسة عن اختيار وترتيب ضرْب الحروف المستخدمة في بندٍ ما. إذا كان المنضِّد مسؤولاً أيضا عن نواحي أخرى من التصميم التخطيطي للكتاب (مثلا كمصمم كتاب [bkd]) فقد تكون ترميزات كلا الوظيفتين مطلوبة.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="352"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="351"/>
         <source>University place</source>
         <translation>مكان الجامعة</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="352"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="351"/>
         <source>A place where a university that is associated with a resource is located, for example, a university where an academic dissertation or thesis was presented.</source>
         <translation>المكان الذي تقع فيه جامعة مرتبطة بمورد ما، مثلا الجامعة التي عُرضت فيها رسالة أو أطروحة أكاديمية.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="353"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="352"/>
         <source>Videographer</source>
         <translation>المصور الفيديوي</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="353"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="352"/>
         <source>Use for a person or organization in charge of a video production, e.g. the video recording of a stage production as opposed to a commercial motion picture. The videographer may be the camera operator or may supervise one or more camera operators. Do not confuse with cinematographer.</source>
         <translation>استخدمه للشخص أو المنظمة المسؤولة عن إنتاج فيديوي، مثلا التسجيل الفيديوي لإنتاج مسرحي، في مقابل الفلم الإعلاني. قد يكون المصور الفيديوي هو مشغّل آلة التصوير أو قد يُشرف على مشغل آلة تصوير أو أكثر. لا تخلطه مع المصور السينمائي.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="354"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="353"/>
         <source>Voice actor</source>
         <translation>ممثل صوت</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="354"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="353"/>
         <source>An actor contributing to a resource by providing the voice for characters in radio and audio productions and for animated characters in moving image works, as well as by providing voice overs in radio and television commercials, dubbed resources, etc.</source>
         <translation>ممثل يُسهِم في مصدر بتوفير الصوت لشخصيات في نتاجات إذاعية أو صوتية و لشخصيات متحركة في أعمال الصور المتحركة، إضافة إلى توفير أصوات مصاحِبة في الإعلانات التلفازية والمصادر المدبلجة وغيرها.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="355"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="354"/>
         <source>Witness</source>
         <translation>الشاهد</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="355"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="354"/>
         <source>Use for a person who verifies the truthfulness of an event or action. </source>
         <translation>استخدمه للشخص الذي يؤكد مصداقية حدث أو فعل. </translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="356"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="355"/>
         <source>Wood-engraver</source>
         <translation>صانع القالب الخشبي</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="356"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="355"/>
         <source>Use for a person or organization who makes prints by cutting the image in relief on the end-grain of a wood block.</source>
         <translation>استخدمه للشخص أو المنظمة التي تصنع نسخًا طباعية بقطع الصورة على بروز في الحافة الطرفية لقطعة خشبية.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="357"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="356"/>
         <source>Woodcutter</source>
         <translation>الخشّاب</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="357"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="356"/>
         <source>Use for a person or organization who makes prints by cutting the image in relief on the plank side of a wood block.</source>
         <translation>استخدمه للشخص أو المنظمة التي تعمل المطبوعات بقطع الصور على بروز في جانب لوح كتلة خشبية.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="358"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="357"/>
         <source>Writer of accompanying material</source>
         <translation>مؤلف مادة مصاحبة</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="358"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="357"/>
         <source>Use for a person or organization who writes significant material which accompanies a sound recording or other audiovisual material.</source>
         <translation>استخدمه للشخص أو المنظمة التي تكتب مادة لها أهمية تصاحب تسجيلا صوتيا أو مادة صوتية بصرية أخرى.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="359"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="358"/>
         <source>Writer of added commentary</source>
         <translation>كاتب التعليق المضاف</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="359"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="358"/>
         <source>A person, family, or organization contributing to an expression of a work by providing an interpretation or critical explanation of the original work.</source>
         <translation>شخص أو عائلة أو منظمة تسهم في التعبير عن عمل ما بتزويد تفسير أو توضيح نقدي للعمل الأصلي.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="360"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="359"/>
         <source>Writer of added lyrics</source>
         <translation>كاتب الكلمات الشعرية المضافة</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="360"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="359"/>
         <source>A writer of words added to an expression of a musical work. For lyric writing in collaboration with a composer to form an original work, see lyricist.</source>
         <translation>كاتب الكلمات المضافة إلى تعبير لعمل موسيقي. فيما يخص كتابة الكلمات الشعرية بالتعاون مع الملحّن لتشكيل عمل أصلي، راجع كاتب الكلمات الشعرية.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="361"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="360"/>
         <source>Writer of added text</source>
         <translation>كاتب النص المضاف</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="361"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="360"/>
         <source>A person, family, or organization contributing to a non-textual resource by providing text for the non-textual work (e.g., writing captions for photographs, descriptions of maps.)</source>
         <translation>شخص أو عائلة أو منظمة تسهم في مورد غير نصي بتزويد نص لعمل غير نصي (مثلا كتابة عناوين توضيحية للصور أو أوصاف للخرائط.)</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="362"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="361"/>
         <source>Writer of introduction</source>
         <translation>كاتب المقدمة</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="362"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="361"/>
         <source>A person, family, or organization contributing to a resource by providing an introduction to the original work.</source>
         <translation>شخص أو عائلة أو منظمة تسهم في مورد ما بتزويد مقدمة إلى العمل الأصلي.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="363"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="362"/>
         <source>Writer of preface</source>
         <translation>كاتب التوطئة</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="363"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="362"/>
         <source>A person, family, or organization contributing to a resource by providing a preface to the original work.</source>
         <translation>شخص أو عائلة أو منظمة تسهم في مورد ما بتزويد توطئة إلى العمل الأصلي.</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="364"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="363"/>
         <source>Writer of supplementary textual content</source>
         <translation>كاتب المحتوى النصي التكميلي</translation>
     </message>
     <message>
-        <location filename="../../Misc/MarcRelators.cpp" line="364"/>
+        <location filename="../../Misc/MarcRelators.cpp" line="363"/>
         <source>A person, family, or organization contributing to a resource by providing supplementary textual content (e.g., an introduction, a preface) to the original work.</source>
         <translation>شخص أو عائلة أو منظمة تسهم في مورد ما بتزويد محتوى نصي تكميلي (مثلا مقدمة أو توطئة) إلى العمل الأصلي.</translation>
     </message>
@@ -17538,12 +17541,12 @@ Do you want to automatically mend the files before saving? Or cancel the Save?</
 <context>
     <name>OPFResource</name>
     <message>
-        <location filename="../../ResourceObjects/OPFResource.cpp" line="1761"/>
+        <location filename="../../ResourceObjects/OPFResource.cpp" line="1752"/>
         <source>[Title here]</source>
         <translation>[العنوان هنا]</translation>
     </message>
     <message>
-        <location filename="../../ResourceObjects/OPFResource.cpp" line="1771"/>
+        <location filename="../../ResourceObjects/OPFResource.cpp" line="1756"/>
         <source>[Main title here]</source>
         <translation>[العنوان الرئيسي هنا]</translation>
     </message>
@@ -18224,76 +18227,76 @@ Do you want to automatically mend the files before saving? Or cancel the Save?</
         <translation>الحالة: أُلغي</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="704"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="708"/>
         <source>Error Parsing Result XML:  </source>
         <translation>خطأ في تفسير ملف XML للنتائج:  </translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="762"/>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="777"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="766"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="781"/>
         <source>Status: checking</source>
         <translation>الحالة: يفحص</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="766"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="770"/>
         <source>Incorrect XHTML:</source>
         <translation>ملف XHTML غير صحيح:</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="766"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="770"/>
         <source>Line/Col</source>
         <translation>سطر\عمود</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="795"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="799"/>
         <source>Check Report</source>
         <translation>تقرير الفحص</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="796"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="800"/>
         <source>Incorrect XHTML/XML Detected
 Are you Sure You Want to Continue?</source>
         <translation>كُشف عن XHTML‏\XML غير صحيح
 أأنت متأكد أنك تريد الاستمرار؟</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="814"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="818"/>
         <source>Status: cleaning up - deleting files</source>
         <translation>الحالة: ينظف - يحذف ملفات</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="847"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="851"/>
         <source>Status: deleting</source>
         <translation>الحالة: يحذف</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="886"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="890"/>
         <source>Status: Loading</source>
         <translation>الحالة: يحمّل</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="894"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="898"/>
         <source>Input Plugin</source>
         <translation>أدخل إضافة</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="895"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="899"/>
         <source>Your current book will be completely replaced losing any unsaved changes ...  Are you sure you want to proceed</source>
         <translation>سيُستبدل كتابك الحالي بالكلية فاقداً أية تغييرات غير محفوظة ... أأنت متأكد أنك تريد المواصلة</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="923"/>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="937"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="927"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="941"/>
         <source>Status: adding</source>
         <translation>الحالة: يضيف</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="975"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="979"/>
         <source>Status: cleaning up - modifying files</source>
         <translation>الحالة: ينظف - يعدّل ملفات</translation>
     </message>
     <message>
-        <location filename="../../Dialogs/PluginRunner.cpp" line="1012"/>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="1016"/>
         <source>Status: modifying</source>
         <translation>الحالة: يعدّل</translation>
     </message>
@@ -18697,7 +18700,7 @@ Entities can be separated by lines, commas, or spaces.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../BookManipulation/CleanSource.cpp" line="296"/>
+        <location filename="../../BookManipulation/CleanSource.cpp" line="377"/>
         <source>Mending...</source>
         <translation type="unfinished"/>
     </message>
@@ -18716,6 +18719,11 @@ Entities can be separated by lines, commas, or spaces.</source>
         <location filename="../../Dialogs/EmptyLayout.cpp" line="290"/>
         <source>Custom Epub Layout Designer</source>
         <translation>مصمم المخطط المخصص للكتاب</translation>
+    </message>
+    <message>
+        <location filename="../../Dialogs/PluginRunner.cpp" line="704"/>
+        <source>Error Line: %1 Column %2 - %3</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <location filename="../../Dialogs/PreferenceWidgets/GeneralSettingsWidget.cpp" line="199"/>
@@ -18739,127 +18747,127 @@ Entities can be separated by lines, commas, or spaces.</source>
         <translation>تتعذّر قراءة الكتاب: %1</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="163"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="164"/>
         <source>The OPF manifest contains duplicate file paths. You should edit your OPF file&apos;s manifest to remove the duplication.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="263"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="268"/>
         <source>The OPF file does not contain a valid spine.</source>
         <translation>ملف المحتوى OPF لا يحوي فقاراً صحيحًا.</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="264"/>
-        <location filename="../../Importers/ImportEPUB.cpp" line="1006"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="269"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="1033"/>
         <source>Sigil has created a new one for you.</source>
         <translation>أنشأ سيغل واحداً جديداً لك.</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="265"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="270"/>
         <source>Please verify and correct the OPF Spine order.</source>
         <translation>لطفًا تحقق من وصحح ترتيب فقار OPF.</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="316"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="321"/>
         <source>Error parsing encryption xml.
 Line: %1 Column %2 - %3</source>
         <translation>لا يمكن تفسير ملف encryption.xml.
 السطر: %1 العمود %2 - %3</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="436"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="458"/>
         <source>Cannot unzip EPUB: %1</source>
         <translation>يتعذر فتح ضغط الكتاب: %1</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="512"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="534"/>
         <source>Possible evil or corrupt epub file name: %1</source>
         <translation>اسم ملف الكتاب الضارّ أو المعطوب: %1</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="543"/>
-        <location filename="../../Importers/ImportEPUB.cpp" line="552"/>
-        <location filename="../../Importers/ImportEPUB.cpp" line="572"/>
-        <location filename="../../Importers/ImportEPUB.cpp" line="580"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="565"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="574"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="594"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="602"/>
         <source>Cannot extract file: %1</source>
         <translation>يتعذر استخراج الملف: %1</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="593"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="615"/>
         <source>Cannot open EPUB: %1</source>
         <translation>يتعذّر فتح الكتاب: %1</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="652"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="674"/>
         <source>Unable to parse container.xml file.
 Line: %1 Column %2 - %3</source>
         <translation>لا يمكن تفسير ملف container.xml.
 السطر: %1 العمود %2 - %3</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="660"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="682"/>
         <source>This epub has multiple renditions (multiple OPF files). Editing this epub in Sigil will produce a normal single rendition epub using only the main (first) OPF file found.</source>
         <translation>لهذا الكتاب تصييرات متعددة (ملفات تأشير حزمة OPF متعددة). تعديل هذا الكتاب في سيغل سيُنتج كتابا بتصيير واحد اعتيادي باستخدام ملف OPF (الأول) الرئيسي الموجود فقط.</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="664"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="686"/>
         <source>No appropriate OPF file found</source>
         <translation>لم يُعثر على ملف OPF مناسب</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="675"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="697"/>
         <source>near</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="677"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="699"/>
         <source>Will attempt auto repair.</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="678"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="700"/>
         <source>Malformed OPF</source>
         <translation type="unfinished"/>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="726"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="748"/>
         <source>Unable to read OPF file.
 Line: %1 Column %2 - %3</source>
         <translation>لا يمكن قراءة ملف OPF.
 السطر: %1 العمود %2 - %3</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="860"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="887"/>
         <source>The OPF has an illegal Manifest entry for a file inside the META-INF folder for file &quot;%1&quot;</source>
         <translation>في ملف المحتوى OPF مُدخَل بيان Manifest غير قانوني لملف داخل مجلد معلومات البيانات الفوقية META-INF للملف &quot;‎%1&quot;</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="861"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="888"/>
         <source>You should edit your OPF file to remove this entry.</source>
         <translation>ينبغي أن تحرر ملف المحتوى OPF لتزيل هذا المُدخَل.</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="880"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="907"/>
         <source>The OPF manifest contains duplicate ids for: %1</source>
         <translation>بيان ملف المحتوى OPD يحوي معرِّفات مكررة لـ: ‎%1</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="881"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="908"/>
         <source>A temporary id has been assigned to load this EPUB. You should edit your OPF file to remove the duplication.</source>
         <translation>عُيّن معرِّف مؤقت لتحميل هذا الكتاب. ينبغي أن تعدّل ملف OPF لإزالة النسخة المكررة.</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="978"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="1005"/>
         <source>The OPF file did not identify the NCX file correctly.</source>
         <translation>ملف المحتوى OPF لم يتعرف على ملف التنقل NCX على نحو سليم.</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="979"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="1006"/>
         <source>Sigil has used the following file as the NCX:</source>
         <translation>سيغل استخدم الملف التالي كتنقّل NCX:</translation>
     </message>
     <message>
-        <location filename="../../Importers/ImportEPUB.cpp" line="1005"/>
+        <location filename="../../Importers/ImportEPUB.cpp" line="1032"/>
         <source>The OPF file does not contain an NCX file.</source>
         <translation>ملف المحتوى لا يحوي ملف تنقّل NCX.</translation>
     </message>
@@ -21752,17 +21760,17 @@ Use if you edit any HTML files while Spellcheck is open.</source>
         <translation>جدول المحتويات</translation>
     </message>
     <message>
-        <location filename="../../MainUI/TableOfContents.cpp" line="167"/>
+        <location filename="../../MainUI/TableOfContents.cpp" line="171"/>
         <source>The file &quot;%1&quot; does not exist.</source>
         <translation>الملف &quot;%1&quot; غير موجود.</translation>
     </message>
     <message>
-        <location filename="../../MainUI/TableOfContents.cpp" line="198"/>
+        <location filename="../../MainUI/TableOfContents.cpp" line="202"/>
         <source>Collapse All</source>
         <translation>طيّ الكل</translation>
     </message>
     <message>
-        <location filename="../../MainUI/TableOfContents.cpp" line="199"/>
+        <location filename="../../MainUI/TableOfContents.cpp" line="203"/>
         <source>Expand All</source>
         <translation>توسيع الكل</translation>
     </message>
