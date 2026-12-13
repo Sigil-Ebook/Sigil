@@ -1641,7 +1641,7 @@ se uma família de fontes sem serifa tiver sido especificada no seu CSS</transla
     <message>
         <location filename="../../Dialogs/AutomateEditor.cpp" line="355"/>
         <source>Rebase all OPF Manifest IDs on current file names.</source>
-        <translation type="unfinished"/>
+        <translation>Efetuar Rebase de todos os IDs do Manifesto nos nomes de arquivos atuais.</translation>
     </message>
     <message>
         <location filename="../../Dialogs/AutomateEditor.cpp" line="356"/>
@@ -1839,7 +1839,9 @@ se uma família de fontes sem serifa tiver sido especificada no seu CSS</transla
         <source>The resource file &quot;%1&quot; already exists in the book.
 
 OK to replace?</source>
-        <translation type="unfinished"/>
+        <translation>O arquivo de recursos &quot;%1&quot; já existe no livro.
+
+Deseja substituir?</translation>
     </message>
     <message>
         <location filename="../../MainUI/BookBrowser.cpp" line="971"/>
@@ -9521,7 +9523,8 @@ Todo livro precisa de um Prólogo? Não.</translation>
         <location filename="../../Misc/Language.cpp" line="697"/>
         <source>Unable to read extra_languages.xml. 
 Line: %1 Column %2 - %3)</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível ler o arquivo extra_languages.xml. 
+Linha: %1 Coluna %2 - %3)</translation>
     </message>
 </context>
 <context>
@@ -18771,7 +18774,7 @@ Entidades podem ser separadas por linhas, vírgulas ou espaços em branco.</tran
     <message>
         <location filename="../../Dialogs/PluginRunner.cpp" line="704"/>
         <source>Error Line: %1 Column %2 - %3</source>
-        <translation type="unfinished"/>
+        <translation>Erro Linha: %1 Coluna %2 - %3</translation>
     </message>
     <message>
         <location filename="../../Dialogs/PreferenceWidgets/GeneralSettingsWidget.cpp" line="199"/>

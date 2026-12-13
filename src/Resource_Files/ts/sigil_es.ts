@@ -1642,7 +1642,7 @@ si se especifica un tipo de letra «sans-serif» en el CSS</translation>
     <message>
         <location filename="../../Dialogs/AutomateEditor.cpp" line="355"/>
         <source>Rebase all OPF Manifest IDs on current file names.</source>
-        <translation type="unfinished"/>
+        <translation>Regenerar todos los identificadores del manifiesto OPF según los nombres de archivo actuales</translation>
     </message>
     <message>
         <location filename="../../Dialogs/AutomateEditor.cpp" line="356"/>
@@ -1840,7 +1840,9 @@ si se especifica un tipo de letra «sans-serif» en el CSS</translation>
         <source>The resource file &quot;%1&quot; already exists in the book.
 
 OK to replace?</source>
-        <translation type="unfinished"/>
+        <translation>El archivo de recursos «%1» ya existe en el libro.
+
+¿Quiere sustituirlo?</translation>
     </message>
     <message>
         <location filename="../../MainUI/BookBrowser.cpp" line="971"/>
@@ -9479,7 +9481,8 @@ Do you want to save your changes?</source>
         <location filename="../../Misc/Language.cpp" line="697"/>
         <source>Unable to read extra_languages.xml. 
 Line: %1 Column %2 - %3)</source>
-        <translation type="unfinished"/>
+        <translation>No se pudo leer extra_languages.xml.
+Linea: %1 Columna %2 - %3</translation>
     </message>
 </context>
 <context>
@@ -18726,7 +18729,7 @@ Entities can be separated by lines, commas, or spaces.</source>
     <message>
         <location filename="../../Dialogs/PluginRunner.cpp" line="704"/>
         <source>Error Line: %1 Column %2 - %3</source>
-        <translation type="unfinished"/>
+        <translation>Error en línea: %1 Columna %2 - %3</translation>
     </message>
     <message>
         <location filename="../../Dialogs/PreferenceWidgets/GeneralSettingsWidget.cpp" line="199"/>
