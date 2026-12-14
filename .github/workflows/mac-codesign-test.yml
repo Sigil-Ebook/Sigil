@@ -9,6 +9,8 @@ jobs:
     environment: production
 
     steps:
+      - uses: actions/checkout@v6
+
       - name: Import Certificate into Temporary Keychain
         env:
           MACOS_CERTIFICATE: ${{ secrets.CERTIFICATE_P12 }}
