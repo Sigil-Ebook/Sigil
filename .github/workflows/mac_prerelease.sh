@@ -33,4 +33,4 @@ bash ${GITHUB_WORKSPACE}/.github/workflows/codesign_for_notarize.sh
 
 cd ./bin
 tar -cJf Sigil.app-${SHORT_SHA}-Mac-${ARCH}.tar.xz Sigil.app
-copy Sigil.app-${SHORT_SHA}-Mac-${ARCH}.tar.xz ${GITHUB_WORKSPACE}
+cp Sigil.app-${SHORT_SHA}-Mac-${ARCH}.tar.xz ${GITHUB_WORKSPACE}

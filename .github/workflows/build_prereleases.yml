@@ -71,8 +71,8 @@ jobs:
             QT: Qt6102
             INNO: null
             PYTHON: null
-            #command: sw_vers && uname -m && echo $PATH
-            command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
+            command: sw_vers && uname -m && echo $PATH
+            #command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
 
           - os: windows-2025-vs2026
             NAME: Windows
@@ -95,6 +95,7 @@ jobs:
       PYTHON: ${{ matrix.PYTHON }}
       INNO: ${{ matrix.INNO }}
       ARCH: ${{ matrix.ARCH }}
+      CODE_SIGN_ID: ${{ secrets.CODE_SIGN_ID }}
 
     name: Build ${{ matrix.NAME }} ${{ matrix.ARCH }}
 
@@ -177,7 +178,6 @@ jobs:
         MACOS_CERTIFICATE: ${{ secrets.CERTIFICATE_P12 }}
         MACOS_CERTIFICATE_PWD: ${{ secrets.CERTIFICATE_PWD }}
         KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PWD }}
-        CODE_SIGN_ID: ${{ secrets.CODE_SIGN_ID }}
       run: |
         # Create variables
         CERTIFICATE_PATH=$RUNNER_TEMP/build_certificate.p12
