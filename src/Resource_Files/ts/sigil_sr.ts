@@ -1642,7 +1642,7 @@ if a sans-serif font-family specified in your CSS</source>
     <message>
         <location filename="../../Dialogs/AutomateEditor.cpp" line="355"/>
         <source>Rebase all OPF Manifest IDs on current file names.</source>
-        <translation type="unfinished"/>
+        <translation>Ребазира све ID вредности у OPF манифесту према текућим именима фајлова.</translation>
     </message>
     <message>
         <location filename="../../Dialogs/AutomateEditor.cpp" line="356"/>
@@ -1840,7 +1840,9 @@ if a sans-serif font-family specified in your CSS</source>
         <source>The resource file &quot;%1&quot; already exists in the book.
 
 OK to replace?</source>
-        <translation type="unfinished"/>
+        <translation>Фајл ресурса „%1“ већ постоји у књизи.
+
+Да га заменим?</translation>
     </message>
     <message>
         <location filename="../../MainUI/BookBrowser.cpp" line="971"/>
@@ -9483,7 +9485,8 @@ Do you want to save your changes?</source>
         <location filename="../../Misc/Language.cpp" line="697"/>
         <source>Unable to read extra_languages.xml. 
 Line: %1 Column %2 - %3)</source>
-        <translation type="unfinished"/>
+        <translation>Не може да се прочита extra_languages.xml.  
+Линија: %1 Колона %2 - %3)</translation>
     </message>
 </context>
 <context>
@@ -18734,7 +18737,7 @@ Entities can be separated by lines, commas, or spaces.</source>
     <message>
         <location filename="../../Dialogs/PluginRunner.cpp" line="704"/>
         <source>Error Line: %1 Column %2 - %3</source>
-        <translation type="unfinished"/>
+        <translation>Линија грешке: %1 Колона %2 - %3</translation>
     </message>
     <message>
         <location filename="../../Dialogs/PreferenceWidgets/GeneralSettingsWidget.cpp" line="199"/>
