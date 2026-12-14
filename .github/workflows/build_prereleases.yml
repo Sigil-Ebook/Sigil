@@ -171,31 +171,31 @@ jobs:
         echo "Qt6_Dir=${{runner.workspace}}/${{ matrix.QT }}/lib/cmake/Qt6" >> $GITHUB_ENV
         echo "QT_PLUGIN_PATH=${{runner.workspace}}/${{ matrix.QT }}/plugins" >> $GITHUB_ENV      
 
-      - name: Import macOS Certificate into Temporary Keychain
-        if: runner.os == 'macOS'
-        env:
-          MACOS_CERTIFICATE: ${{ secrets.CERTIFICATE_P12 }}
-          MACOS_CERTIFICATE_PWD: ${{ secrets.CERTIFICATE_PWD }}
-          KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PWD }}
-          CODE_SIGN_ID: ${{ secrets.CODE_SIGN_ID }}
-        run: |
-          # Create variables
-          CERTIFICATE_PATH=$RUNNER_TEMP/build_certificate.p12
-          KEYCHAIN_PATH=$RUNNER_TEMP/app-signing.keychain-db
+    - name: Import macOS Certificate into Temporary Keychain
+      if: runner.os == 'macOS'
+      env:
+        MACOS_CERTIFICATE: ${{ secrets.CERTIFICATE_P12 }}
+        MACOS_CERTIFICATE_PWD: ${{ secrets.CERTIFICATE_PWD }}
+        KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PWD }}
+        CODE_SIGN_ID: ${{ secrets.CODE_SIGN_ID }}
+      run: |
+        # Create variables
+        CERTIFICATE_PATH=$RUNNER_TEMP/build_certificate.p12
+        KEYCHAIN_PATH=$RUNNER_TEMP/app-signing.keychain-db
 
-          # Decode certificate from secrets
-          echo -n "$MACOS_CERTIFICATE" | base64 --decode -o $CERTIFICATE_PATH
+        # Decode certificate from secrets
+        echo -n "$MACOS_CERTIFICATE" | base64 --decode -o $CERTIFICATE_PATH
 
-          # Create and configure temporary keychain
-          security create-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
-          security set-keychain-settings -lut 3600 $KEYCHAIN_PATH
-          security unlock-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
-          security list-keychains -d user -s $KEYCHAIN_PATH $(security list-keychains -d user | tr -d '"')
-          security default-keychain -s $KEYCHAIN_PATH
+        # Create and configure temporary keychain
+        security create-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+        security set-keychain-settings -lut 3600 $KEYCHAIN_PATH
+        security unlock-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+        security list-keychains -d user -s $KEYCHAIN_PATH $(security list-keychains -d user | tr -d '"')
+        security default-keychain -s $KEYCHAIN_PATH
 
-          # Import certificate and allow codesign to access it without GUI prompts
-          security import $CERTIFICATE_PATH -k $KEYCHAIN_PATH -P "$MACOS_CERTIFICATE_PWD" -T /usr/bin/codesign
-          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+        # Import certificate and allow codesign to access it without GUI prompts
+        security import $CERTIFICATE_PATH -k $KEYCHAIN_PATH -P "$MACOS_CERTIFICATE_PWD" -T /usr/bin/codesign
+        security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
 
     - name: Create Build Environment
       if: runner.os != 'Linux'
