@@ -1,0 +1,62 @@
+name: Test macOS Codesigning
+
+on:
+  workflow_dispatch: # Allows manual triggering from the Actions tab
+
+jobs:
+  test-signing:
+    runs-on: macos-latest
+    environment: production
+
+    steps:
+      - name: Import Certificate into Temporary Keychain
+        env:
+          MACOS_CERTIFICATE: ${{ secrets.CERTIFICATE_P12 }}
+          MACOS_CERTIFICATE_PWD: ${{ secrets.CERTIFICATE_PWD }}
+          KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PWD }}
+        run: |
+          # Create variables
+          CERTIFICATE_PATH=$RUNNER_TEMP/build_certificate.p12
+          KEYCHAIN_PATH=$RUNNER_TEMP/app-signing.keychain-db
+
+          # Decode certificate from secrets
+          echo -n "$MACOS_CERTIFICATE" | base64 --decode -o $CERTIFICATE_PATH
+
+          # Create and configure temporary keychain
+          security create-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+          security set-keychain-settings -lut 3600 $KEYCHAIN_PATH
+          security unlock-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+          security list-keychains -d user -s $KEYCHAIN_PATH $(security list-keychains -d user | tr -d '"')
+          security default-keychain -s $KEYCHAIN_PATH
+
+          # Import certificate and allow codesign to access it without GUI prompts
+          security import $CERTIFICATE_PATH -k $KEYCHAIN_PATH -P "$MACOS_CERTIFICATE_PWD" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+
+      - name: Verify Identity & Sign Dummy Binary
+        run: |
+          # 1. Check if the identity is visible to codesign
+          IDENTITY=$(security find-identity -v -p codesigning | grep -m 1 "Developer ID Application" | awk -F '"' '{print $2}')
+          
+          if [ -z "$IDENTITY" ]; then
+            echo "❌ Error: No valid 'Developer ID Application' identity found."
+            security find-identity -v -p codesigning
+            exit 1
+          fi
+          echo "✅ Found Identity: $IDENTITY"
+
+          # 2. Compile a tiny C program as a dummy binary
+          echo 'int main() { return 0; }' > dummy.c
+          clang dummy.c -o dummy
+
+          # 3. Sign and verify the binary
+          codesign --force --options runtime --entitlements=./entitlements.plist --timestamp --sign "$IDENTITY" dummy
+          #codesign --verify --verbose=4 dummy
+          codesign -vvvv --deep --strict dummy
+          echo "✅ Codesigning succeeded!"
+
+      - name: Clean Up Keychain
+        if: always()
+        run: |
+          security delete-keychain $RUNNER_TEMP/app-signing.keychain-db || true
+          rm -f $RUNNER_TEMP/build_certificate.p12
