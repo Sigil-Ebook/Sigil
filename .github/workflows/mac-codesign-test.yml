@@ -5,7 +5,7 @@ on:
 
 jobs:
   test-signing:
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     environment: production
 
     steps:
