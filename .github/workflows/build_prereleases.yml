@@ -1,0 +1,251 @@
+name: Cross-Platform Prerelease Build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  gather-info:
+    name: Get Short SHA
+    runs-on: ubuntu-latest
+    outputs:
+      commitish: ${{ steps.get_short_sha.outputs.commitish_value }}
+
+    steps:
+    - name: Get Short SHA
+      id: get_short_sha
+      run: echo "commitish_value=$(echo $GITHUB_SHA | cut -c1-7)" >> $GITHUB_OUTPUT
+
+  build:
+    runs-on: ${{ matrix.os }}
+    needs: gather-info
+    container: ${{ matrix.container }}
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            NAME: Linux
+            ARCH: x86_64
+            container:
+              image: ubuntu:22.04
+              options: --privileged
+              volumes:
+                - ${{ github.workspace }}:/reporoot
+            SHORT_SHA: ${{ needs.gather-info.outputs.commitish }}
+            PY_VER: null
+            INNO: null
+            PYTHON: null
+            #command: cat /etc/os-release && echo $SHORT_SHA
+            command: bash $GITHUB_WORKSPACE/.github/workflows/linux_prerelease.sh
+
+          - os: macos-latest
+            NAME: macOS
+            ARCH: arm64
+            container: null
+            HOMEBREW_NO_AUTO_UPDATE: 1
+            HOMEBREW_NO_INSTALL_CLEANUP: 1
+            MACOSX_DEPLOYMENT_TARGET: 13
+            SHORT_SHA: ${{ needs.gather-info.outputs.commitish }}
+            DOWNLOADQT: https://github.com/kevinhendricks/BuildSigilOnMac/releases/download/for_sigil_1.0.0/Qt6102_arm64.tar.xz
+            DOWNLOADPY: https://github.com/kevinhendricks/BuildSigilOnMac/releases/download/for_sigil_1.0.0/Python.framework_arm64.tar.xz
+            PY_VER: 3.14
+            QT: Qt6102
+            INNO: null
+            PYTHON: null
+            #command: sw_vers && uname -m && echo $PATH
+            command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
+
+          - os: macos-15-intel
+            NAME: macOS
+            ARCH: x86_64
+            container: null
+            HOMEBREW_NO_AUTO_UPDATE: 1
+            HOMEBREW_NO_INSTALL_CLEANUP: 1
+            MACOSX_DEPLOYMENT_TARGET: 13
+            SHORT_SHA: ${{ needs.gather-info.outputs.commitish }}
+            DOWNLOADQT: https://github.com/kevinhendricks/BuildSigilOnMac/releases/download/for_sigil_1.0.0/Qt6102.tar.xz
+            DOWNLOADPY: https://github.com/kevinhendricks/BuildSigilOnMac/releases/download/for_sigil_1.0.0/Python.framework.tar.xz
+            PY_VER: 3.14
+            QT: Qt6102
+            INNO: null
+            PYTHON: null
+            #command: sw_vers && uname -m && echo $PATH
+            command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
+
+          - os: windows-2025-vs2026
+            NAME: Windows
+            ARCH: x64
+            container: null
+            BUILD_TYPE: Release
+            SHORT_SHA: ${{ needs.gather-info.outputs.commitish }}
+            DOWNLOADQT: https://github.com/dougmassay/win-qtwebkit-5.212/releases/download/v5.212-1/Qt6.10.2ci_x64_VS2026a.7z
+            DOWNLOADPY: null
+            QT: Qt6.10.2
+            INNO: C:\Program Files (x86)\Inno Setup 6
+            PYTHON: C:\hostedtoolcache\windows\Python\3.14.2\x64
+            PY_VER: null
+            #command: cmd /c ver && echo $env:PATH
+            command: "%GITHUB_WORKSPACE%\\.github\\workflows\\win_prerelease.cmd"
+    env:
+      SHORT_SHA: ${{ matrix.SHORT_SHA }}
+      PY_VER: ${{ matrix.PY_VER }}
+      QT: ${{ matrix.QT }}
+      PYTHON: ${{ matrix.PYTHON }}
+      INNO: ${{ matrix.INNO }}
+      ARCH: ${{ matrix.ARCH }}
+
+    name: Build ${{ matrix.NAME }} ${{ matrix.ARCH }}
+
+    steps:
+    - uses: actions/checkout@v6
+
+    - name: Install Qt6 on Windows
+      if: runner.os == 'Windows'
+      shell: cmd
+      run: |
+        cd ${{ runner.workspace }} & curl -L -o qt.7z "${{ matrix.DOWNLOADQT }}" & 7z x qt.7z -y
+        echo ${{ runner.workspace }}\${{ matrix.QT }}\bin;%PATH% >> "%GITHUB_PATH%"
+    - name: Install Python on Windows
+      if: runner.os == 'Windows'
+      uses: actions/setup-python@v6
+      with:
+        python-version: 3.14.2
+    #- name: Add Python to Windows path
+    #  if: runner.os == 'Windows'
+    #  shell: cmd
+    #  run: |
+    #    echo ${{ matrix.PYTHON }}\bin;${{ matrix.PYTHON }}\Scripts;%PATH% >> "%GITHUB_PATH%"
+    - name: Install cmake on Windows
+      if: runner.os == 'Windows'
+      uses: lukka/get-cmake@latest
+    - name: install InnoSetup on Windows
+      if: runner.os == 'Windows'
+      shell: cmd
+      # Install if not already installed otherwise do nothing if already latest
+      run: |
+        choco upgrade innosetup -y --no-progress
+        echo ${{ matrix.INNO }} >> $GITHUB_PATH
+    - name: Install pip dependencies on Windows
+      if: runner.os == 'Windows'
+      shell: cmd
+      run: |
+        python -m pip install --upgrade pip
+        pip install six==1.17.0
+        pip install html5lib==1.1
+        pip install regex==2026.5.9
+        pip install css-parser==1.0.10
+        pip install cssselect==1.4.0
+        pip install urllib3==2.6.3
+        pip install certifi==2026.1.4
+        pip install dulwich==1.0.0
+        pip install chardet==5.2.0
+        pip install pillow==12.1.0
+        pip install lxml==6.0.2
+        pip install shiboken6==6.10.2
+        pip install PySide6==6.10.2
+
+    - name: Download and Install Qt6 Python on macOS
+      if: runner.os == 'macOS'
+      shell: bash
+      working-directory: ${{runner.workspace}}
+      run: |
+        curl -L -o qt6.tar.xz ${{ matrix.DOWNLOADQT }} && tar xzf qt6.tar.xz
+
+        if [[ -d ${{ runner.workspace }}/${{ matrix.QT }}/bin ]]; \
+        then cd ${{runner.workspace}}/${{ matrix.QT }}/bin && \
+        echo [Paths] > qt.conf && echo Prefix=.. >> qt.conf; fi
+
+        export MYQTHOME=${{ runner.workspace }}/${{ matrix.QT }}
+        echo ${MYQTHOME}/bin >> $GITHUB_PATH
+        cd ${{ runner.workspace }}
+
+        if [[ ! -d ${{ runner.workspace }}/Frameworks ]]; \
+        then mkdir Frameworks && cd ${{runner.workspace}}/Frameworks && \
+        curl -L -o python3.tar.xz ${{ matrix.DOWNLOADPY }} && tar xzf python3.tar.xz; fi
+
+        export MYDEST=${{runner.workspace}}/Frameworks
+        echo ${MYDEST}/Python.framework/Versions/${{ matrix.PY_VER }}/bin >> $GITHUB_PATH
+        echo "Qt6_DIR=${{runner.workspace}}/${{  matrix.QT }}/lib/cmake/Qt6" >> $GITHUB_ENV
+        echo "Qt6_Dir=${{runner.workspace}}/${{ matrix.QT }}/lib/cmake/Qt6" >> $GITHUB_ENV
+        echo "QT_PLUGIN_PATH=${{runner.workspace}}/${{ matrix.QT }}/plugins" >> $GITHUB_ENV      
+
+      - name: Import macOS Certificate into Temporary Keychain
+        if: runner.os == 'macOS'
+        env:
+          MACOS_CERTIFICATE: ${{ secrets.CERTIFICATE_P12 }}
+          MACOS_CERTIFICATE_PWD: ${{ secrets.CERTIFICATE_PWD }}
+          KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PWD }}
+          CODE_SIGN_ID: ${{ secrets.CODE_SIGN_ID }}
+        run: |
+          # Create variables
+          CERTIFICATE_PATH=$RUNNER_TEMP/build_certificate.p12
+          KEYCHAIN_PATH=$RUNNER_TEMP/app-signing.keychain-db
+
+          # Decode certificate from secrets
+          echo -n "$MACOS_CERTIFICATE" | base64 --decode -o $CERTIFICATE_PATH
+
+          # Create and configure temporary keychain
+          security create-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+          security set-keychain-settings -lut 3600 $KEYCHAIN_PATH
+          security unlock-keychain -p "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+          security list-keychains -d user -s $KEYCHAIN_PATH $(security list-keychains -d user | tr -d '"')
+          security default-keychain -s $KEYCHAIN_PATH
+
+          # Import certificate and allow codesign to access it without GUI prompts
+          security import $CERTIFICATE_PATH -k $KEYCHAIN_PATH -P "$MACOS_CERTIFICATE_PWD" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KEYCHAIN_PASSWORD" $KEYCHAIN_PATH
+
+    - name: Create Build Environment
+      if: runner.os != 'Linux'
+      shell: bash
+      run: |
+        echo $RUNNER_WORKSPACE
+        mkdir $RUNNER_WORKSPACE/build
+        qmake -v
+        python3 --version
+
+    - name: Build on Windows
+      if: runner.os == 'Windows'
+      shell: cmd
+      run: ${{ matrix.command }}
+
+    - name: Build on everything else
+      if: runner.os != 'Windows'
+      shell: bash
+      run: ${{ matrix.command }}
+
+    - name: Clean Up Temp Keychain on macOS
+      if: runner.os == 'macOS'
+      run: |
+        security delete-keychain ${RUNNER_TEMP}/app-signing.keychain-db || true
+        rm -f ${RUNNER_TEMP}/build_certificate.p12
+
+    - name: Upload artifact
+      uses: actions/upload-artifact@v7
+      with:
+        path: |
+          ${{github.workspace}}/Sigil*.AppImage
+          ${{github.workspace}}/Sigil.app*
+          ${{github.workspace}}/Sigil*.exe
+        retention-days: 1
+        archive: false
+
+  upload:
+    permissions: write-all
+    name: Create release and upload artifacts
+    needs:
+      - build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download artifacts
+        uses: actions/download-artifact@v8
+      - name: Inspect directory after downloading artifacts
+        run: ls -alFR
+      #- name: Create release and upload artifacts
+      #  env:
+      #    GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      #  run: |
+      #    wget -q https://github.com/TheAssassin/pyuploadtool/releases/download/continuous/pyuploadtool-x86_64.AppImage
+      #    chmod +x pyuploadtool-x86_64.AppImage
+      #    GITHUB_CONTINUOUS_RELEASE_TYPE=prerelease GITHUB_CONTINUOUS_RELEASE_NAME="Sigil Bugfix Release" ./pyuploadtool-x86_64.AppImage **/Sigil.app* **/Sigil*.exe **/Sigil*.AppImage 
