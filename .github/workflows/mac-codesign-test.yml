@@ -52,7 +52,7 @@ jobs:
           clang dummy.c -o dummy
 
           # 3. Sign and verify the binary
-          codesign --force --options runtime --entitlements=./entitlements.plist --timestamp --sign "$IDENTITY" dummy
+          codesign --force --options runtime --entitlements=$GITHUB_WORKSPACE/.github/workflows/entitlements.plist --timestamp --sign "$IDENTITY" dummy
           #codesign --verify --verbose=4 dummy
           codesign -vvvv --deep --strict dummy
           echo "✅ Codesigning succeeded!"
