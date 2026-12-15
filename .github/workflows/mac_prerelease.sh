@@ -11,6 +11,8 @@ echo "QT_PLUGIN_PATH = ${QT_PLUGIN_PATH}"
 
 echo "PY_VER = ${PY_VER}"
 echo "QT = ${QT}"
+echo "MACOSX_DEPLOYMENT_TARGET = ${MACOSX_DEPLOYMENT_TARGET}"
+echo "ARCH = ${ARCH}"
 
 which cmake
 which python
@@ -19,7 +21,7 @@ which qmake
 cd ${RUNNER_WORKSPACE}/build
 
 cmake -DPKG_SYSTEM_PYTHON=1 \
--DCMAKE_OSX_DEPLOYMENT_TARGET=11 \
+-DCMAKE_OSX_DEPLOYMENT_TARGET=${MACOSX_DEPLOYMENT_TARGET} \
 -DCMAKE_BUILD_TYPE=Release \
 -DCMAKE_CXX_FLAGS=-Wno-inconsistent-missing-override \
 -DCMAKE_PREFIX_PATH=${RUNNER_WORKSPACE}/${QT}/lib/cmake \

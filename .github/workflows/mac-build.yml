@@ -96,7 +96,7 @@ jobs:
       shell: bash
       run: |
         cmake -DPKG_SYSTEM_PYTHON=1 \
-        -DCMAKE_OSX_DEPLOYMENT_TARGET=11 \
+        -DCMAKE_OSX_DEPLOYMENT_TARGET=${{env.MACOSX_DEPLOYMENT_TARGET}} \
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_CXX_FLAGS=-Wno-inconsistent-missing-override \
         -DCMAKE_PREFIX_PATH=${{runner.workspace}}/${{env.QT}}/lib/cmake \
