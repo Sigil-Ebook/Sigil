@@ -39,7 +39,7 @@ jobs:
             PYTHON: null
             #command: cat /etc/os-release && echo $SHORT_SHA
             #command: bash $GITHUB_WORKSPACE/.github/workflows/linux_prerelease.sh
-            command: bash $GITHUB_WORKSPACE/.github/workflows/build_sigil_appimage $SHORT_SHA
+            command: bash $GITHUB_WORKSPACE/.github/workflows/build_sigil_appimage.sh $SHORT_SHA
 
           - os: macos-latest
             NAME: macOS
