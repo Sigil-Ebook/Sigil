@@ -38,7 +38,8 @@ jobs:
             INNO: null
             PYTHON: null
             #command: cat /etc/os-release && echo $SHORT_SHA
-            command: bash $GITHUB_WORKSPACE/.github/workflows/linux_prerelease.sh
+            #command: bash $GITHUB_WORKSPACE/.github/workflows/linux_prerelease.sh
+            command: bash $GITHUB_WORKSPACE/.github/workflows/build_sigil_appimage $SHORT_SHA
 
           - os: macos-latest
             NAME: macOS
@@ -54,8 +55,8 @@ jobs:
             QT: Qt6102
             INNO: null
             PYTHON: null
-            #command: sw_vers && uname -m && echo $PATH
-            command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
+            command: sw_vers && uname -m && echo $PATH
+            #command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
 
           - os: macos-15-intel
             NAME: macOS
@@ -71,8 +72,8 @@ jobs:
             QT: Qt6102
             INNO: null
             PYTHON: null
-            #command: sw_vers && uname -m && echo $PATH
-            command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
+            command: sw_vers && uname -m && echo $PATH
+            #command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
 
           - os: windows-2025-vs2026
             NAME: Windows
