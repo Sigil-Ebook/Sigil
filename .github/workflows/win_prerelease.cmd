@@ -17,7 +17,7 @@ where python.exe
 where qmake.exe
 where ISCC.exe
 
-cd %GITHUB_WORKSPACE%\\build
+cd %RUNNER_WORKSPACE%\\build
 cmake %GITHUB_WORKSPACE% ^
 -G "Ninja" ^
 -DPython3_EXECUTABLE="%PYTHON%\python.exe" ^
@@ -26,4 +26,4 @@ cmake %GITHUB_WORKSPACE% ^
 ninja -j2
 
 ninja -j2 makeinstaller
-copy %GITHUB_WORKSPACE%\\build\\installer\\*.exe "%GITHUB_WORKSPACE%\\Sigil-%SHORT_SHA%-Windows-x64.exe"
+copy %RUNNER_WORKSPACE%\\build\\installer\\*.exe "%GITHUB_WORKSPACE%\\Sigil-%SHORT_SHA%-Windows-x64.exe"
