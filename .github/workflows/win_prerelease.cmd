@@ -17,4 +17,13 @@ where python.exe
 where qmake.exe
 where ISCC.exe
 
-echo "This is the Windows Release" >> %GITHUB_WORKSPACE%\\"Sigil-%SHORT_SHA%-Windows-x64.exe
+cd build
+cmake %GITHUB_WORKSPACE% ^
+-G "Ninja" ^
+-DPython3_EXECUTABLE="C:\%PYTHON%\python.exe" ^
+-DCMAKE_BUILD_TYPE=Release ^
+-DQt6_DIR="%RUNNER_WORKSPACE%\%QT%\lib\cmake\Qt6"
+ninja -j2
+
+ninja -j2 makeinstaller
+copy installer\*.exe "%GITHUB_WORKSPACE%\\Sigil-%SHORT_SHA%-Windows-x64.exe"
