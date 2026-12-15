@@ -273,7 +273,7 @@ build_appimage() {
   python3 "${SELF_DIR}/appimg_cleanup.py" /build/sigil.AppDir/usr/lib $PY_SHORT_VER
   cp -fv "/opt/sigiltools/Qt/$QT6_VER_FULL/gcc_64/plugins/imageformats/libqavif.so" /build/sigil.AppDir/usr/plugins/imageformats/
   cp -fv "/opt/sigiltools/Qt/$QT6_VER_FULL/gcc_64/plugins/imageformats/libqjpegxl6.so" /build/sigil.AppDir/usr/plugins/imageformats/
-  cp -fv /build/sigil.AppDir/usr/share/icons/hicolor/256x256/apps/sigil.png /build/sigil.AppDir/.DirIcon
+  cp -fv /build/sigil.AppDir/usr/share/icons/hicolor/256x256/apps/sigil.png /build/sigil.AppDir/sigil.png
   #cp -fv "${SELF_DIR}/AppRun" /build/sigil.AppDir/
   LDAI_UPDATE_INFORMATION="gh-releases-zsync|Sigil-Ebook|Sigil|latest|Sigil-*x86_64.AppImage.zsync" \
   LDAI_VERBOSE=1 \
