@@ -37,16 +37,13 @@ jobs:
             PY_VER: null
             INNO: null
             PYTHON: null
-            command: cat /etc/os-release && echo $SHORT_SHA
-            #command: bash $GITHUB_WORKSPACE/.github/workflows/linux_prerelease.sh
-            #command: bash ${GITHUB_WORKSPACE}/.github/workflows/build_sigil_appimage.sh ${SHORT_SHA}
+            #command: cat /etc/os-release && echo $SHORT_SHA
+            command: bash ${GITHUB_WORKSPACE}/.github/workflows/build_sigil_appimage.sh ${SHORT_SHA}
 
           - os: macos-latest
             NAME: macOS
             ARCH: arm64
             container: null
-            HOMEBREW_NO_AUTO_UPDATE: 1
-            HOMEBREW_NO_INSTALL_CLEANUP: 1
             MACOSX_DEPLOYMENT_TARGET: 13
             SHORT_SHA: ${{ needs.gather-info.outputs.commitish }}
             DOWNLOADQT: https://github.com/kevinhendricks/BuildSigilOnMac/releases/download/for_sigil_1.0.0/Qt6102_arm64.tar.xz
@@ -55,15 +52,13 @@ jobs:
             QT: Qt6102
             INNO: null
             PYTHON: null
-            command: sw_vers && uname -m && echo $PATH
-            #command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
+            #command: sw_vers && uname -m && echo $PATH
+            command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
 
           - os: macos-15-intel
             NAME: macOS
             ARCH: x86_64
             container: null
-            HOMEBREW_NO_AUTO_UPDATE: 1
-            HOMEBREW_NO_INSTALL_CLEANUP: 1
             MACOSX_DEPLOYMENT_TARGET: 13
             SHORT_SHA: ${{ needs.gather-info.outputs.commitish }}
             DOWNLOADQT: https://github.com/kevinhendricks/BuildSigilOnMac/releases/download/for_sigil_1.0.0/Qt6102.tar.xz
@@ -72,8 +67,8 @@ jobs:
             QT: Qt6102
             INNO: null
             PYTHON: null
-            command: sw_vers && uname -m && echo $PATH
-            #command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
+            #command: sw_vers && uname -m && echo $PATH
+            command: bash $GITHUB_WORKSPACE/.github/workflows/mac_prerelease.sh
 
           - os: windows-2025-vs2026
             NAME: Windows
@@ -115,11 +110,6 @@ jobs:
       uses: actions/setup-python@v6
       with:
         python-version: 3.14.2
-    #- name: Add Python to Windows path
-    #  if: runner.os == 'Windows'
-    #  shell: cmd
-    #  run: |
-    #    echo ${{ matrix.PYTHON }}\bin;${{ matrix.PYTHON }}\Scripts;%PATH% >> "%GITHUB_PATH%"
     - name: Install cmake on Windows
       if: runner.os == 'Windows'
       uses: lukka/get-cmake@latest
@@ -251,4 +241,4 @@ jobs:
       #  run: |
       #    wget -q https://github.com/TheAssassin/pyuploadtool/releases/download/continuous/pyuploadtool-x86_64.AppImage
       #    chmod +x pyuploadtool-x86_64.AppImage
-      #    GITHUB_CONTINUOUS_RELEASE_TYPE=prerelease GITHUB_CONTINUOUS_RELEASE_NAME="Sigil Bugfix Release" ./pyuploadtool-x86_64.AppImage **/Sigil.app* **/Sigil*.exe **/Sigil*.AppImage 
+      #    GITHUB_CONTINUOUS_RELEASE_TYPE=prerelease GITHUB_CONTINUOUS_RELEASE_NAME="Latest Sigil Bugfix Pre-release" ./pyuploadtool-x86_64.AppImage **/Sigil.app* **/Sigil*.exe **/Sigil*.AppImage 
