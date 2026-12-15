@@ -32,7 +32,7 @@ jobs:
               image: ubuntu:22.04
               options: --privileged
               volumes:
-                - /__w/Sigil/Sigil:/reporoot
+                - ./:/reporoot
             SHORT_SHA: ${{ needs.gather-info.outputs.commitish }}
             PY_VER: null
             INNO: null
