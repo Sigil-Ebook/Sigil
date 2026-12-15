@@ -20,7 +20,7 @@ where ISCC.exe
 cd build
 cmake %GITHUB_WORKSPACE% ^
 -G "Ninja" ^
--DPython3_EXECUTABLE="C:\%PYTHON%\python.exe" ^
+-DPython3_EXECUTABLE="%PYTHON%\python.exe" ^
 -DCMAKE_BUILD_TYPE=Release ^
 -DQt6_DIR="%RUNNER_WORKSPACE%\%QT%\lib\cmake\Qt6"
 ninja -j2
