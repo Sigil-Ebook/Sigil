@@ -26,4 +26,4 @@ cmake %GITHUB_WORKSPACE% ^
 ninja -j2
 
 ninja -j2 makeinstaller
-copy installer\*.exe "%GITHUB_WORKSPACE%\\Sigil-%SHORT_SHA%-Windows-x64.exe"
+copy ..\\installer\\*.exe "%GITHUB_WORKSPACE%\\Sigil-%SHORT_SHA%-Windows-x64.exe"
