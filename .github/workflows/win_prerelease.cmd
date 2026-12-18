@@ -24,5 +24,5 @@ ninja -j2
 ninja -j2 makeinstaller
 
 for %%F in ("%RUNNER_WORKSPACE%\build\installer\*.exe") do (
-    copy /Y "%%~fF" "%GITHUB_WORKSPACE%\\Sigil-%SHORT_SHA%-Windows-x64.exe"
+    copy /Y "%%~fF" "%GITHUB_WORKSPACE%\\Sigil-%SHORT_SHA%-Windows-x64-Setup.exe"
 )

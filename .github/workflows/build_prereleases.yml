@@ -218,10 +218,10 @@ jobs:
       uses: actions/upload-artifact@v7
       with:
         path: |
-          ${{github.workspace}}/Sigil*.AppImage
+          ${{github.workspace}}/Sigil*.AppImage*
           ${{github.workspace}}/Sigil.app*
           ${{github.workspace}}/Sigil*.exe
-        retention-days: 1
+        retention-days: 3
         archive: false
 
   upload:
@@ -241,4 +241,4 @@ jobs:
       #  run: |
       #    wget -q https://github.com/TheAssassin/pyuploadtool/releases/download/continuous/pyuploadtool-x86_64.AppImage
       #    chmod +x pyuploadtool-x86_64.AppImage
-      #    GITHUB_CONTINUOUS_RELEASE_TYPE=prerelease GITHUB_CONTINUOUS_RELEASE_NAME="Latest Sigil Bugfix Pre-release" ./pyuploadtool-x86_64.AppImage **/Sigil.app* **/Sigil*.exe **/Sigil*.AppImage 
+      #    GITHUB_CONTINUOUS_RELEASE_TYPE=prerelease GITHUB_CONTINUOUS_RELEASE_NAME="Latest Sigil Bugfix Pre-release" ./pyuploadtool-x86_64.AppImage **/Sigil.app* **/Sigil*.exe **/Sigil*.AppImage* 
