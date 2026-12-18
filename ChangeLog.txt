@@ -1,4 +1,4 @@
-pre-2.8.7
+Sigil-2.8.7
    Bug Fixes
      - force Linux builds of lexborcss to be builts only as static (Thank you sharkcz!)
      - greatly speed up Add Cover when working with thousands of files
