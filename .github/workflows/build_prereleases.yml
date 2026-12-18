@@ -223,7 +223,7 @@ jobs:
           ${{github.workspace}}/Sigil*.exe
         retention-days: 3
         archive: false
-    - name: Upload zsync
+    - name: Upload zsync on Linux
       if: runner.os == 'Linux'
       uses: actions/upload-artifact@v7
       with:
