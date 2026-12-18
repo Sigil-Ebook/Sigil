@@ -218,9 +218,17 @@ jobs:
       uses: actions/upload-artifact@v7
       with:
         path: |
-          ${{github.workspace}}/Sigil*.AppImage*
+          ${{github.workspace}}/Sigil*.AppImage
           ${{github.workspace}}/Sigil.app*
           ${{github.workspace}}/Sigil*.exe
+        retention-days: 3
+        archive: false
+    - name: Upload zsync
+      if: runner.os == 'Linux'
+      uses: actions/upload-artifact@v7
+      with:
+        path: |
+          ${{github.workspace}}/Sigil*.AppImage.zsync
         retention-days: 3
         archive: false
 
