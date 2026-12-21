@@ -253,15 +253,21 @@ QList<NavTOCEntry> NavProcessor::GetNodeTOC(GumboInterface & gi, const GumboNode
                             }
                             te.title = Utility::DecodeXML(gi.get_local_text_of_node(li_child));
                             toclist.append(te);
+                        } else if (li_child->v.element.tag == GUMBO_TAG_SPAN) {
+                            NavTOCEntry te;
+                            te.lvl = lvl;
+                            te.href = QString();
+                            te.title = Utility::DecodeXML(gi.get_local_text_of_node(li_child));
+                            toclist.append(te);
                         } else if (li_child->v.element.tag == GUMBO_TAG_OL) {
                             toclist.append(GetNodeTOC(gi, li_child, lvl+1));
                         }
                     }
                 }
-            }  
+            }
         }
-    } 
-    return toclist;             
+    }
+    return toclist;
 }
 
 
@@ -284,7 +290,11 @@ QString NavProcessor::BuildTOC(const QList<NavTOCEntry> & toclist)
                 QString indent = base + step.repeated(curlvl);
                 res << indent + "<ol>\n";
                 res << indent + step + "<li>\n";
-                res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";
+                if (!href.isEmpty()) {
+                    res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";
+                } else {
+                    res << indent + step.repeated(2) + "<span>" + title + "</span>\n";
+                }
                 curlvl++;
             }
         } else if (lvl < curlvl) {
@@ -297,14 +307,22 @@ QString NavProcessor::BuildTOC(const QList<NavTOCEntry> & toclist)
             QString indent = base + step.repeated(lvl-1);
             res << indent + step  + "</li>\n";
             res << indent + step + "<li>\n";
-            res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";              
+            if (!href.isEmpty()) {
+                res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";
+            } else {
+                res << indent + step.repeated(2) + "<span>" + title + "</span>\n";
+            }
         } else {
             QString indent = base + step.repeated(lvl-1);
             if (!initial) {
                 res << indent + step  + "</li>\n";
             }
             res << indent + step + "<li>\n";
-            res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";              
+            if (!href.isEmpty()) {
+                res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";
+            } else {
+                res << indent + step.repeated(2) + "<span>" + title + "</span>\n";
+            }
         }
         initial = false;
         curlvl = lvl;
