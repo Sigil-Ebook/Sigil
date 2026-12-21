@@ -258,6 +258,7 @@ private:
     QStringList m_MetadataLinkPaths;
     QStringList m_MetadataLinkMTypes;
 
+    QStringList m_MissingFromEpub;
 };
 
 #endif // IMPORTEPUB_H

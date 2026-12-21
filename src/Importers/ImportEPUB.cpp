@@ -109,6 +109,7 @@ ImportEPUB::ImportEPUB(const QString &fullfilepath)
 {
     // improve loading speed by unzipping directly into the FolderKeeper folder
     m_ExtractedFolderPath = m_Book->GetFolderKeeper()->GetFullPathToMainFolder();
+    m_MissingFromEpub = QStringList();
 }
 
 // Reads and parses the file
@@ -170,7 +171,12 @@ QSharedPointer<Book> ImportEPUB::GetBook(bool extract_metadata)
         AddLoadWarning(dupwarning);
     }
 
-    LoadFolderStructure();
+    bool success = LoadFolderStructure();
+    if (!success && !m_MissingFromEpub.isEmpty()) {
+        QString misswarning = QObject::tr("The OPF manifest contains file paths that do not exist in the epub.  You should edit your OPF file's manifest to remove these files or add them back into the epub manually.");
+        misswarning = misswarning + SEP + m_MissingFromEpub.join("\n"); 
+        AddLoadWarning(misswarning);
+    }
 
     const QList<Resource *> resources = m_Book->GetFolderKeeper()->GetResourceList();
 
@@ -1135,10 +1141,12 @@ bool ImportEPUB::LoadFolderStructure()
     QList<QFuture<std::tuple<QString, QString>>> futures = sync.futures();
     int num_futures = futures.count();
 
+
     for (int i = 0; i < num_futures; ++i) {
         std::tuple<QString, QString> result = futures.at(i).result();
         if (std::get<0>(result) != std::get<1>(result)) {
-            qDebug() << "LoadFolderStructure Issue: " << std::get<0>(result) << std::get<1>(result);
+            m_MissingFromEpub << std::get<0>(result);
+            // qDebug() << "LoadFolderStructure Issue: " << std::get<0>(result) << std::get<1>(result);
             success = false;
         }
     }
@@ -1168,7 +1176,7 @@ std::tuple<QString, QString> ImportEPUB::LoadOneFile(const QString &path, const 
         QString newpath = resource->GetRelativePath();
         return std::make_tuple(currentpath, newpath);
     } catch (FileDoesNotExist&) {
-        return std::make_tuple(UPDATE_ERROR_STRING, UPDATE_ERROR_STRING);
+        return std::make_tuple(currentpath, UPDATE_ERROR_STRING + "-FileDoesNotExist");
     }
 }
 
