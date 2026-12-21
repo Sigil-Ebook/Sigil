@@ -84,10 +84,10 @@ static const QString DARK_STYLE =
     "<style id=\"Sigil_Injected\">:root { background-color: %1; color: %2; } ::-webkit-scrollbar { display: none; }</style>"
     "<link rel=\"stylesheet\" type=\"text/css\" href=\"%3\" />";
 
-#ifndef MAX_PATH
-// Set Max length to 256 because that's the max path size on many systems.
-#define MAX_PATH 256
+#ifndef MAX_EPUB_PATH
+#define MAX_EPUB_PATH 65536
 #endif
+
 // This is the same read buffer size used by Java and Perl.
 #define BUFF_SIZE 8192
 
@@ -884,9 +884,9 @@ bool Utility::UnZip(const QString &zippath, const QString &destpath)
     if (res == UNZ_OK) {
         do {
             // Get the name of the file in the archive.
-            char file_name[MAX_PATH] = {0};
+            char file_name[MAX_EPUB_PATH] = {0};
             unz_file_info64 file_info;
-            unzGetCurrentFileInfo64(zfile, &file_info, file_name, MAX_PATH, NULL, 0, NULL, 0);
+            unzGetCurrentFileInfo64(zfile, &file_info, file_name, MAX_EPUB_PATH, NULL, 0, NULL, 0);
             QString qfile_name;
             QString cp437_file_name;
             qfile_name = QString::fromUtf8(file_name);
@@ -1034,9 +1034,9 @@ QStringList Utility::ZipInspect(const QString &zippath)
     if (res == UNZ_OK) {
         do {
             // Get the name of the file in the archive.
-            char file_name[MAX_PATH] = {0};
+            char file_name[MAX_EPUB_PATH] = {0};
             unz_file_info64 file_info;
-            unzGetCurrentFileInfo64(zfile, &file_info, file_name, MAX_PATH, NULL, 0, NULL, 0);
+            unzGetCurrentFileInfo64(zfile, &file_info, file_name, MAX_EPUB_PATH, NULL, 0, NULL, 0);
             QString qfile_name;
             QString cp437_file_name;
             qfile_name = QString::fromUtf8(file_name);

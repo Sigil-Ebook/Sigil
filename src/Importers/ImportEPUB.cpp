@@ -69,10 +69,14 @@
 #include "sigil_constants.h"
 #include "sigil_exception.h"
 
-#ifndef MAX_PATH
+#ifndef MAX_EPUB_PATH
 // Set Max length to 256 because that's the max path size on many systems.
-#define MAX_PATH 256
+#define MAX_EPUB_PATH 65536
 #endif
+#ifndef MAX_EPUB_FILE_NAME
+# define MAX_EPUB_FILE_NAME 256
+#endif
+
 // This is the same read buffer size used by Java and Perl.
 #define BUFF_SIZE 8192
 
@@ -465,9 +469,10 @@ void ImportEPUB::ExtractContainer()
     if (res == UNZ_OK) {
         do {
             // Get the name of the file in the archive.
-            char file_name[MAX_PATH] = {0};
+            char file_name[MAX_EPUB_PATH] = {0};
             unz_file_info64 file_info;
-            unzGetCurrentFileInfo64(zfile, &file_info, file_name, MAX_PATH, NULL, 0, NULL, 0);
+            unzGetCurrentFileInfo64(zfile, &file_info, file_name, MAX_EPUB_PATH, NULL, 0, NULL, 0);
+            uLong method = file_info.compression_method;
             QString qfile_name;
             QString cp437_file_name;
             qfile_name = QString::fromUtf8(file_name);
@@ -479,6 +484,12 @@ void ImportEPUB::ExtractContainer()
                 cp437_file_name = cp437->decode(file_name);
                 // must do this unconditionally by epub spec
                 cp437_file_name = cp437_file_name.normalized(QString::NormalizationForm_C);
+            }
+            if (!((method == 0) || (method == Z_DEFLATED))) {
+                // epub spec specifically limits zip compression to none and deflate
+                // any other compression method is an error
+                unzClose(zfile);
+                throw (EPUBLoadParseError(QString(QObject::tr("Cannot extract file: %1, incorrect compression used.")).arg(qfile_name).toStdString()));
             }
             QDate moddate = QDate(file_info.tmu_date.tm_year,
                                   file_info.tmu_date.tm_mon + 1,
@@ -532,6 +543,20 @@ void ImportEPUB::ExtractContainer()
                     unzCloseCurrentFile(zfile);
                     unzClose(zfile);
                     throw (EPUBLoadParseError(QString(QObject::tr("Possible evil or corrupt epub file name: %1")).arg(original_path).toStdString()));
+                }
+                if (!qfile_name.isEmpty()) {
+                    QString only_qfile_name = qfile_name.section('/', -1);
+                    if (only_qfile_name.size() >= MAX_EPUB_FILE_NAME) {
+                        unzClose(zfile);
+                        throw (EPUBLoadParseError(QString(QObject::tr("Epub Max File Name Length exceeded: %1")).arg(only_qfile_name).toStdString()));
+                    }
+                }
+                if (!cp437_file_name.isEmpty()) {
+                    QString only_cp437_name = cp437_file_name.section('/', -1);
+                    if (only_cp437_name.size() >= MAX_EPUB_FILE_NAME) {
+                        unzClose(zfile);
+                        throw (EPUBLoadParseError(QString(QObject::tr("Epub Max File Name Length exceeded: %1")).arg(only_cp437_name).toStdString()));
+                    }
                 }
 
                 // We use the dir object to create the path in the temporary directory.
