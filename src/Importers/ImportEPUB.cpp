@@ -244,6 +244,9 @@ QSharedPointer<Book> ImportEPUB::GetBook(bool extract_metadata)
         if (!nav_resource) { 
             // we need to create a nav file here because one was not found
             // it will automatically be added to the content.opf
+            QString warning =  QObject::tr("The OPF file does not contain an NAV file.") + "<br>" +
+                               QObject::tr("Sigil has created a new one for you from a template.");
+            AddLoadWarning(warning);
             nav_resource = m_Book->CreateEmptyNavFile(true);
             Resource * res = qobject_cast<Resource *>(nav_resource);
             m_Book->GetOPF()->SetItemRefLinear(res, false);
@@ -1071,7 +1074,7 @@ void ImportEPUB::LocateOrCreateNCX(const QString &ncx_id_on_spine)
     m_NCXNotInManifest = true;
 
     load_warning = QObject::tr("The OPF file does not contain an NCX file.") + "<br>" + 
-                               QObject::tr("Sigil has created a new one for you.");
+                               QObject::tr("Sigil has created a new one for you from a template.");
 
     m_NCXFilePath = QFileInfo(m_OPFFilePath).absolutePath() + "/toc.ncx";
 
