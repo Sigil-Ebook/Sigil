@@ -902,6 +902,16 @@ void ImportEPUB::ReadManifestItemElement(QXmlStreamReader *opf_reader)
         if (!ext_mtype.isEmpty()) type = ext_mtype;
     }
 
+    // prevent loading an opf if incorrectly listed in the manifest
+    if (type == "application/oebps-package+xml") {
+        QString opf_file_path = file_full_path;
+        opf_file_path = opf_file_path.remove(0, m_ExtractedFolderPath.length() + 1);
+        const QString load_warning = QObject::tr("The OPF Manifest has an illegal Manifest entry for the OPF itself. For file \"%1\"").arg(QFileInfo(opf_file_path).fileName()) +
+            " - " + QObject::tr("You should edit your OPF file to remove this entry.");
+            AddLoadWarning(load_warning);
+            return;
+    }
+
     if (!apath.isEmpty()) {
         
         QString file_path = file_full_path;
