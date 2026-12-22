@@ -872,6 +872,34 @@ QString GumboInterface::get_local_text_of_node(GumboNode* node)
 }
 
 
+QString GumboInterface::get_local_image_alttext_of_node(GumboNode* node)
+{
+    QString  image_alttext;
+    if (node->type != GUMBO_NODE_ELEMENT) {
+        return image_alttext;
+    }
+    GumboTag tag = node->v.element.tag;
+    if (tag == GUMBO_TAG_IMG) {
+        GumboAttribute* attr = gumbo_get_attribute(&node->v.element.attributes, "alt");
+        if (attr == NULL) {
+            attr = gumbo_get_attribute(&node->v.element.attributes, "title");
+        }
+        if (attr != NULL) {
+            return QString::fromUtf8(attr->value);
+        }
+        return image_alttext;
+    }
+    GumboVector* children = &node->v.element.children;
+    for (unsigned int i = 0; i < children->length; ++i) {
+        GumboNode* child = static_cast<GumboNode*> (children->data[i]);
+        if (child->type == GUMBO_NODE_ELEMENT) {
+            image_alttext += get_local_image_alttext_of_node(child);
+        }
+    }
+    return image_alttext;
+}
+
+
 QList<GumboNode*> GumboInterface::get_all_nodes_with_tag(GumboTag tag)
 {
     QList<GumboTag> tags;

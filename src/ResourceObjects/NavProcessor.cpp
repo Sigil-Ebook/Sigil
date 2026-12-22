@@ -252,6 +252,10 @@ QList<NavTOCEntry> NavProcessor::GetNodeTOC(GumboInterface & gi, const GumboNode
                                 te.href = QString::fromUtf8(hrefattr->value);
                             }
                             te.title = Utility::DecodeXML(gi.get_local_text_of_node(li_child));
+                            // maybe using image only toc entry - ugh
+                            if (te.title.isEmpty()) {
+                                te.title = Utility::DecodeXML(gi.get_local_image_alttext_of_node(li_child));
+                            }
                             toclist.append(te);
                         } else if (li_child->v.element.tag == GUMBO_TAG_SPAN) {
                             NavTOCEntry te;

@@ -1,6 +1,6 @@
 /************************************************************************
 **
-**  Copyright (C) 2015-2021 Kevin B. Hendricks Stratford, ON, Canada 
+**  Copyright (C) 2015-2026 Kevin B. Hendricks Stratford, ON, Canada 
 **  Copyright (C) 2012      John Schember <john@nachtimwald.com>
 **
 **  This file is part of Sigil.
@@ -106,6 +106,7 @@ public:
     // utility routines 
     std::string get_tag_name(GumboNode *node);
     QString get_local_text_of_node(GumboNode* node);
+    QString get_local_image_alttext_of_node(GumboNode* node);
     QString get_body_text();
 
     // routine to check if well-formed
