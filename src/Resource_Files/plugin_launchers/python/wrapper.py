@@ -35,7 +35,7 @@ from hrefutils import ext_mime_map, mime_group_map
 
 import unicodedata
 
-_launcher_version = 20261203
+_launcher_version = 20261225
 
 _RS = chr(30) # record separator
 _US = chr(31) # unit separator
@@ -793,7 +793,8 @@ class Wrapper(object):
         if add_to_deleted:
             self.deleted.append(('manifest', id, bookpath))
             self.modified[self.opfbookpath] = 'file'
-        del self.id_to_filepath[id]
+        if id in self.id_to_filepath:
+            del self.id_to_filepath[id]
 
     def set_manifest_epub3_attributes(self, id, properties=None, fallback=None, overlay=None):
         id = _unicodestr(id)

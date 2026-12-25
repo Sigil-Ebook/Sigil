@@ -271,14 +271,14 @@ class BookContainer(object):
     def spine_iter(self):
         # yields spine idref, linear(yes,no,None), href in spine order
         for (id, linear, properties) in self._w.spine:
-            href = self._w.id_to_href[id]
+            href = self._w.id_to_href.get(id, None)
             yield id, linear, href
 
     # New for epub3
     def spine_epub3_iter(self):
         # yields spine idref, linear(yes,no,None), properties, href in spine order
         for (id, linear, properties) in self._w.spine:
-            href = self._w.id_to_href[id]
+            href = self._w.id_to_href.get(id, None)
             yield id, linear, properties, href
 
 
