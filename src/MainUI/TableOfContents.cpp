@@ -157,6 +157,7 @@ void TableOfContents::ItemClickedHandler(const QModelIndex &index)
     QString fragment = "";
     if (pieces.size() > 1) fragment = Utility::URLDecodePath(pieces.at(1));
     int line = -1;
+    if (dest_bkpath.startsWith("about:invalid")) return;
 
     // If no id, go to the top of the page
     if (fragment.isEmpty()) {

@@ -260,7 +260,7 @@ QList<NavTOCEntry> NavProcessor::GetNodeTOC(GumboInterface & gi, const GumboNode
                         } else if (li_child->v.element.tag == GUMBO_TAG_SPAN) {
                             NavTOCEntry te;
                             te.lvl = lvl;
-                            te.href = QString();
+                            te.href = "about:invalid#span-group";
                             te.title = Utility::DecodeXML(gi.get_local_text_of_node(li_child));
                             toclist.append(te);
                         } else if (li_child->v.element.tag == GUMBO_TAG_OL) {
@@ -294,10 +294,11 @@ QString NavProcessor::BuildTOC(const QList<NavTOCEntry> & toclist)
                 QString indent = base + step.repeated(curlvl);
                 res << indent + "<ol>\n";
                 res << indent + step + "<li>\n";
-                if (!href.isEmpty()) {
-                    res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";
-                } else {
+                if (href == "about:invalid#span-group") {
                     res << indent + step.repeated(2) + "<span>" + title + "</span>\n";
+                }
+                else if (!href.isEmpty()) {
+                    res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";
                 }
                 curlvl++;
             }
@@ -311,10 +312,10 @@ QString NavProcessor::BuildTOC(const QList<NavTOCEntry> & toclist)
             QString indent = base + step.repeated(lvl-1);
             res << indent + step  + "</li>\n";
             res << indent + step + "<li>\n";
-            if (!href.isEmpty()) {
-                res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";
-            } else {
+            if (href == "about:invalid#span-group") {
                 res << indent + step.repeated(2) + "<span>" + title + "</span>\n";
+            } else if (!href.isEmpty()) {
+                res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";
             }
         } else {
             QString indent = base + step.repeated(lvl-1);
@@ -322,10 +323,10 @@ QString NavProcessor::BuildTOC(const QList<NavTOCEntry> & toclist)
                 res << indent + step  + "</li>\n";
             }
             res << indent + step + "<li>\n";
-            if (!href.isEmpty()) {
-                res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";
-            } else {
+            if (href == "about:invalid#span-group") {
                 res << indent + step.repeated(2) + "<span>" + title + "</span>\n";
+            } else if (!href.isEmpty()) {
+                res << indent + step.repeated(2) + "<a href=\"" + href + "\">" + title + "</a>\n";
             }
         }
         initial = false;
