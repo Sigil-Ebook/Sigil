@@ -1,3 +1,20 @@
+pre-2.8.8
+   Bug Fixes
+     - bug fixes for python plugin interface to better handle deleting files with no manifest entry,
+           and accessing spine items whose itemref points to a file missing in the manifest (Thank you BeckyEbook)
+     - add epub load warning when epub3 has missing nav
+     - add epub load warning for manifest entries that do not exist in the epub
+     - skip over opf files incorrectly added to the opf manifest, add load warning
+     - refuse to load epubs that use wrong compression methods
+           (ie. only none or deflate are supported by the epub spec)
+     - properly handle 255 character long file names in epubs and allow unpacking epub files whose total file path
+           is shorter than 65,536 chars (ie. spec).
+     
+   New Features
+     - implement support for epub3 nav span groups in the Table of Contents
+     - add support for image only ToC entries alt text being used for Sigil internal Table Of Contents
+
+
 Sigil-2.8.7
    Bug Fixes
      - force Linux builds of lexborcss to be builts only as static (Thank you sharkcz!)
